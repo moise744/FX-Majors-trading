@@ -1,0 +1,11 @@
+events 135; durations 0 days 01:29:00 .. 0 days 03:02:00, median 0 days 02:08:00
+prices ready
+
+events with measures: 135
+T1 GDT change vs NZD index (t0 -> t0+60): rho +0.218 (n 130) | p 0.0064 Holm 0.0064 | years + 4/6 {2015: 0.64, 2016: 0.432, 2017: 0.102, 2018: -0.049, 2019: -0.352, 2020: 0.035}
+F1 AUD index rho -0.016 | not NZD-specific: False
+T2 NZD activity after results: +29.5% (p 0.0000 Holm 0.0000) | years + 6/6
+T1: PASS | T2: PASS
+reported: rho incl. the auction and first minutes (12:00 -> t0+60) +0.137; rho in the 5-min gap (t_r -> t0) -0.155
+reported trade NZDUSD in sign of c, t0 -> t0+60, all: n 132, net +2.08 pips/trade, win 48%, by year {2015: 15.15, 2016: 8.15, 2017: 3.25, 2018: -1.94, 2019: -1.75, 2020: -5.13}
+reported trade NZDUSD in sign of c, t0 -> t0+60, |c| >= 1%: n 102, net +2.73 pips/trade, win 51%, by year {2015: 15.15, 2016: 9.16, 2017: 3.06, 2018: -0.25, 2019: -4.68, 2020: -5.38}

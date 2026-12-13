@@ -1,0 +1,12 @@
+XAUUSD done
+EURUSD done
+USDJPY done
+
+years 2015-2020: trades 3606 (danger days 73%)
+A every day: -0.030 R | clear -0.009 (n 976) vs danger -0.038 (n 2630): T1 p 0.1612 Holm 0.4835
+C exit-before-events: -0.032 R vs A -0.030: T2 p 0.5902 Holm 1.0000
+B skip danger: -0.009 R vs random-skip control mean -0.030 (95th +0.007)
+D skip + exit (the full owner plan): -0.009 R (n 976): T3 p 0.6388 Holm 1.0000 | by year {2015: -0.083, 2016: -0.016, 2017: 0.053, 2018: -0.16, 2019: 0.005, 2020: 0.152} positive 3/6 gate True -> FAIL
+  EURUSD: D -0.056 R, win 43%, avg win +0.66 R, avg loss -0.61 R, best +2.6 R, $/yr at $15 risk -54
+  USDJPY: D -0.010 R, win 43%, avg win +0.65 R, avg loss -0.51 R, best +4.2 R, $/yr at $15 risk -7
+  XAUUSD: D +0.047 R, win 46%, avg win +0.72 R, avg loss -0.51 R, best +4.0 R, $/yr at $15 risk +39

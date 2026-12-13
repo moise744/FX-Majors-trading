@@ -1,0 +1,27 @@
+UK CPI y/y versions 131 first prints 131
+UK core CPI y/y versions 131 first prints 131
+UK monthly GDP index versions 100 first prints 99
+                        n    first     last
+source                                     
+UK CPI y/y            131  2015-10  2026-08
+UK core CPI y/y       131  2015-10  2026-08
+UK monthly GDP index   99  2018-06  2026-08
+publication lag after month end (days): median 18.0 min 10 max 79
+publication weekdays: {'Wednesday': 216, 'Tuesday': 63, 'Friday': 40, 'Thursday': 29, 'Monday': 13}
+conservative (ambiguous timing):            name  period        pub
+     UK CPI y/y 2015-10 2016-01-19
+     UK CPI y/y 2016-02 2016-04-12
+     UK CPI y/y 2017-02 2017-04-11
+     UK CPI y/y 2018-04 2018-06-13
+     UK CPI y/y 2020-10 2020-12-07
+     UK CPI y/y 2020-11 2021-01-20
+     UK CPI y/y 2022-02 2022-04-13
+     UK CPI y/y 2025-02 2025-04-16
+UK core CPI y/y 2015-10 2016-01-19
+UK core CPI y/y 2016-02 2016-04-12
+UK core CPI y/y 2017-02 2017-04-11
+UK core CPI y/y 2018-04 2018-06-13
+UK core CPI y/y 2020-10 2020-12-07
+UK core CPI y/y 2020-11 2021-01-20
+UK core CPI y/y 2022-02 2022-04-13
+UK core CPI y/y 2025-02 2025-04-16

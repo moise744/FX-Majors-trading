@@ -1,0 +1,44 @@
+S2 big swings: {'no scheduled trigger': 868, 'scheduled trigger': 638} 
+
+Share of each group by session (NY clock):
+group                       no scheduled trigger  scheduled trigger
+session                                                            
+Asia late (00-02 NY)                        10.8                9.2
+London open/Europe (03-07)                  23.3               24.9
+NY morning (08-11)                          25.2               25.7
+NY afternoon (12-16)                        17.6               18.3
+Asia (17-23 NY)                             23.0               21.8 
+
+Weekday:
+group      no scheduled trigger  scheduled trigger
+start                                             
+Friday                      4.5               12.9
+Monday                     22.8                5.3
+Sunday                      6.1                0.6
+Thursday                   15.0               41.2
+Tuesday                    24.0               11.0
+Wednesday                  27.6               29.0 
+
+                      median duration h  median size (x theta)  share jump-like  median internal retrace
+group                                                                                                   
+no scheduled trigger                9.6                   3.59             14.6                     0.18
+scheduled trigger                  12.0                   3.63             17.6                     0.18
+
+By pair, share with no scheduled trigger:
+pair
+AUDUSD    58.5
+EURUSD    57.2
+GBPUSD    50.2
+NZDUSD    59.0
+USDCAD    58.2
+USDCHF    59.1
+USDJPY    61.6
+
+By year:
+start
+2015    81.6
+2016    47.2
+2017    54.5
+2018    53.7
+2019    47.7
+2020    61.1

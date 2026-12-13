@@ -1,0 +1,5 @@
+boundary USD NFP 2022-03-04: vintage 2022-03-01 18:29 UTC, data to 2022-02-25, P1 -1, P2 -1, outcome +1
+DISCOVERY 2021-03..2022-12 releases: {'USD': 22, 'CAD': 22, 'AUD': 22, 'GBP': 22} ties 0% 
+DISCOVERY 2021-03..2022-12 P1: calls 88, same side 53.4%, p 0.2971; per country {'AUD': 0.68, 'CAD': 0.55, 'GBP': 0.64, 'USD': 0.27}; large/small signal 66%/41%; by year {2021: 0.55, 2022: 0.52}
+DISCOVERY 2021-03..2022-12 P2: calls 88, same side 53.4%, p 0.2971; per country {'AUD': 0.64, 'CAD': 0.64, 'GBP': 0.55, 'USD': 0.32}; large/small signal 66%/41%; by year {2021: 0.6, 2022: 0.48}
+T1 P1: Holm 0.5943, countries above 50%: 3/4 -> FAIL; P2 Holm 0.5943

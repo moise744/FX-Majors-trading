@@ -1,0 +1,7 @@
+trades 308 (15/yr), long 141 short 167; financing avg 6.5 bp/trade
+net bp per trade by period: {'2006-14': {'count': 138, 'mean': 46.1}, '2015-20': {'count': 103, 'mean': 0.9}, '2021-23': {'count': 41, 'mean': -14.6}, '2024-25': {'count': 26, 'mean': 158.9}}
+long vs short net: {-1.0: 8.5, 1.0: 60.8}
+$ per year on a $10,000 position: {2006: 711.0, 2007: 32.0, 2008: 434.0, 2009: 1631.0, 2010: 2628.0, 2011: 248.0, 2012: -171.0, 2013: 462.0, 2014: 388.0, 2015: -1828.0, 2016: 298.0, 2017: -260.0, 2018: -140.0, 2019: -572.0, 2020: 2599.0, 2021: 1377.0, 2022: -3367.0, 2023: 1392.0, 2024: 1444.0, 2025: 2688.0}
+total $+9,993 over 20 years; positive years 14/20; max drawdown $-4,138; win 48%
+baseline every-day 5-day trade (no signal): long +5.7 bp, short -52.8 bp
+signal minus baseline: long +55.1 bp, short +61.3 bp

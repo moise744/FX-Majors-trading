@@ -1,0 +1,5 @@
+spread at 07:00 JST (bp): median by group {'GOTO': 1.06, 'HOL': 1.08, 'ORD': 1.09} | p90 {'GOTO': 3.19, 'HOL': 4.27, 'ORD': 3.27}
+spread at 09:55 JST (bp): median by group {'GOTO': 0.36, 'HOL': 0.36, 'ORD': 0.35}
+HOL short trade at real bid/ask + commission: by period {'2015-20': {'count': 83, 'mean': 3.33}, '2021-23': {'count': 41, 'mean': 3.07}, '2024-25': {'count': 27, 'mean': 0.51}}
+all HOL 151: mean net +2.76 bp, median +1.30, win 56%; mid move -4.71; implied cost 1.95 bp
+per year net: {2015: 1.2, 2016: 10.7, 2017: -2.7, 2018: -1.3, 2019: 4.6, 2020: 4.6, 2021: 0.5, 2022: 4.8, 2023: 3.8, 2024: 1.1, 2025: -0.1}

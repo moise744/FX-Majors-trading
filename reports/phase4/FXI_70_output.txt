@@ -1,0 +1,2 @@
+years 2006-2014: roll window (bd5-9) ROLL +0.75% (n 45) vs OTHER -0.28% (n 63) | one-sided p 0.9720 | ROLL<OTHER years 5/9 -> FAIL
+mechanism check, recovery bd10-14: ROLL -0.21% vs OTHER +0.14%

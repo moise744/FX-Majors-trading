@@ -1,0 +1,10 @@
+USDJPY prices ready
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\_core\fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\_core\_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+speeches with measures and controls: 170 (policy-relevant 68, Chair 61)
+FXI-78 T1 policy speeches: constant +0.0860 (se 0.0649) -> about +9% more movement, one-sided p 0.0928 | positive years 4/6 {2009: np.float64(0.507), 2010: np.float64(0.018), 2011: np.float64(0.02), 2012: np.float64(-0.119), 2013: np.float64(-0.158), 2014: np.float64(0.338)}
+F1 low-content speeches: constant +0.0199 (se 0.0472) -> policy-specific
+RESULT: FAIL

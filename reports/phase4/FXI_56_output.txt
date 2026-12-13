@@ -1,0 +1,5 @@
+auctions 281 (by tenor {10.0: 71, 30.0: 71, 5.0: 70, 7.0: 67, 20.0: 2})
+USDJPY: positive control first 3 min rho -0.374 | AFTER 13:02-14:00 rho -0.191 p 0.0007 Holm 0.0013 | by year {2015: -0.182, 2016: -0.093, 2017: -0.282, 2018: -0.298, 2019: -0.058, 2020: -0.179} -> PASS
+      trade |z|>=1 (n 95): net +2.79 bp, win 53%
+GOLD: positive control first 3 min rho +0.379 | AFTER 13:02-14:00 rho +0.050 p 0.2041 Holm 0.2041 | by year {2015: -0.056, 2016: -0.115, 2017: 0.078, 2018: 0.208, 2019: 0.259, 2020: -0.021} -> FAIL
+      trade |z|>=1 (n 95): net -3.70 bp, win 37%

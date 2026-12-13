@@ -1,0 +1,7 @@
+prices ready
+speeches with measures and controls: 193 (policy 91, low-content 102, Chair policy 20)
+T1 gold activity after policy speeches: +18.1% (log +0.166; slope dV 0.48) n 91 | p 0.0034 Holm 0.0068 | years + 5/6 {2015: 0.24, 2016: 0.244, 2017: 0.38, 2018: -0.083, 2019: 0.145, 2020: 0.187}
+T2 tone change vs gold return (predicted negative): rho -0.121 n 83 | p 0.1383 Holm 0.1383 | years negative 5/5 {2016: -0.125, 2017: -0.4, 2018: -0.309, 2019: -0.05, 2020: -0.084}
+F1 low-content: +4.2% | not policy-specific: False
+reported: Chair +63.3% (n 20) vs others +7.8%; gold return vs USD-index return at speeches rho -0.443
+T1: PASS | T2: FAIL

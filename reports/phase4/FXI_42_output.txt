@@ -1,0 +1,5 @@
+source dukascopy, years 2015-2020; placebo n 749, mean +2.14 bp
+NFP: event -3.69 bp (n 63, sd 36.6, median -1.1, share<0 52%) vs placebo +2.14 | p 0.1170 Holm 0.1170 | diff by year {2015: -9.6, 2016: -5.1, 2017: 1.4, 2018: -2.7, 2019: -7.9, 2020: -11.6} -> FAIL
+      trade short USD 24h: net +1.69 bp/event, win 46%; FOMC inside window: 1 (excluding them: event -3.09)
+CPI: event -6.90 bp (n 65, sd 38.7, median -5.5, share<0 55%) vs placebo +2.14 | p 0.0381 Holm 0.0762 | diff by year {2015: -31.2, 2016: 0.5, 2017: 5.6, 2018: -8.3, 2019: -19.7, 2020: -2.0} -> FAIL
+      trade short USD 24h: net +4.90 bp/event, win 51%; FOMC inside window: 3 (excluding them: event -5.74)

@@ -1,0 +1,460 @@
+date_parsed,event,event_type,importance,dimension,actual,forecast,raw_surprise,sign,signed_surprise,z_score
+2022-01-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,675K","1,650K",25000.0,-1,-25000.0,-0.31488243423955525
+2022-01-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,260K,260K,0.0,-1,-0.0,1.24507861219759
+2022-02-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,238K,245K,-7000.0,-1,7000.0,1.1497170236164218
+2022-02-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,628K","1,620K",8000.0,-1,-8000.0,-0.13312793786092
+2022-02-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,223K,230K,-7000.0,-1,7000.0,0.9132354959503229
+2022-02-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,621K","1,615K",6000.0,-1,-6000.0,-0.10224061709023834
+2022-02-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,248K,219K,29000.0,-1,-29000.0,-0.4805934318279129
+2022-02-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,593K","1,605K",-12000.0,-1,12000.0,0.11037808018366316
+2022-02-24,Initial Jobless Claims,Initial Jobless Claims,high,labor,232K,235K,-3000.0,-1,3000.0,0.7664151722575726
+2022-02-24,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,476K","1,580K",-104000.0,-1,104000.0,1.2530913553178562
+2022-02-25,Michigan Consumer Sentiment  (Feb),Michigan Consumer Sentiment,medium,growth,62.8,61.7,1.0999999999999943,1,1.0999999999999943,1.528348680651567
+2022-03-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,476K","1,475K",1000.0,-1,-1000.0,-0.21000587548286642
+2022-03-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,215K,226K,-11000.0,-1,11000.0,1.0085030731530864
+2022-03-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,494K","1,460K",34000.0,-1,-34000.0,-0.627295781637756
+2022-03-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,217K,10000.0,-1,-10000.0,0.07442622927288291
+2022-03-11,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,59.7,61.4,-1.6999999999999957,1,-1.6999999999999957,0.05211811380624336
+2022-03-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,220K,-6000.0,-1,6000.0,0.7394926388345977
+2022-03-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,419K","1,485K",-66000.0,-1,66000.0,0.7611043212912788
+2022-03-24,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,350K","1,410K",-60000.0,-1,60000.0,0.6260863351390483
+2022-03-24,Initial Jobless Claims,Initial Jobless Claims,high,labor,187K,212K,-25000.0,-1,25000.0,1.5043846197783717
+2022-03-25,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,59.4,59.7,-0.30000000000000426,1,-0.30000000000000426,0.6096115043726373
+2022-03-29,JOLTS Job Openings  (Feb),JOLTS Job Openings,high,labor,11.266M,11.000M,266000.0,1,266000.0,0.19600048137870563
+2022-03-30,ADP Nonfarm Employment Change  (Mar),ADP Nonfarm Employment Change,high,labor,455K,450K,5000.0,1,5000.0,0.013609585428512254
+2022-03-31,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,307K","1,350K",-43000.0,-1,43000.0,0.3496212963686595
+2022-03-31,Initial Jobless Claims,Initial Jobless Claims,high,labor,202K,197K,5000.0,-1,-5000.0,0.08865776464676561
+2022-04-01,ISM Manufacturing PMI  (Mar),ISM Manufacturing PMI,high,growth,57.1,59.0,-1.8999999999999986,1,-1.8999999999999986,-1.7260884807271544
+2022-04-01,ISM Manufacturing Prices  (Mar),ISM Manufacturing Prices,high,growth,87.1,80.0,7.099999999999994,1,7.099999999999994,0.518117592708847
+2022-04-01,Average Hourly Earnings (YoY) (YoY)  (Mar),Average Hourly Earnings (YoY) (YoY),medium,labor,5.6%,5.5%,0.09999999999999964,1,0.09999999999999964,-4.2064808764640454e-16
+2022-04-01,Nonfarm Payrolls  (Mar),Nonfarm Payrolls,high,labor,431K,490K,-59000.0,1,-59000.0,-0.6598052766853413
+2022-04-01,Private Nonfarm Payrolls  (Mar),Private Nonfarm Payrolls,medium,labor,426K,480K,-54000.0,1,-54000.0,-0.7596771514664474
+2022-04-01,Average Hourly Earnings (MoM)  (Mar),Average Hourly Earnings (MoM),high,labor,0.4%,0.4%,0.0,1,0.0,0.08247860988423232
+2022-04-01,Unemployment Rate  (Mar),Unemployment Rate,high,labor,3.6%,3.7%,-0.10000000000000009,-1,0.10000000000000009,0.21821789023599358
+2022-04-04,Factory Orders (MoM)  (Feb),Factory Orders (MoM),medium,growth,-0.5%,-0.5%,0.0,1,0.0,-0.46896830540843937
+2022-04-05,ISM Non-Manufacturing PMI  (Mar),ISM Non-Manufacturing PMI,high,growth,58.3,58.4,-0.10000000000000142,1,-0.10000000000000142,0.9826275139789609
+2022-04-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,523K","1,311K",212000.0,-1,-212000.0,-3.4331987140311204
+2022-04-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,166K,200K,-34000.0,-1,34000.0,1.7516995962520465
+2022-04-12,CPI (MoM)  (Mar),CPI (MoM),high,inflation,1.2%,1.2%,0.0,1,0.0,-1.1547005383792515
+2022-04-12,Core CPI (YoY)  (Mar),Core CPI (YoY),medium,inflation,6.5%,6.6%,-0.09999999999999964,1,-0.09999999999999964,-1.44337567297406
+2022-04-12,CPI (YoY)  (Mar),CPI (YoY),high,inflation,8.5%,8.4%,0.09999999999999964,1,0.09999999999999964,0.28867513459480904
+2022-04-12,Core CPI (MoM)  (Mar),Core CPI (MoM),high,inflation,0.3%,0.5%,-0.2,1,-0.2,-4.618802153517007
+2022-04-13,Core PPI (MoM)  (Mar),Core PPI (MoM),medium,inflation,1.0%,0.5%,0.5,1,0.5,1.5186527932039984
+2022-04-13,PPI (MoM)  (Mar),PPI (MoM),high,inflation,1.4%,1.1%,0.2999999999999998,1,0.2999999999999998,0.6163156344279362
+2022-04-14,Core Retail Sales (MoM)  (Mar),Core Retail Sales (MoM),high,growth,1.1%,1.0%,0.10000000000000009,1,0.10000000000000009,0.1316245316231641
+2022-04-14,Export Price Index (MoM)  (Mar),Export Price Index (MoM),medium,inflation,4.5%,2.2%,2.3,1,2.3,0.9611386626644256
+2022-04-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,475K","1,500K",-25000.0,-1,25000.0,0.23678371836890116
+2022-04-14,Retail Sales (MoM)  (Mar),Retail Sales (MoM),high,growth,0.5%,0.6%,-0.09999999999999998,1,-0.09999999999999998,-0.03701799975125753
+2022-04-14,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,65.7,59.0,6.700000000000003,1,6.700000000000003,3.5711003534059946
+2022-04-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,185K,171K,14000.0,-1,-14000.0,-0.3969004293797876
+2022-04-14,Import Price Index (MoM)  (Mar),Import Price Index (MoM),medium,inflation,2.6%,2.3%,0.30000000000000027,1,0.30000000000000027,0.43643578047198534
+2022-04-15,Industrial Production (MoM)  (Mar),Industrial Production (MoM),medium,growth,0.9%,0.4%,0.5,1,0.5,0.4160251471689219
+2022-04-15,NY Empire State Manufacturing Index  (Apr),NY Empire State Manufacturing Index,medium,growth,24.60,0.50,24.1,1,24.1,4.8502345660260655
+2022-04-19,Building Permits  (Mar),Building Permits,medium,growth,1.873M,1.825M,48000.0,1,48000.0,-0.680775932485504
+2022-04-19,Housing Starts  (Mar),Housing Starts,medium,growth,1.793M,1.745M,48000.0,1,48000.0,0.3340467281211865
+2022-04-20,Existing Home Sales  (Mar),Existing Home Sales,high,growth,5.77M,5.80M,-30000.0,1,-30000.0,-0.1465525954401373
+2022-04-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,417K","1,455K",-38000.0,-1,38000.0,0.378651153212584
+2022-04-21,Philadelphia Fed Manufacturing Index  (Apr),Philadelphia Fed Manufacturing Index,high,growth,17.6,21.0,-3.3999999999999986,1,-3.3999999999999986,-0.8839904382825677
+2022-04-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,184K,180K,4000.0,-1,-4000.0,0.03025146804212776
+2022-04-26,CB Consumer Confidence  (Apr),CB Consumer Confidence,high,growth,107.3,108.0,-0.7000000000000028,1,-0.7000000000000028,-1.6591227115686857
+2022-04-26,Durable Goods Orders (MoM)  (Mar),Durable Goods Orders (MoM),high,growth,0.8%,1.0%,-0.19999999999999996,1,-0.19999999999999996,0.18661690879115483
+2022-04-26,Core Durable Goods Orders (MoM)  (Mar),Core Durable Goods Orders (MoM),medium,growth,1.1%,0.6%,0.5000000000000001,1,0.5000000000000001,1.0079052613579393
+2022-04-26,New Home Sales  (Mar),New Home Sales,high,growth,763K,765K,-2000.0,1,-2000.0,-0.10372077848832648
+2022-04-28,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,-1.4%,1.1%,-2.5,1,-2.5,-3.326528141123146
+2022-04-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,408K","1,403K",5000.0,-1,-5000.0,-0.1446455085065769
+2022-04-28,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,8.0%,7.3%,0.7000000000000002,1,0.7000000000000002,0.5388159060803253
+2022-04-28,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,5.20%,5.40%,-0.20000000000000018,1,-0.20000000000000018,-4.041451884327396
+2022-04-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,180K,180K,0.0,-1,-0.0,0.20014954830889195
+2022-04-29,Chicago PMI  (Apr),Chicago PMI,high,growth,56.4,62.0,-5.600000000000001,1,-5.600000000000001,-0.9715570727784203
+2022-04-29,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,65.2,65.7,-0.5,1,-0.5,-0.03029832119049596
+2022-05-02,ISM Manufacturing Prices  (Apr),ISM Manufacturing Prices,high,growth,84.6,87.5,-2.9000000000000057,1,-2.9000000000000057,-0.6075004354308812
+2022-05-02,ISM Manufacturing PMI  (Apr),ISM Manufacturing PMI,high,growth,55.4,57.6,-2.200000000000003,1,-2.200000000000003,-1.3460227474905586
+2022-05-03,JOLTS Job Openings  (Mar),JOLTS Job Openings,high,labor,11.549M,11.000M,549000.0,1,549000.0,0.7602222609875781
+2022-05-03,Factory Orders (MoM)  (Mar),Factory Orders (MoM),medium,growth,2.2%,1.1%,1.1,1,1.1,1.8631770102243568
+2022-05-04,ADP Nonfarm Employment Change  (Apr),ADP Nonfarm Employment Change,high,labor,247K,395K,-148000.0,1,-148000.0,-0.3901555591205158
+2022-05-04,ISM Non-Manufacturing PMI  (Apr),ISM Non-Manufacturing PMI,high,growth,57.1,58.5,-1.3999999999999986,1,-1.3999999999999986,0.3111305733853237
+2022-05-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,384K","1,400K",-16000.0,-1,16000.0,0.11673091794361581
+2022-05-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,200K,182K,18000.0,-1,-18000.0,-0.5984744666902897
+2022-05-06,Private Nonfarm Payrolls  (Apr),Private Nonfarm Payrolls,medium,labor,406K,385K,21000.0,1,21000.0,-0.3043069352440049
+2022-05-06,Average Hourly Earnings (MoM)  (Apr),Average Hourly Earnings (MoM),high,labor,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,-0.2269949725373933
+2022-05-06,Nonfarm Payrolls  (Apr),Nonfarm Payrolls,high,labor,428K,391K,37000.0,1,37000.0,-0.18403099241346965
+2022-05-06,Average Hourly Earnings (YoY) (YoY)  (Apr),Average Hourly Earnings (YoY) (YoY),medium,labor,5.5%,5.5%,0.0,1,0.0,-0.17677669529663662
+2022-05-06,Unemployment Rate  (Apr),Unemployment Rate,high,labor,3.6%,3.5%,0.10000000000000009,-1,-0.10000000000000009,-1.3907589749182967
+2022-05-11,Core CPI (YoY)  (Apr),Core CPI (YoY),medium,inflation,6.2%,6.0%,0.20000000000000018,1,0.20000000000000018,0.19867985355975767
+2022-05-11,CPI (MoM)  (Apr),CPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.8660254037844387
+2022-05-11,CPI (YoY)  (Apr),CPI (YoY),high,inflation,8.3%,8.1%,0.20000000000000107,1,0.20000000000000107,1.3055824196677448
+2022-05-11,Core CPI (MoM)  (Apr),Core CPI (MoM),high,inflation,0.6%,0.4%,0.19999999999999996,1,0.19999999999999996,1.4142135623730947
+2022-05-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,343K","1,380K",-37000.0,-1,37000.0,0.37864388391236925
+2022-05-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,203K,195K,8000.0,-1,-8000.0,-0.1272921499864435
+2022-05-12,Core PPI (MoM)  (Apr),Core PPI (MoM),medium,inflation,0.4%,0.6%,-0.19999999999999996,1,-0.19999999999999996,-0.7661308776828738
+2022-05-12,PPI (MoM)  (Apr),PPI (MoM),high,inflation,0.5%,0.5%,0.0,1,0.0,-0.37832495422898865
+2022-05-13,Import Price Index (MoM)  (Apr),Import Price Index (MoM),medium,inflation,0.0%,0.6%,-0.6,1,-0.6,-1.355544171172596
+2022-05-13,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,59.1,64.0,-4.899999999999999,1,-4.899999999999999,-1.2884971389259576
+2022-05-13,Export Price Index (MoM)  (Apr),Export Price Index (MoM),medium,inflation,0.6%,0.7%,-0.09999999999999998,1,-0.09999999999999998,-0.4565137486915649
+2022-05-16,NY Empire State Manufacturing Index  (May),NY Empire State Manufacturing Index,medium,growth,-11.60,17.00,-28.6,1,-28.6,-0.9464159623548021
+2022-05-17,Core Retail Sales (MoM)  (Apr),Core Retail Sales (MoM),high,growth,0.6%,0.4%,0.19999999999999996,1,0.19999999999999996,0.1687196052323954
+2022-05-17,Retail Sales (MoM)  (Apr),Retail Sales (MoM),high,growth,0.9%,0.9%,0.0,1,0.0,0.03399447068245025
+2022-05-18,Building Permits  (Apr),Building Permits,medium,growth,1.819M,1.812M,7000.0,1,7000.0,-1.115015827678417
+2022-05-18,Housing Starts  (Apr),Housing Starts,medium,growth,1.724M,1.765M,-41000.0,1,-41000.0,-1.12630904782109
+2022-05-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,200K,18000.0,-1,-18000.0,-0.5861154849352898
+2022-05-19,Existing Home Sales  (Apr),Existing Home Sales,high,growth,5.61M,5.65M,-40000.0,1,-40000.0,-0.16983250824416293
+2022-05-19,Philadelphia Fed Manufacturing Index  (May),Philadelphia Fed Manufacturing Index,high,growth,2.6,16.0,-13.4,1,-13.4,-2.024326306628493
+2022-05-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,317K","1,320K",-3000.0,-1,3000.0,-0.07216817034960639
+2022-05-24,New Home Sales  (Apr),New Home Sales,high,growth,591K,750K,-159000.0,1,-159000.0,-4.3601897450163944
+2022-05-25,Core Durable Goods Orders (MoM)  (Apr),Core Durable Goods Orders (MoM),medium,growth,0.3%,0.6%,-0.3,1,-0.3,-0.2626128657194451
+2022-05-25,Durable Goods Orders (MoM)  (Apr),Durable Goods Orders (MoM),high,growth,0.4%,0.6%,-0.19999999999999996,1,-0.19999999999999996,0.1703100844397609
+2022-05-26,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,8.1%,8.0%,0.09999999999999964,1,0.09999999999999964,-0.7833494518006404
+2022-05-26,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,5.10%,5.20%,-0.10000000000000053,1,-0.10000000000000053,-0.596039560679273
+2022-05-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,215K,-5000.0,-1,5000.0,0.5151961730682075
+2022-05-26,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,-1.5%,-1.3%,-0.19999999999999996,1,-0.19999999999999996,0.07738541255310352
+2022-05-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,346K","1,310K",36000.0,-1,-36000.0,-0.5886782953899631
+2022-05-27,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,58.4,59.1,-0.7000000000000028,1,-0.7000000000000028,0.05563610591764272
+2022-05-27,Core PCE Price Index (YoY)  (Apr),Core PCE Price Index (YoY),high,inflation,4.9%,4.9%,0.0,1,0.0,-0.2886751345948167
+2022-05-31,Chicago PMI  (May),Chicago PMI,high,growth,60.3,55.0,5.299999999999997,1,5.299999999999997,0.947879065650686
+2022-05-31,CB Consumer Confidence  (May),CB Consumer Confidence,high,growth,106.4,103.9,2.5,1,2.5,1.7817416127494947
+2022-06-01,ISM Manufacturing Prices  (May),ISM Manufacturing Prices,high,growth,82.2,83.0,-0.7999999999999972,1,-0.7999999999999972,-0.2899405085234188
+2022-06-01,JOLTS Job Openings  (Apr),JOLTS Job Openings,high,labor,11.400M,11.400M,0.0,1,0.0,-0.5587324207004994
+2022-06-01,ISM Manufacturing Employment  (May),ISM Manufacturing Employment,medium,growth,49.6,56.0,-6.399999999999999,1,-6.399999999999999,-1.5316723249088986
+2022-06-01,ISM Manufacturing PMI  (May),ISM Manufacturing PMI,high,growth,56.1,54.5,1.6000000000000014,1,1.6000000000000014,2.0581819489531803
+2022-06-02,Factory Orders (MoM)  (Apr),Factory Orders (MoM),medium,growth,0.3%,0.7%,-0.39999999999999997,1,-0.39999999999999997,-1.3436298769716315
+2022-06-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,309K","1,325K",-16000.0,-1,16000.0,0.1325930751560059
+2022-06-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,200K,210K,-10000.0,-1,10000.0,0.7398648778963521
+2022-06-02,Unit Labor Costs (QoQ)  (Q1),Unit Labor Costs (QoQ),medium,inflation,12.6%,11.6%,1.0,1,1.0,0.43260096823634786
+2022-06-02,ADP Nonfarm Employment Change  (May),ADP Nonfarm Employment Change,high,labor,128K,300K,-172000.0,1,-172000.0,-0.4248070093643738
+2022-06-03,Private Nonfarm Payrolls  (May),Private Nonfarm Payrolls,medium,labor,333K,325K,8000.0,1,8000.0,-0.3426284495890627
+2022-06-03,Nonfarm Payrolls  (May),Nonfarm Payrolls,high,labor,390K,325K,65000.0,1,65000.0,-0.04253576558686669
+2022-06-03,Average Hourly Earnings (YoY) (YoY)  (May),Average Hourly Earnings (YoY) (YoY),medium,labor,5.2%,5.2%,0.0,1,0.0,-0.16262312563634812
+2022-06-03,Average Hourly Earnings (MoM)  (May),Average Hourly Earnings (MoM),high,labor,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,-0.20826304035018703
+2022-06-03,ISM Non-Manufacturing PMI  (May),ISM Non-Manufacturing PMI,high,growth,55.9,56.4,-0.5,1,-0.5,0.6486190374254863
+2022-06-03,Unemployment Rate  (May),Unemployment Rate,high,labor,3.6%,3.5%,0.10000000000000009,-1,-0.10000000000000009,-1.0434983894999024
+2022-06-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,306K","1,305K",1000.0,-1,-1000.0,-0.10572362322478047
+2022-06-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,210K,19000.0,-1,-19000.0,-0.692353649292347
+2022-06-10,Core CPI (MoM)  (May),Core CPI (MoM),high,inflation,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,0.39562828403747213
+2022-06-10,CPI (YoY)  (May),CPI (YoY),high,inflation,8.6%,8.3%,0.29999999999999893,1,0.29999999999999893,1.9999999999999811
+2022-06-10,Core CPI (YoY)  (May),Core CPI (YoY),medium,inflation,6.0%,5.9%,0.09999999999999964,1,0.09999999999999964,-0.27386127875258465
+2022-06-10,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,50.2,58.0,-7.799999999999997,1,-7.799999999999997,-2.041425245781643
+2022-06-10,CPI (MoM)  (May),CPI (MoM),high,inflation,1.0%,0.7%,0.30000000000000004,1,0.30000000000000004,4.38178046004133
+2022-06-14,Core PPI (MoM)  (May),Core PPI (MoM),medium,inflation,0.5%,0.6%,-0.09999999999999998,1,-0.09999999999999998,-0.3838859479749573
+2022-06-14,PPI (MoM)  (May),PPI (MoM),high,inflation,0.8%,0.8%,0.0,1,0.0,-0.3429971702850176
+2022-06-15,Export Price Index (MoM)  (May),Export Price Index (MoM),medium,inflation,2.8%,1.3%,1.4999999999999998,1,1.4999999999999998,0.5016709161963607
+2022-06-15,NY Empire State Manufacturing Index  (Jun),NY Empire State Manufacturing Index,medium,growth,-1.20,3.00,-4.2,1,-4.2,0.3519478877248175
+2022-06-15,Import Price Index (MoM)  (May),Import Price Index (MoM),medium,inflation,0.6%,1.1%,-0.5000000000000001,1,-0.5000000000000001,-0.8426548012644086
+2022-06-15,Retail Sales (MoM)  (May),Retail Sales (MoM),high,growth,-0.3%,0.2%,-0.5,1,-0.5,-0.3610759576551029
+2022-06-15,Core Retail Sales (MoM)  (May),Core Retail Sales (MoM),high,growth,0.5%,0.8%,-0.30000000000000004,1,-0.30000000000000004,-0.12199651155458636
+2022-06-16,Housing Starts  (May),Housing Starts,medium,growth,1.549M,1.701M,-152000.0,1,-152000.0,-2.6757309176863293
+2022-06-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,312K","1,302K",10000.0,-1,-10000.0,-0.2309830099803004
+2022-06-16,Philadelphia Fed Manufacturing Index  (Jun),Philadelphia Fed Manufacturing Index,high,growth,-3.3,5.5,-8.8,1,-8.8,-0.8115627618756469
+2022-06-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,215K,14000.0,-1,-14000.0,-0.424969533699513
+2022-06-16,Building Permits  (May),Building Permits,medium,growth,1.695M,1.785M,-90000.0,1,-90000.0,-2.1659027356090794
+2022-06-17,Industrial Production (MoM)  (May),Industrial Production (MoM),medium,growth,0.2%,0.4%,-0.2,1,-0.2,-0.7817760644189741
+2022-06-21,Existing Home Sales  (May),Existing Home Sales,high,growth,5.41M,5.39M,20000.0,1,20000.0,0.09048059922582975
+2022-06-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,315K","1,315K",0.0,-1,-0.0,-0.08138561013842821
+2022-06-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,227K,2000.0,-1,-2000.0,0.18550784668975556
+2022-06-24,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,50.0,50.2,-0.20000000000000284,1,-0.20000000000000284,0.34149657717189447
+2022-06-24,New Home Sales  (May),New Home Sales,high,growth,696K,588K,108000.0,1,108000.0,1.7647390115819044
+2022-06-27,Core Durable Goods Orders (MoM)  (May),Core Durable Goods Orders (MoM),medium,growth,0.7%,0.3%,0.39999999999999997,1,0.39999999999999997,0.8113194670734641
+2022-06-27,Durable Goods Orders (MoM)  (May),Durable Goods Orders (MoM),high,growth,0.7%,0.1%,0.6,1,0.6,1.0522681076731655
+2022-06-28,CB Consumer Confidence  (Jun),CB Consumer Confidence,high,growth,98.7,100.4,-1.7000000000000028,1,-1.7000000000000028,-1.968229026671609
+2022-06-29,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,-1.6%,-1.5%,-0.10000000000000009,1,-0.10000000000000009,0.14285714285714263
+2022-06-29,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,8.3%,8.1%,0.20000000000000107,1,0.20000000000000107,-0.4472135954999549
+2022-06-29,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,5.20%,5.10%,0.10000000000000053,1,0.10000000000000053,1.2278812270298471
+2022-06-30,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,328K","1,310K",18000.0,-1,-18000.0,-0.34579812337432997
+2022-06-30,Chicago PMI  (Jun),Chicago PMI,high,growth,56.0,58.0,-2.0,1,-2.0,-0.4046479333314538
+2022-06-30,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,228K,3000.0,-1,-3000.0,0.13072345159745594
+2022-06-30,Core PCE Price Index (YoY)  (May),Core PCE Price Index (YoY),high,inflation,4.7%,4.8%,-0.09999999999999964,1,-0.09999999999999964,-1.3055824196677321
+2022-07-01,ISM Manufacturing PMI  (Jun),ISM Manufacturing PMI,high,growth,53.0,54.9,-1.8999999999999986,1,-1.8999999999999986,-0.9134014368063834
+2022-07-01,ISM Manufacturing Prices  (Jun),ISM Manufacturing Prices,high,growth,78.5,81.0,-2.5,1,-2.5,-0.48808930292454433
+2022-07-05,Factory Orders (MoM)  (May),Factory Orders (MoM),medium,growth,1.6%,0.5%,1.1,1,1.1,1.3955068445191268
+2022-07-06,ISM Non-Manufacturing PMI  (Jun),ISM Non-Manufacturing PMI,high,growth,55.3,54.3,1.0,1,1.0,1.2313410531018507
+2022-07-06,JOLTS Job Openings  (May),JOLTS Job Openings,high,labor,11.254M,11.000M,254000.0,1,254000.0,0.10327717264252312
+2022-07-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,375K","1,327K",48000.0,-1,-48000.0,-0.7899373597703121
+2022-07-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,235K,230K,5000.0,-1,-5000.0,0.02404568789110893
+2022-07-08,Private Nonfarm Payrolls  (Jun),Private Nonfarm Payrolls,medium,labor,381K,240K,141000.0,1,141000.0,0.418376769395243
+2022-07-08,Average Hourly Earnings (YoY) (YoY)  (Jun),Average Hourly Earnings (YoY) (YoY),medium,labor,5.1%,5.0%,0.09999999999999964,1,0.09999999999999964,0.0755497356519368
+2022-07-08,Nonfarm Payrolls  (Jun),Nonfarm Payrolls,high,labor,372K,268K,104000.0,1,104000.0,0.15764853085549718
+2022-07-08,Unemployment Rate  (Jun),Unemployment Rate,high,labor,3.6%,3.6%,0.0,-1,-0.0,-0.12539246564387935
+2022-07-08,Average Hourly Earnings (MoM)  (Jun),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,0.19316685232156408
+2022-07-13,Core CPI (YoY)  (Jun),Core CPI (YoY),medium,inflation,5.9%,5.7%,0.20000000000000018,1,0.20000000000000018,0.253184841770918
+2022-07-13,Core CPI (MoM)  (Jun),Core CPI (MoM),high,inflation,0.7%,0.6%,0.09999999999999998,1,0.09999999999999998,0.36273812505500586
+2022-07-13,CPI (MoM)  (Jun),CPI (MoM),high,inflation,1.3%,1.1%,0.19999999999999996,1,0.19999999999999996,0.9128709291752762
+2022-07-13,CPI (YoY)  (Jun),CPI (YoY),high,inflation,9.1%,8.8%,0.29999999999999893,1,0.29999999999999893,1.3762047064079437
+2022-07-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,244K,235K,9000.0,-1,-9000.0,-0.18890724314851454
+2022-07-14,PPI (MoM)  (Jun),PPI (MoM),high,inflation,1.1%,0.8%,0.30000000000000004,1,0.30000000000000004,0.8208798329594231
+2022-07-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,331K","1,383K",-52000.0,-1,52000.0,0.7497388149628833
+2022-07-14,Core PPI (MoM)  (Jun),Core PPI (MoM),medium,inflation,0.4%,0.5%,-0.09999999999999998,1,-0.09999999999999998,-0.35229742431261823
+2022-07-15,Import Price Index (MoM)  (Jun),Import Price Index (MoM),medium,inflation,0.2%,0.7%,-0.49999999999999994,1,-0.49999999999999994,-0.7327665472917565
+2022-07-15,Industrial Production (MoM)  (Jun),Industrial Production (MoM),medium,growth,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-0.8458888522202896
+2022-07-15,Retail Sales (MoM)  (Jun),Retail Sales (MoM),high,growth,1.0%,0.8%,0.19999999999999996,1,0.19999999999999996,0.2742071041190326
+2022-07-15,Core Retail Sales (MoM)  (Jun),Core Retail Sales (MoM),high,growth,1.0%,0.6%,0.4,1,0.4,0.3198290619354619
+2022-07-15,Export Price Index (MoM)  (Jun),Export Price Index (MoM),medium,inflation,0.7%,1.2%,-0.5,1,-0.5,-0.7869670940186175
+2022-07-15,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,51.1,49.9,1.2000000000000028,1,1.2000000000000028,0.7075827230733674
+2022-07-15,NY Empire State Manufacturing Index  (Jul),NY Empire State Manufacturing Index,medium,growth,11.10,-2.00,13.1,1,13.1,1.2139826759932768
+2022-07-19,Housing Starts  (Jun),Housing Starts,medium,growth,1.559M,1.580M,-21000.0,1,-21000.0,-0.09445900764758175
+2022-07-19,Building Permits  (Jun),Building Permits,medium,growth,1.685M,1.650M,35000.0,1,35000.0,-0.13046126227351676
+2022-07-20,Existing Home Sales  (Jun),Existing Home Sales,high,growth,5.12M,5.38M,-260000.0,1,-260000.0,-1.2021707345511035
+2022-07-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,384K","1,340K",44000.0,-1,-44000.0,-0.7390044420098631
+2022-07-21,Philadelphia Fed Manufacturing Index  (Jul),Philadelphia Fed Manufacturing Index,high,growth,-12.3,-2.5,-9.8,1,-9.8,-0.8186924519864325
+2022-07-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,251K,240K,11000.0,-1,-11000.0,-0.29372079690095076
+2022-07-26,CB Consumer Confidence  (Jul),CB Consumer Confidence,high,growth,95.7,97.2,-1.5,1,-1.5,-1.238228576252064
+2022-07-26,New Home Sales  (Jun),New Home Sales,high,growth,590K,660K,-70000.0,1,-70000.0,-0.6928935851536558
+2022-07-27,Core Durable Goods Orders (MoM)  (Jun),Core Durable Goods Orders (MoM),medium,growth,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.23628640567896586
+2022-07-27,Durable Goods Orders (MoM)  (Jun),Durable Goods Orders (MoM),high,growth,1.9%,-0.5%,2.4,1,2.4,2.9144813721806497
+2022-07-27,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,2.50%,2.50%,0.0,1,0.0,-0.5
+2022-07-28,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,-0.9%,0.5%,-1.4,1,-1.4,-0.9031571931885619
+2022-07-28,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,8.9%,7.9%,1.0,1,1.0,1.5513435037626788
+2022-07-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,256K,253K,3000.0,-1,-3000.0,0.1517642149562944
+2022-07-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,359K","1,380K",-21000.0,-1,21000.0,0.28295551337616465
+2022-07-28,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,4.40%,4.50%,-0.09999999999999964,1,-0.09999999999999964,-0.7128324356402465
+2022-07-29,Core PCE Price Index (MoM)  (Jun),Core PCE Price Index (MoM),high,inflation,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,3.0237157840738162
+2022-07-29,Chicago PMI  (Jul),Chicago PMI,high,growth,52.1,55.0,-2.8999999999999986,1,-2.8999999999999986,-0.5321885329203614
+2022-07-29,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,51.5,51.1,0.3999999999999986,1,0.3999999999999986,0.44553440341517764
+2022-07-29,Core PCE Price Index (YoY)  (Jun),Core PCE Price Index (YoY),high,inflation,4.8%,4.7%,0.09999999999999964,1,0.09999999999999964,0.9999999999999918
+2022-08-01,ISM Manufacturing Prices  (Jul),ISM Manufacturing Prices,high,growth,60.0,74.3,-14.299999999999997,1,-14.299999999999997,-2.0910215765031417
+2022-08-01,ISM Manufacturing PMI  (Jul),ISM Manufacturing PMI,high,growth,52.8,52.0,0.7999999999999972,1,0.7999999999999972,1.0244853867356125
+2022-08-02,JOLTS Job Openings  (Jun),JOLTS Job Openings,high,labor,10.698M,11.000M,-302000.0,1,-302000.0,-1.358992684190051
+2022-08-03,Factory Orders (MoM)  (Jun),Factory Orders (MoM),medium,growth,2.0%,1.1%,0.8999999999999999,1,0.8999999999999999,0.8231033806209922
+2022-08-03,ISM Non-Manufacturing PMI  (Jul),ISM Non-Manufacturing PMI,high,growth,56.7,53.5,3.200000000000003,1,3.200000000000003,1.9631196630675771
+2022-08-04,Initial Jobless Claims,Initial Jobless Claims,high,labor,260K,259K,1000.0,-1,-1000.0,0.26117497121929173
+2022-08-04,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,416K","1,370K",46000.0,-1,-46000.0,-0.772286242400003
+2022-08-05,Average Hourly Earnings (YoY) (YoY)  (Jul),Average Hourly Earnings (YoY) (YoY),medium,labor,5.2%,4.9%,0.2999999999999998,1,0.2999999999999998,0.5672237418829332
+2022-08-05,Nonfarm Payrolls  (Jul),Nonfarm Payrolls,high,labor,528K,250K,278000.0,1,278000.0,1.1098014376991558
+2022-08-05,Private Nonfarm Payrolls  (Jul),Private Nonfarm Payrolls,medium,labor,471K,230K,241000.0,1,241000.0,0.9825665085372584
+2022-08-05,Unemployment Rate  (Jul),Unemployment Rate,high,labor,3.5%,3.6%,-0.10000000000000009,-1,0.10000000000000009,0.7054756215026596
+2022-08-05,Average Hourly Earnings (MoM)  (Jul),Average Hourly Earnings (MoM),high,labor,0.5%,0.3%,0.2,1,0.2,1.0245178397051427
+2022-08-09,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,10.8%,9.5%,1.3000000000000007,1,1.3000000000000007,0.6267210635945903
+2022-08-10,CPI (YoY)  (Jul),CPI (YoY),high,inflation,8.5%,8.7%,-0.1999999999999993,1,-0.1999999999999993,-2.806804457119199
+2022-08-10,Core CPI (YoY)  (Jul),Core CPI (YoY),medium,inflation,5.9%,6.1%,-0.1999999999999993,1,-0.1999999999999993,-1.9702760155977475
+2022-08-10,CPI (MoM)  (Jul),CPI (MoM),high,inflation,0.0%,0.2%,-0.2,1,-0.2,-2.9398736610366676
+2022-08-10,Core CPI (MoM)  (Jul),Core CPI (MoM),high,inflation,0.3%,0.5%,-0.2,1,-0.2,-2.0208992091258233
+2022-08-11,Initial Jobless Claims,Initial Jobless Claims,high,labor,262K,263K,-1000.0,-1,1000.0,0.37049500185329426
+2022-08-11,PPI (MoM)  (Jul),PPI (MoM),high,inflation,-0.5%,0.2%,-0.7,1,-0.7,-3.1997570811158864
+2022-08-11,Core PPI (MoM)  (Jul),Core PPI (MoM),medium,inflation,0.2%,0.4%,-0.2,1,-0.2,-0.6546536707079773
+2022-08-11,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,428K","1,407K",21000.0,-1,-21000.0,-0.35801477309448315
+2022-08-12,Import Price Index (MoM)  (Jul),Import Price Index (MoM),medium,inflation,-1.4%,-1.0%,-0.3999999999999999,1,-0.3999999999999999,-0.4580161012188212
+2022-08-12,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,55.1,52.5,2.6000000000000014,1,2.6000000000000014,1.06011728569615
+2022-08-12,Export Price Index (MoM)  (Jul),Export Price Index (MoM),medium,inflation,-3.3%,-1.1%,-2.1999999999999997,1,-2.1999999999999997,-1.8026472486254161
+2022-08-15,NY Empire State Manufacturing Index  (Aug),NY Empire State Manufacturing Index,medium,growth,-31.30,5.50,-36.8,1,-36.8,-1.4947677911335961
+2022-08-16,Industrial Production (MoM)  (Jul),Industrial Production (MoM),medium,growth,0.6%,0.3%,0.3,1,0.3,0.36760731104690386
+2022-08-16,Housing Starts  (Jul),Housing Starts,medium,growth,1.446M,1.540M,-94000.0,1,-94000.0,-0.9943703828178373
+2022-08-16,Building Permits  (Jul),Building Permits,medium,growth,1.674M,1.650M,24000.0,1,24000.0,-0.2478991729235149
+2022-08-17,Retail Sales (MoM)  (Jul),Retail Sales (MoM),high,growth,0.0%,0.1%,-0.1,1,-0.1,-0.02692885370214235
+2022-08-17,Core Retail Sales (MoM)  (Jul),Core Retail Sales (MoM),high,growth,0.4%,-0.1%,0.5,1,0.5,0.3649294123187162
+2022-08-18,Existing Home Sales  (Jul),Existing Home Sales,high,growth,4.81M,4.89M,-80000.0,1,-80000.0,-0.19952993160500265
+2022-08-18,Philadelphia Fed Manufacturing Index  (Aug),Philadelphia Fed Manufacturing Index,high,growth,6.2,-5.0,11.2,1,11.2,1.660807506455509
+2022-08-18,Initial Jobless Claims,Initial Jobless Claims,high,labor,250K,265K,-15000.0,-1,15000.0,1.1714287628647915
+2022-08-18,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,437K","1,438K",-1000.0,-1,1000.0,0.0005004729929019486
+2022-08-23,New Home Sales  (Jul),New Home Sales,high,growth,511K,575K,-64000.0,1,-64000.0,-0.5553271223197599
+2022-08-24,Core Durable Goods Orders (MoM)  (Jul),Core Durable Goods Orders (MoM),medium,growth,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.22080765218089077
+2022-08-24,Durable Goods Orders (MoM)  (Jul),Durable Goods Orders (MoM),high,growth,0.0%,0.6%,-0.6,1,-0.6,-0.6195962299223711
+2022-08-25,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,9.0%,8.7%,0.3000000000000007,1,0.3000000000000007,-0.35477718584346124
+2022-08-25,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,-0.6%,-0.8%,0.20000000000000007,1,0.20000000000000007,0.5139611777520958
+2022-08-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,415K","1,442K",-27000.0,-1,27000.0,0.4235493205251706
+2022-08-25,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,4.40%,4.40%,0.0,1,0.0,0.2567762955065478
+2022-08-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,243K,253K,-10000.0,-1,10000.0,0.8432337744582
+2022-08-26,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,58.2,55.1,3.1000000000000014,1,3.1000000000000014,1.131282154105125
+2022-08-26,Core PCE Price Index (MoM)  (Jul),Core PCE Price Index (MoM),high,inflation,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-3.741657386773941
+2022-08-26,Core PCE Price Index (YoY)  (Jul),Core PCE Price Index (YoY),high,inflation,4.6%,4.7%,-0.10000000000000053,1,-0.10000000000000053,-1.1866111313364267
+2022-08-30,CB Consumer Confidence  (Aug),CB Consumer Confidence,high,growth,103.2,97.9,5.299999999999997,1,5.299999999999997,3.138861824836063
+2022-08-30,JOLTS Job Openings  (Jul),JOLTS Job Openings,high,labor,11.239M,10.475M,764000.0,1,764000.0,1.5360237235226866
+2022-08-31,ADP Nonfarm Employment Change  (Aug),ADP Nonfarm Employment Change,high,labor,132K,300K,-168000.0,1,-168000.0,-0.3754749547443931
+2022-08-31,Chicago PMI  (Aug),Chicago PMI,high,growth,52.2,52.0,0.20000000000000284,1,0.20000000000000284,0.10691996296698102
+2022-09-01,ISM Manufacturing Prices  (Aug),ISM Manufacturing Prices,high,growth,52.5,55.5,-3.0,1,-3.0,-0.21725863872481466
+2022-09-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,232K,248K,-16000.0,-1,16000.0,1.1681783264707053
+2022-09-01,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,10.2%,10.7%,-0.5,1,-0.5,-1.0483195859195675
+2022-09-01,ISM Manufacturing PMI  (Aug),ISM Manufacturing PMI,high,growth,52.8,52.0,0.7999999999999972,1,0.7999999999999972,0.9016974106156371
+2022-09-01,ISM Manufacturing Employment  (Aug),ISM Manufacturing Employment,medium,growth,54.2,49.0,5.200000000000003,1,5.200000000000003,1.9874040928108925
+2022-09-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,438K","1,438K",0.0,-1,-0.0,-0.02859575099124246
+2022-09-02,Average Hourly Earnings (MoM)  (Aug),Average Hourly Earnings (MoM),high,labor,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,-0.37129736914554784
+2022-09-02,Average Hourly Earnings (YoY) (YoY)  (Aug),Average Hourly Earnings (YoY) (YoY),medium,labor,5.2%,5.3%,-0.09999999999999964,1,-0.09999999999999964,-0.5239368319955825
+2022-09-02,Private Nonfarm Payrolls  (Aug),Private Nonfarm Payrolls,medium,labor,308K,300K,8000.0,1,8000.0,-0.5337086642054253
+2022-09-02,Factory Orders (MoM)  (Jul),Factory Orders (MoM),medium,growth,-1.0%,0.2%,-1.2,1,-1.2,-2.627517949455844
+2022-09-02,Unemployment Rate  (Aug),Unemployment Rate,high,labor,3.7%,3.5%,0.20000000000000018,-1,-0.20000000000000018,-1.9313889193776435
+2022-09-02,Nonfarm Payrolls  (Aug),Nonfarm Payrolls,high,labor,315K,300K,15000.0,1,15000.0,-0.48045982233654183
+2022-09-06,ISM Non-Manufacturing PMI  (Aug),ISM Non-Manufacturing PMI,high,growth,56.9,55.1,1.7999999999999972,1,1.7999999999999972,0.9713506436589504
+2022-09-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,240K,-18000.0,-1,18000.0,1.2441496998791812
+2022-09-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,473K","1,435K",38000.0,-1,-38000.0,-0.6638040152035884
+2022-09-13,CPI (YoY)  (Aug),CPI (YoY),high,inflation,8.3%,8.1%,0.20000000000000107,1,0.20000000000000107,0.5066917474620203
+2022-09-13,CPI (MoM)  (Aug),CPI (MoM),high,inflation,0.1%,-0.1%,0.2,1,0.2,0.8400268812903091
+2022-09-13,Core CPI (MoM)  (Aug),Core CPI (MoM),high,inflation,0.6%,0.3%,0.3,1,0.3,1.8480591388386798
+2022-09-13,Core CPI (YoY)  (Aug),Core CPI (YoY),medium,inflation,6.3%,6.1%,0.20000000000000018,1,0.20000000000000018,0.4166329271090054
+2022-09-14,PPI (MoM)  (Aug),PPI (MoM),high,inflation,-0.1%,-0.1%,0.0,1,0.0,-0.03360107525161233
+2022-09-14,Core PPI (MoM)  (Aug),Core PPI (MoM),medium,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.42874646285627216
+2022-09-15,Export Price Index (MoM)  (Aug),Export Price Index (MoM),medium,inflation,-1.6%,-1.2%,-0.40000000000000013,1,-0.40000000000000013,-0.3670245412904166
+2022-09-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,226K,-13000.0,-1,13000.0,0.9161461870710967
+2022-09-15,NY Empire State Manufacturing Index  (Sep),NY Empire State Manufacturing Index,medium,growth,-1.50,-13.00,11.5,1,11.5,1.0550465572827474
+2022-09-15,Import Price Index (MoM)  (Aug),Import Price Index (MoM),medium,inflation,-1.0%,-1.2%,0.19999999999999996,1,0.19999999999999996,0.8528028654224415
+2022-09-15,Retail Sales (MoM)  (Aug),Retail Sales (MoM),high,growth,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.17814530949575064
+2022-09-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,403K","1,475K",-72000.0,-1,72000.0,1.2044280952422606
+2022-09-15,Philadelphia Fed Manufacturing Index  (Sep),Philadelphia Fed Manufacturing Index,high,growth,-9.9,2.8,-12.7,1,-12.7,-1.1543226752825553
+2022-09-15,Industrial Production (MoM)  (Aug),Industrial Production (MoM),medium,growth,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-0.8530901495354998
+2022-09-15,Core Retail Sales (MoM)  (Aug),Core Retail Sales (MoM),high,growth,-0.3%,0.1%,-0.4,1,-0.4,-0.30563903513870283
+2022-09-16,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,59.5,60.0,-0.5,1,-0.5,0.026740684142313346
+2022-09-20,Housing Starts  (Aug),Housing Starts,medium,growth,1.575M,1.445M,130000.0,1,130000.0,1.92785608460236
+2022-09-20,Building Permits  (Aug),Building Permits,medium,growth,1.517M,1.610M,-93000.0,1,-93000.0,-1.6695691800539074
+2022-09-21,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,3.25%,3.25%,0.0,1,0.0,-0.4472135954999579
+2022-09-21,Existing Home Sales  (Aug),Existing Home Sales,high,growth,4.80M,4.70M,100000.0,1,100000.0,0.6854079730172942
+2022-09-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,379K","1,400K",-21000.0,-1,21000.0,0.3100045015393757
+2022-09-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,218K,-5000.0,-1,5000.0,0.43679962820109675
+2022-09-27,Core Durable Goods Orders (MoM)  (Aug),Core Durable Goods Orders (MoM),medium,growth,0.2%,0.2%,0.0,1,0.0,0.02310545630459002
+2022-09-27,New Home Sales  (Aug),New Home Sales,high,growth,685K,500K,185000.0,1,185000.0,2.557878387152711
+2022-09-27,Durable Goods Orders (MoM)  (Aug),Durable Goods Orders (MoM),high,growth,-0.2%,-0.4%,0.2,1,0.2,0.09324833572940996
+2022-09-27,CB Consumer Confidence  (Sep),CB Consumer Confidence,high,growth,108.0,104.5,3.5,1,3.5,1.1359860836851923
+2022-09-29,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,4.70%,4.40%,0.2999999999999998,1,0.2999999999999998,3.1397982950077075
+2022-09-29,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,-0.6%,-0.6%,0.0,1,0.0,0.3033256299230915
+2022-09-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,347K","1,388K",-41000.0,-1,41000.0,0.6451833311473001
+2022-09-29,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,9.1%,8.9%,0.1999999999999993,1,0.1999999999999993,-0.57391598866367
+2022-09-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,193K,215K,-22000.0,-1,22000.0,1.4117623663064838
+2022-09-30,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,58.6,59.5,-0.8999999999999986,1,-0.8999999999999986,-0.09184019672814989
+2022-09-30,Chicago PMI  (Sep),Chicago PMI,high,growth,45.7,51.8,-6.099999999999994,1,-6.099999999999994,-1.203834756789155
+2022-09-30,Core PCE Price Index (MoM)  (Aug),Core PCE Price Index (MoM),high,inflation,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,1.4666666666666666
+2022-09-30,Core PCE Price Index (YoY)  (Aug),Core PCE Price Index (YoY),high,inflation,4.9%,4.7%,0.20000000000000018,1,0.20000000000000018,1.9999999999999987
+2022-10-03,ISM Manufacturing Prices  (Sep),ISM Manufacturing Prices,high,growth,51.7,51.9,-0.19999999999999574,1,-0.19999999999999574,0.144642018248496
+2022-10-03,ISM Manufacturing PMI  (Sep),ISM Manufacturing PMI,high,growth,50.9,52.2,-1.3000000000000043,1,-1.3000000000000043,-0.6387639835464639
+2022-10-03,ISM Manufacturing Employment  (Sep),ISM Manufacturing Employment,medium,growth,48.7,53.0,-4.299999999999997,1,-4.299999999999997,-0.7075993561619286
+2022-10-04,JOLTS Job Openings  (Aug),JOLTS Job Openings,high,labor,10.053M,10.775M,-722000.0,1,-722000.0,-2.217829018582874
+2022-10-04,Factory Orders (MoM)  (Aug),Factory Orders (MoM),medium,growth,0.0%,0.2%,-0.2,1,-0.2,-0.5704356452719495
+2022-10-05,ISM Non-Manufacturing PMI  (Sep),ISM Non-Manufacturing PMI,high,growth,56.7,56.0,0.7000000000000028,1,0.7000000000000028,0.46493200584420963
+2022-10-05,ADP Nonfarm Employment Change  (Sep),ADP Nonfarm Employment Change,high,labor,208K,200K,8000.0,1,8000.0,0.2745489336071311
+2022-10-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,219K,203K,16000.0,-1,-16000.0,-0.8088590611988721
+2022-10-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,361K","1,345K",16000.0,-1,-16000.0,-0.3418188013338322
+2022-10-07,Average Hourly Earnings (MoM)  (Sep),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,0.09993755853278162
+2022-10-07,Private Nonfarm Payrolls  (Sep),Private Nonfarm Payrolls,medium,labor,288K,265K,23000.0,1,23000.0,-0.403364515126969
+2022-10-07,Unemployment Rate  (Sep),Unemployment Rate,high,labor,3.5%,3.7%,-0.20000000000000018,-1,0.20000000000000018,1.5118578920369101
+2022-10-07,Nonfarm Payrolls  (Sep),Nonfarm Payrolls,high,labor,263K,250K,13000.0,1,13000.0,-0.4616031152307066
+2022-10-07,Average Hourly Earnings (YoY) (YoY)  (Sep),Average Hourly Earnings (YoY) (YoY),medium,labor,5.0%,5.1%,-0.09999999999999964,1,-0.09999999999999964,-0.48942023225719716
+2022-10-12,PPI (MoM)  (Sep),PPI (MoM),high,inflation,0.4%,0.2%,0.2,1,0.2,0.5427682282919859
+2022-10-12,Core PPI (MoM)  (Sep),Core PPI (MoM),medium,inflation,0.3%,0.3%,0.0,1,0.0,0.0402748062220117
+2022-10-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,228K,225K,3000.0,-1,-3000.0,-0.04728156515740865
+2022-10-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,368K","1,365K",3000.0,-1,-3000.0,-0.11208651561701265
+2022-10-13,Core CPI (YoY)  (Sep),Core CPI (YoY),medium,inflation,6.6%,6.5%,0.09999999999999964,1,0.09999999999999964,-0.11189084777289408
+2022-10-13,CPI (MoM)  (Sep),CPI (MoM),high,inflation,0.4%,0.2%,0.2,1,0.2,0.7647191129018728
+2022-10-13,Core CPI (MoM)  (Sep),Core CPI (MoM),high,inflation,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,0.26666666666666666
+2022-10-13,CPI (YoY)  (Sep),CPI (YoY),high,inflation,8.2%,8.1%,0.09999999999999964,1,0.09999999999999964,-0.13537948868448535
+2022-10-14,Import Price Index (MoM)  (Sep),Import Price Index (MoM),medium,inflation,-1.2%,-1.1%,-0.09999999999999987,1,-0.09999999999999987,0.12115206069746928
+2022-10-14,Retail Sales (MoM)  (Sep),Retail Sales (MoM),high,growth,0.0%,0.2%,-0.2,1,-0.2,-0.1568771997554659
+2022-10-14,Export Price Index (MoM)  (Sep),Export Price Index (MoM),medium,inflation,-0.8%,-1.0%,0.19999999999999996,1,0.19999999999999996,0.020342606589911792
+2022-10-14,Core Retail Sales (MoM)  (Sep),Core Retail Sales (MoM),high,growth,0.1%,-0.1%,0.2,1,0.2,0.16984104478277828
+2022-10-14,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,59.8,59.0,0.7999999999999972,1,0.7999999999999972,0.42668783075549327
+2022-10-17,NY Empire State Manufacturing Index  (Oct),NY Empire State Manufacturing Index,medium,growth,-9.10,-4.00,-5.1,1,-5.1,0.15364863189005673
+2022-10-18,Industrial Production (MoM)  (Sep),Industrial Production (MoM),medium,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.45996430750559836
+2022-10-19,Housing Starts  (Sep),Housing Starts,medium,growth,1.439M,1.475M,-36000.0,1,-36000.0,-0.32260329613956273
+2022-10-19,Building Permits  (Sep),Building Permits,medium,growth,1.564M,1.530M,34000.0,1,34000.0,0.06892522820305028
+2022-10-20,Existing Home Sales  (Sep),Existing Home Sales,high,growth,4.71M,4.70M,10000.0,1,10000.0,0.1791768375155722
+2022-10-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,230K,-16000.0,-1,16000.0,1.0560352513515476
+2022-10-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,385K","1,375K",10000.0,-1,-10000.0,-0.2334274036320683
+2022-10-20,Philadelphia Fed Manufacturing Index  (Oct),Philadelphia Fed Manufacturing Index,high,growth,-8.7,-5.0,-3.6999999999999993,1,-3.6999999999999993,-0.09118554525499367
+2022-10-25,CB Consumer Confidence  (Oct),CB Consumer Confidence,high,growth,102.5,106.5,-4.0,1,-4.0,-2.1555180225835304
+2022-10-26,New Home Sales  (Sep),New Home Sales,high,growth,603K,585K,18000.0,1,18000.0,0.16891888826002227
+2022-10-27,Durable Goods Orders (MoM)  (Sep),Durable Goods Orders (MoM),high,growth,0.4%,0.6%,-0.19999999999999996,1,-0.19999999999999996,-0.2656844656620285
+2022-10-27,Core Durable Goods Orders (MoM)  (Sep),Core Durable Goods Orders (MoM),medium,growth,-0.5%,0.2%,-0.7,1,-0.7,-1.3612408386734873
+2022-10-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,220K,-3000.0,-1,3000.0,0.27608009828097707
+2022-10-27,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,2.6%,2.4%,0.20000000000000018,1,0.20000000000000018,0.47079306487319844
+2022-10-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,438K","1,388K",50000.0,-1,-50000.0,-0.9399230295037514
+2022-10-27,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,4.50%,4.50%,0.0,1,0.0,-0.07647191129018698
+2022-10-27,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,4.1%,5.3%,-1.2000000000000002,1,-1.2000000000000002,-4.077637225892779
+2022-10-28,Core PCE Price Index (YoY)  (Sep),Core PCE Price Index (YoY),high,inflation,5.1%,5.2%,-0.10000000000000053,1,-0.10000000000000053,-1.072993844098695
+2022-10-28,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,59.9,59.8,0.10000000000000142,1,0.10000000000000142,0.1962951753536197
+2022-10-28,Core PCE Price Index (MoM)  (Sep),Core PCE Price Index (MoM),high,inflation,0.5%,0.5%,0.0,1,0.0,0.11420804814403222
+2022-10-31,Chicago PMI  (Oct),Chicago PMI,high,growth,45.2,47.0,-1.7999999999999972,1,-1.7999999999999972,-0.1763482067861423
+2022-11-01,ISM Manufacturing Prices  (Oct),ISM Manufacturing Prices,high,growth,46.6,52.5,-5.899999999999999,1,-5.899999999999999,-0.617952841419735
+2022-11-01,JOLTS Job Openings  (Sep),JOLTS Job Openings,high,labor,10.717M,10.000M,717000.0,1,717000.0,1.1842051358303978
+2022-11-01,ISM Manufacturing PMI  (Oct),ISM Manufacturing PMI,high,growth,50.2,50.0,0.20000000000000284,1,0.20000000000000284,0.48129390995749344
+2022-11-01,ISM Manufacturing Employment  (Oct),ISM Manufacturing Employment,medium,growth,50.0,53.0,-3.0,1,-3.0,-0.3378080637272098
+2022-11-02,ADP Nonfarm Employment Change  (Oct),ADP Nonfarm Employment Change,high,labor,239K,195K,44000.0,1,44000.0,0.39493755857257495
+2022-11-02,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,4.00%,4.00%,0.0,1,0.0,-0.408248290463863
+2022-11-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,220K,-3000.0,-1,3000.0,0.27268089757776703
+2022-11-03,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,3.5%,4.1%,-0.5999999999999996,1,-0.5999999999999996,-0.9706467051988801
+2022-11-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,485K","1,450K",35000.0,-1,-35000.0,-0.6531151747069187
+2022-11-03,ISM Non-Manufacturing PMI  (Oct),ISM Non-Manufacturing PMI,high,growth,54.4,55.5,-1.1000000000000014,1,-1.1000000000000014,-0.26000825068355143
+2022-11-03,Factory Orders (MoM)  (Sep),Factory Orders (MoM),medium,growth,0.3%,0.3%,0.0,1,0.0,-0.2739389368510538
+2022-11-04,Private Nonfarm Payrolls  (Oct),Private Nonfarm Payrolls,medium,labor,233K,200K,33000.0,1,33000.0,-0.3150969270295561
+2022-11-04,Nonfarm Payrolls  (Oct),Nonfarm Payrolls,high,labor,261K,200K,61000.0,1,61000.0,-0.1439371232890799
+2022-11-04,Average Hourly Earnings (MoM)  (Oct),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5720775535473556
+2022-11-04,Unemployment Rate  (Oct),Unemployment Rate,high,labor,3.7%,3.6%,0.10000000000000009,-1,-0.10000000000000009,-0.8581163303210333
+2022-11-04,Average Hourly Earnings (YoY) (YoY)  (Oct),Average Hourly Earnings (YoY) (YoY),medium,labor,4.7%,4.7%,0.0,1,0.0,-0.17288521883894212
+2022-11-10,CPI (MoM)  (Oct),CPI (MoM),high,inflation,0.4%,0.6%,-0.19999999999999996,1,-0.19999999999999996,-2.1213203435596415
+2022-11-10,Core CPI (YoY)  (Oct),Core CPI (YoY),medium,inflation,6.3%,6.5%,-0.20000000000000018,1,-0.20000000000000018,-1.7077633607155702
+2022-11-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,493K","1,475K",18000.0,-1,-18000.0,-0.33859740846979436
+2022-11-10,Core CPI (MoM)  (Oct),Core CPI (MoM),high,inflation,0.3%,0.5%,-0.2,1,-0.2,-1.6480507967206075
+2022-11-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,225K,220K,5000.0,-1,-5000.0,-0.2047473563471201
+2022-11-10,CPI (YoY)  (Oct),CPI (YoY),high,inflation,7.7%,8.0%,-0.2999999999999998,1,-0.2999999999999998,-2.711088342345196
+2022-11-11,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,54.7,59.5,-4.799999999999997,1,-4.799999999999997,-1.3716706205738052
+2022-11-15,PPI (MoM)  (Oct),PPI (MoM),high,inflation,0.2%,0.4%,-0.2,1,-0.2,-0.6896552585345634
+2022-11-15,Core PPI (MoM)  (Oct),Core PPI (MoM),medium,inflation,0.0%,0.3%,-0.3,1,-0.3,-1.11483502943581
+2022-11-15,NY Empire State Manufacturing Index  (Nov),NY Empire State Manufacturing Index,medium,growth,4.50,-5.00,9.5,1,9.5,0.8776142573808074
+2022-11-16,Import Price Index (MoM)  (Oct),Import Price Index (MoM),medium,inflation,-0.2%,-0.4%,0.2,1,0.2,0.8088897765599126
+2022-11-16,Industrial Production (MoM)  (Oct),Industrial Production (MoM),medium,growth,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-0.8626621856275073
+2022-11-16,Export Price Index (MoM)  (Oct),Export Price Index (MoM),medium,inflation,-0.3%,-0.4%,0.10000000000000003,1,0.10000000000000003,-0.04530978977534089
+2022-11-16,Core Retail Sales (MoM)  (Oct),Core Retail Sales (MoM),high,growth,1.3%,0.4%,0.9,1,0.9,0.728400772644785
+2022-11-16,Retail Sales (MoM)  (Oct),Retail Sales (MoM),high,growth,1.3%,1.0%,0.30000000000000004,1,0.30000000000000004,0.4256342733230734
+2022-11-17,Building Permits  (Oct),Building Permits,medium,growth,1.526M,1.512M,14000.0,1,14000.0,-0.17341484506985994
+2022-11-17,Philadelphia Fed Manufacturing Index  (Nov),Philadelphia Fed Manufacturing Index,high,growth,-19.4,-6.2,-13.2,1,-13.2,-1.1201830059781281
+2022-11-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,507K","1,500K",7000.0,-1,-7000.0,-0.1357132460639402
+2022-11-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,225K,-3000.0,-1,3000.0,0.2769895759514624
+2022-11-17,Housing Starts  (Oct),Housing Starts,medium,growth,1.425M,1.410M,15000.0,1,15000.0,0.28754190183157896
+2022-11-18,Existing Home Sales  (Oct),Existing Home Sales,high,growth,4.43M,4.38M,50000.0,1,50000.0,0.38414951542651876
+2022-11-23,New Home Sales  (Oct),New Home Sales,high,growth,632K,570K,62000.0,1,62000.0,0.6150674069889861
+2022-11-23,Core Durable Goods Orders (MoM)  (Oct),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.1%,0.4,1,0.4,0.9151392277347385
+2022-11-23,Durable Goods Orders (MoM)  (Oct),Durable Goods Orders (MoM),high,growth,1.0%,0.4%,0.6,1,0.6,0.4958832566847624
+2022-11-23,Building Permits  (Oct),Building Permits,medium,growth,1.512M,1.526M,-14000.0,1,-14000.0,-0.5183748410724388
+2022-11-23,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,56.8,55.0,1.7999999999999972,1,1.7999999999999972,0.7836387186311532
+2022-11-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,240K,225K,15000.0,-1,-15000.0,-0.8161242562838299
+2022-11-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,551K","1,517K",34000.0,-1,-34000.0,-0.6274921883497022
+2022-11-29,CB Consumer Confidence  (Nov),CB Consumer Confidence,high,growth,100.2,100.0,0.20000000000000284,1,0.20000000000000284,-0.14830152379103542
+2022-11-30,Chicago PMI  (Nov),Chicago PMI,high,growth,37.2,47.0,-9.799999999999997,1,-9.799999999999997,-1.8916088869559016
+2022-11-30,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,2.9%,2.7%,0.19999999999999973,1,0.19999999999999973,0.44391582341491875
+2022-11-30,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,4.3%,4.1%,0.20000000000000018,1,0.20000000000000018,-0.07922215995297666
+2022-11-30,ADP Nonfarm Employment Change  (Nov),ADP Nonfarm Employment Change,high,labor,127K,200K,-73000.0,1,-73000.0,-0.09928073068431117
+2022-11-30,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,4.60%,4.50%,0.09999999999999964,1,0.09999999999999964,0.6567807448041993
+2022-11-30,JOLTS Job Openings  (Oct),JOLTS Job Openings,high,labor,10.334M,10.300M,34000.0,1,34000.0,-0.2878378695570436
+2022-12-01,ISM Manufacturing Prices  (Nov),ISM Manufacturing Prices,high,growth,43.0,47.5,-4.5,1,-4.5,-0.38903771389565134
+2022-12-01,Core PCE Price Index (MoM)  (Oct),Core PCE Price Index (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.0936965981495175
+2022-12-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,225K,235K,-10000.0,-1,10000.0,0.7177399178641036
+2022-12-01,Core PCE Price Index (YoY)  (Oct),Core PCE Price Index (YoY),high,inflation,5.0%,5.0%,0.0,1,0.0,-0.09523809523809562
+2022-12-01,ISM Manufacturing PMI  (Nov),ISM Manufacturing PMI,high,growth,49.0,49.8,-0.7999999999999972,1,-0.7999999999999972,-0.29259555194653786
+2022-12-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,608K","1,573K",35000.0,-1,-35000.0,-0.636677855070623
+2022-12-02,Nonfarm Payrolls  (Nov),Nonfarm Payrolls,high,labor,263K,200K,63000.0,1,63000.0,-0.12499569046084225
+2022-12-02,Unemployment Rate  (Nov),Unemployment Rate,high,labor,3.7%,3.7%,0.0,-1,-0.0,-0.06611073566849289
+2022-12-02,Average Hourly Earnings (YoY) (YoY)  (Nov),Average Hourly Earnings (YoY) (YoY),medium,labor,5.1%,4.6%,0.5,1,0.5,1.3509340484582042
+2022-12-02,Average Hourly Earnings (MoM)  (Nov),Average Hourly Earnings (MoM),high,labor,0.6%,0.3%,0.3,1,0.3,1.528186354916682
+2022-12-02,Private Nonfarm Payrolls  (Nov),Private Nonfarm Payrolls,medium,labor,221K,190K,31000.0,1,31000.0,-0.31438850842649485
+2022-12-05,ISM Non-Manufacturing PMI  (Nov),ISM Non-Manufacturing PMI,high,growth,56.5,53.3,3.200000000000003,1,3.200000000000003,1.5046885753350028
+2022-12-05,Factory Orders (MoM)  (Oct),Factory Orders (MoM),medium,growth,1.0%,0.7%,0.30000000000000004,1,0.30000000000000004,0.14943832684206906
+2022-12-07,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,2.4%,3.1%,-0.7000000000000002,1,-0.7000000000000002,-0.9367253061891987
+2022-12-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,671K","1,600K",71000.0,-1,-71000.0,-1.2938553301471951
+2022-12-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,230K,0.0,-1,-0.0,0.09547591349832774
+2022-12-09,PPI (MoM)  (Nov),PPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.28067307519222506
+2022-12-09,Core PPI (MoM)  (Nov),Core PPI (MoM),medium,inflation,0.4%,0.2%,0.2,1,0.2,0.9027995469336334
+2022-12-09,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,59.1,56.9,2.200000000000003,1,2.200000000000003,0.8818950975052051
+2022-12-13,CPI (MoM)  (Nov),CPI (MoM),high,inflation,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-1.685499656158105
+2022-12-13,CPI (MoM)  (Nov),CPI (MoM),high,inflation,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-1.443375672974064
+2022-12-13,Core CPI (YoY)  (Nov),Core CPI (YoY),medium,inflation,6.0%,6.1%,-0.09999999999999964,1,-0.09999999999999964,-0.9438798074485376
+2022-12-13,Core CPI (MoM)  (Nov),Core CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.8071051016126821
+2022-12-14,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,4.50%,4.50%,0.0,1,0.0,-0.3779644730092272
+2022-12-14,Import Price Index (MoM)  (Nov),Import Price Index (MoM),medium,inflation,-0.6%,-0.5%,-0.09999999999999998,1,-0.09999999999999998,0.042898309968572614
+2022-12-14,Export Price Index (MoM)  (Nov),Export Price Index (MoM),medium,inflation,-0.3%,-0.4%,0.10000000000000003,1,0.10000000000000003,-0.043414327876887364
+2022-12-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,671K","1,671K",0.0,-1,-0.0,0.04653549439692277
+2022-12-15,Retail Sales (MoM)  (Nov),Retail Sales (MoM),high,growth,-0.6%,-0.1%,-0.5,1,-0.5,-0.557125900882052
+2022-12-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,211K,230K,-19000.0,-1,19000.0,1.2676697716444336
+2022-12-15,NY Empire State Manufacturing Index  (Dec),NY Empire State Manufacturing Index,medium,growth,-11.20,-1.00,-10.2,1,-10.2,-0.19159643222268938
+2022-12-15,Core Retail Sales (MoM)  (Nov),Core Retail Sales (MoM),high,growth,-0.2%,0.2%,-0.4,1,-0.4,-0.40045474367962786
+2022-12-15,Philadelphia Fed Manufacturing Index  (Dec),Philadelphia Fed Manufacturing Index,high,growth,-13.8,-10.0,-3.8000000000000007,1,-3.8000000000000007,0.003927211726009663
+2022-12-15,Industrial Production (MoM)  (Nov),Industrial Production (MoM),medium,growth,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-0.7910442926672143
+2022-12-20,Housing Starts  (Nov),Housing Starts,medium,growth,1.427M,1.400M,27000.0,1,27000.0,0.4210401120611343
+2022-12-20,Building Permits  (Nov),Building Permits,medium,growth,1.342M,1.485M,-143000.0,1,-143000.0,-2.1747865121463157
+2022-12-21,Existing Home Sales  (Nov),Existing Home Sales,high,growth,4.09M,4.20M,-110000.0,1,-110000.0,-0.5278059130427659
+2022-12-21,CB Consumer Confidence  (Dec),CB Consumer Confidence,high,growth,108.3,101.0,7.299999999999997,1,7.299999999999997,2.5621093904109875
+2022-12-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,216K,222K,-6000.0,-1,6000.0,0.43707058216514777
+2022-12-22,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,3.2%,2.9%,0.30000000000000027,1,0.30000000000000027,0.5219438823382342
+2022-12-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,672K","1,683K",-11000.0,-1,11000.0,0.25044734959521686
+2022-12-22,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,4.70%,4.60%,0.10000000000000053,1,0.10000000000000053,0.6160916203971043
+2022-12-22,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,4.4%,4.3%,0.10000000000000053,1,0.10000000000000053,-0.2428539097311087
+2022-12-23,Core PCE Price Index (MoM)  (Nov),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.19963735237617264
+2022-12-23,Core PCE Price Index (YoY)  (Nov),Core PCE Price Index (YoY),high,inflation,4.7%,4.7%,0.0,1,0.0,-0.09086737992230778
+2022-12-23,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,59.7,59.1,0.6000000000000014,1,0.6000000000000014,0.339954572190863
+2022-12-23,New Home Sales  (Nov),New Home Sales,high,growth,640K,600K,40000.0,1,40000.0,0.34357579623276274
+2022-12-23,Core Durable Goods Orders (MoM)  (Nov),Core Durable Goods Orders (MoM),medium,growth,0.2%,0.1%,0.1,1,0.1,0.2631416969160815
+2022-12-23,Durable Goods Orders (MoM)  (Nov),Durable Goods Orders (MoM),high,growth,-2.1%,-0.6%,-1.5,1,-1.5,-1.5764563192900525
+2022-12-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,710K","1,686K",24000.0,-1,-24000.0,-0.4085874739676271
+2022-12-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,225K,225K,0.0,-1,-0.0,0.06067782255617429
+2022-12-30,Chicago PMI  (Dec),Chicago PMI,high,growth,44.9,40.0,4.899999999999999,1,4.899999999999999,1.3075828993923144

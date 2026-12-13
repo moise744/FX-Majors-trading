@@ -1,0 +1,5 @@
+mode discovery (2015-2023), source dukascopy
+AUDNZD: ALIGNED slope -24.18 bp/z (t -2.13, p 0.0166, Holm 0.0666; 1090 days) | DIVERGENT slope -24.71 (t -1.00; 461 days) | contrast p 0.4980 Holm 0.9960 | aligned negative years 6/7 {2016: np.float64(-113.8), 2018: np.float64(10.3), 2019: np.float64(-29.3), 2020: np.float64(-34.2), 2021: np.float64(-20.0), 2022: np.float64(-58.7), 2023: np.float64(-132.8)} -> FAIL
+     trades: aligned n 20, mean +114.1 pips, win 80% | divergent n 12, mean +73.4 pips
+EURGBP: ALIGNED slope -19.94 bp/z (t -1.16, p 0.1223, Holm 0.3670; 856 days) | DIVERGENT slope -80.06 (t -2.41; 290 days) | contrast p 0.9300 Holm 0.9960 | aligned negative years 5/5 {2016: np.float64(-87.3), 2018: np.float64(-153.4), 2020: np.float64(-140.3), 2021: np.float64(-44.1), 2022: np.float64(-44.4)} -> FAIL
+     trades: aligned n 20, mean +42.9 pips, win 65% | divergent n 7, mean +83.8 pips

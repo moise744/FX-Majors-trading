@@ -1,0 +1,13 @@
+source dukascopy, years 2015-2020; 616 trades (103/yr across 8 instruments)
+A trend+adds: mean net -0.262 R (gross -0.135), p 0.9894 Holm 1.0000 | coin-flip pooled mean -0.194, 95th -0.056, p 0.8112 Holm 1.0000
+net R by exit year {2015: -70.7, 2016: -83.9, 2017: -35.9, 2018: 38.9, 2019: -59.1, 2020: 49.3} -> positive 2/6; decay gate False -> FAIL
+how it feels: win 14%, avg win +4.97 R, avg loss -1.12 R, best +20.7 R, worst -2.5 R, top 10% of trades = nan% of total, longest losing run 84, units used {1.0: 255, 2.0: 162, 3.0: 90, 4.0: 109}
+  EURUSD: n 77, A -0.307 R (gross -0.204) | B no-adds -0.183 | D opposite -0.280 | coin 95th +0.040
+  USDJPY: n 75, A -0.428 R (gross -0.297) | B no-adds -0.128 | D opposite -0.524 | coin 95th -0.049
+  GBPUSD: n 78, A -0.119 R (gross +0.001) | B no-adds +0.007 | D opposite +0.176 | coin 95th +0.227
+  AUDUSD: n 63, A +0.014 R (gross +0.157) | B no-adds +0.011 | D opposite +0.018 | coin 95th +0.367
+  USDCAD: n 81, A -0.228 R (gross -0.087) | B no-adds -0.060 | D opposite +0.267 | coin 95th +0.500
+  USDCHF: n 75, A -0.578 R (gross -0.424) | B no-adds -0.350 | D opposite -0.120 | coin 95th -0.088
+  NZDUSD: n 74, A -0.179 R (gross -0.028) | B no-adds +0.037 | D opposite -0.097 | coin 95th +0.146
+  XAUUSD: n 93, A -0.240 R (gross -0.154) | B no-adds -0.179 | D opposite -0.096 | coin 95th +0.464
+pooled B (no adds) -0.106, D (opposite) -0.082 (instrument averages)

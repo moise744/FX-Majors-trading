@@ -1,0 +1,4 @@
+source dukascopy: HOL -3.37 bp (n 27) | GOTO +0.27 (n 142) | ORD +0.12 (n 350)
+FXI-61 PRIMARY: HOL -3.37 vs ORD +0.12, one-sided p 0.1612; HOL-ORD by year {2024: -5.19, 2025: -1.78} -> FAIL; short trade net +1.97 bp (win 56%)
+source fxcm: HOL +nan bp (n 0) | GOTO +18.76 (n 1) | ORD -1.85 (n 2)
+FXI-61 PRIMARY: HOL +nan vs ORD -1.85, one-sided p nan; HOL-ORD by year {2024: nan} -> FAIL; short trade net +nan bp (win nan%)

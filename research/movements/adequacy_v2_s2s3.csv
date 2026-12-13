@@ -1,0 +1,15 @@
+pair,scale,rate,fallback_k,rate_after,within
+EURUSD,S2,0.134,,,True
+EURUSD,S3,1.5,,,True
+USDJPY,S2,0.157,,,True
+USDJPY,S3,2.833,,,True
+GBPUSD,S2,0.152,,,True
+GBPUSD,S3,3.0,,,True
+USDCHF,S2,0.14,,,True
+USDCHF,S3,1.833,,,True
+USDCAD,S2,0.13,,,True
+USDCAD,S3,1.167,,,True
+AUDUSD,S2,0.129,,,True
+AUDUSD,S3,1.167,,,True
+NZDUSD,S2,0.132,,,True
+NZDUSD,S3,0.833,1.5,3.333,True

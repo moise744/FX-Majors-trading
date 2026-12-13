@@ -1,0 +1,46 @@
+area,check,status,detail
+2015,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2015,"frozen-quote share (runs >= 30 identical minutes, market open)",WARN,5.10%
+2015,"spread sanity (median, p99 in USD)",PASS,"median 0.31, p99 1.33, max 2.9"
+2015,minute jumps > 2% (bad-tick screen),PASS,1 minutes; largest 2.40% at 2015-07-20 01:29:00+00:00
+2016,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2016,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.94%
+2016,"spread sanity (median, p99 in USD)",PASS,"median 0.30, p99 2.29, max 3.0"
+2016,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.39% at 2016-09-02 12:30:00+00:00
+2017,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2017,"frozen-quote share (runs >= 30 identical minutes, market open)",WARN,5.05%
+2017,"spread sanity (median, p99 in USD)",PASS,"median 0.24, p99 2.34, max 3.0"
+2017,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.27% at 2017-04-23 22:00:00+00:00
+2018,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2018,"frozen-quote share (runs >= 30 identical minutes, market open)",WARN,5.03%
+2018,"spread sanity (median, p99 in USD)",PASS,"median 0.24, p99 0.82, max 3.0"
+2018,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 0.64% at 2018-04-06 12:30:00+00:00
+2019,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2019,"frozen-quote share (runs >= 30 identical minutes, market open)",WARN,5.02%
+2019,"spread sanity (median, p99 in USD)",PASS,"median 0.30, p99 1.18, max 3.0"
+2019,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.31% at 2019-06-30 22:00:00+00:00
+2020,rows / timestamps sorted / duplicates,PASS,"452,160 rows, 0 duplicates"
+2020,"frozen-quote share (runs >= 30 identical minutes, market open)",WARN,5.02%
+2020,"spread sanity (median, p99 in USD)",PASS,"median 0.41, p99 3.02, max 14.5"
+2020,minute jumps > 2% (bad-tick screen),PASS,1 minutes; largest 2.23% at 2020-03-15 22:00:00+00:00
+2021,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2021,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.94%
+2021,"spread sanity (median, p99 in USD)",PASS,"median 0.36, p99 1.08, max 5.2"
+2021,minute jumps > 2% (bad-tick screen),PASS,1 minutes; largest 2.69% at 2021-08-08 22:57:00+00:00
+2022,rows / timestamps sorted / duplicates,PASS,"449,280 rows, 0 duplicates"
+2022,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.52%
+2022,"spread sanity (median, p99 in USD)",PASS,"median 0.37, p99 0.80, max 4.2"
+2022,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.72% at 2022-02-27 23:00:00+00:00
+2023,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2023,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.94%
+2023,"spread sanity (median, p99 in USD)",PASS,"median 0.33, p99 1.33, max 5.9"
+2023,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.11% at 2023-05-03 22:00:00+00:00
+2024,rows / timestamps sorted / duplicates,PASS,"452,160 rows, 0 duplicates"
+2024,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.92%
+2024,"spread sanity (median, p99 in USD)",PASS,"median 0.38, p99 0.95, max 6.0"
+2024,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.02% at 2024-05-03 12:30:00+00:00
+2025,rows / timestamps sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2025,"frozen-quote share (runs >= 30 identical minutes, market open)",PASS,4.93%
+2025,"spread sanity (median, p99 in USD)",PASS,"median 0.59, p99 1.74, max 14.7"
+2025,minute jumps > 2% (bad-tick screen),PASS,0 minutes; largest 1.80% at 2025-04-22 22:00:00+00:00
+WB,monthly mean vs World Bank gold monthly average (< 1%),PASS,132 months; median |dev| 0.074%; max 0.727% in 2025-05; corr of monthly changes 0.9979

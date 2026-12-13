@@ -1,0 +1,28 @@
+prices ready
+US data releases USD index done
+US data releases gold done
+Fed Governor/VC policy speeches USD index done
+Fed Governor/VC policy speeches gold done
+Fed Chair policy speech/testimony USD index done
+Fed Chair policy speech/testimony gold done
+FOMC decision USD index done
+FOMC decision gold done
+GDT dairy results NZD index done
+
+ACTIVITY: share of the hour's EXTRA movement already done by minute k (1.0 = all of it); extra_var_ratio_60 = event vs normal hour
+                            event instrument   n  extra_var_ratio_60    A1    A2    A5   A15   A30  A60  A5_lo  A5_hi
+                 US data releases  USD index 718                2.19  0.52  0.54  0.64  0.73  0.80  1.0   0.53   0.83
+                 US data releases       gold 754                1.97  0.51  0.56  0.69  0.68  0.76  1.0   0.52   0.96
+  Fed Governor/VC policy speeches  USD index  69                0.79 -0.55 -1.00 -0.52 -0.38  0.55  1.0  -2.79   2.02
+  Fed Governor/VC policy speeches       gold  71                1.45 -0.02 -0.02 -0.03 -0.25 -0.75  1.0  -0.23   0.15
+Fed Chair policy speech/testimony  USD index  25                6.98  0.48  0.52  0.48  0.66  0.92  1.0   0.29   0.64
+Fed Chair policy speech/testimony       gold  26                3.97  0.58  0.73  0.97  1.28  1.71  1.0   0.57   1.89
+                    FOMC decision  USD index  46               26.89  0.24  0.33  0.36  0.56  0.69  1.0   0.27   0.46
+                    FOMC decision       gold  47               16.84  0.23  0.24  0.29  0.52  0.57  1.0   0.23   0.37
+                GDT dairy results  NZD index 130                2.21 -0.00 -0.01 -0.00  0.47  0.65  1.0  -0.04   0.03
+
+DIRECTION: share of the hour's directional move (per 1 sd of the signal) already done by minute k
+            event instrument   n  b60_bp   D1   D2    D5  D15  D30  D60  D5_lo  D5_hi  D15_lo  D15_hi
+ US data releases  USD index 718    0.79 1.28 1.40  1.42 0.98 1.60  1.0   0.84   4.13    0.33    1.56
+ US data releases       gold 754   -6.40 0.55 0.60  0.62 0.68 0.85  1.0   0.45   1.23    0.46    1.37
+GDT dairy results  NZD index 130    4.32 0.05 0.03 -0.04 0.73 1.01  1.0  -0.28   0.10    0.43    1.24

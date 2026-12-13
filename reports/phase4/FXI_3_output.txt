@@ -1,0 +1,10 @@
+S2 movements with controls: 927
+T1 burst IN window: movements 0.735 vs controls 0.702 (n 927) | p 0.0114 | years + 4/6 {2015: 0.04, 2016: 0.067, 2017: -0.03, 2018: -0.036, 2019: 0.007, 2020: 0.081}
+T2 burst in 2 h BEFORE: movements 0.586 vs controls 0.533 (n 927) | p 0.0006 | years + 4/6 {2015: 0.008, 2016: 0.138, 2017: -0.022, 2018: 0.089, 2019: -0.04, 2020: 0.092}
+T3 max intensity IN window: movements 1.597 vs controls 1.538 (n 893) | p 0.0570 | years + 4/6 {2015: -0.066, 2016: 0.095, 2017: 0.169, 2018: 0.046, 2019: -0.005, 2020: 0.084}
+T4 burst IN window, no-scheduled-trigger swings: movements 0.717 vs controls 0.684 (n 544) | p 0.0361 | years + 3/6 {2015: 0.015, 2016: 0.059, 2017: -0.01, 2018: -0.035, 2019: -0.019, 2020: 0.105}
+T5: 49.4% of 733 | p 0.6441 | years >50% 3/6 {2015: 0.5, 2016: 0.54, 2017: 0.57, 2018: 0.47, 2019: 0.42, 2020: 0.48}
+Holm: {'T1': np.float64(0.0456), 'T2': np.float64(0.003), 'T3': np.float64(0.114), 'T4': np.float64(0.1082), 'T5': np.float64(0.6441)}
+PASS: ['T1', 'T2']
+
+burst regions in movement windows: {'CN': 290, 'US': 280, 'JP': 202, 'CH': 191, 'NZ': 188, 'CA': 167, 'AU': 161, 'UK': 131, 'EA': 107}

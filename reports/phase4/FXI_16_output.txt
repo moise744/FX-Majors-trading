@@ -1,0 +1,7 @@
+source dukascopy; months 66; policy signal active 80% of currency-months
+T1 policy-cycle portfolio: -0.40%/yr net, Sharpe -0.08 | p 0.5776 Holm 1.0000 | years + 3/6 {2015: 2.09, 2016: -2.78, 2017: -7.54, 2018: 4.06, 2019: 3.32, 2020: -1.35} | 2019+2020 +1.96%
+T2 trend filtered by the cycle: -1.96%/yr vs unfiltered -4.70%/yr vs against-the-cycle -2.29%/yr | filtered-unfiltered +2.74%/yr | p 0.9126 Holm 1.0000 | years + 5/6 {2015: 4.28, 2016: -2.14, 2017: 0.93, 2018: 3.79, 2019: 4.83, 2020: 3.4} | 2019+2020 +8.23%
+T1: FAIL | T2: FAIL
+   policy          : worst month -3.99%, max drawdown -13.9%, $500 -> $486
+   filtered trend  : worst month -3.62%, max drawdown -13.1%, $500 -> $447
+   unfiltered trend: worst month -3.61%, max drawdown -22.0%, $500 -> $384

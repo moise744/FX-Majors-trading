@@ -1,0 +1,24 @@
+# --- Market / third-party data (never published) ---
+data/
+downloader/data/
+*.zip
+
+# --- Caches and large derived binaries ---
+*.pkl
+*.parquet
+*.feather
+*.h5
+
+# --- Python / tooling junk ---
+__pycache__/
+*.pyc
+.pytest_cache/
+*.stackdump
+**/logs/
+*.log
+*.err
+
+# --- Local settings and secrets ---
+.env
+.env.*
+*.key

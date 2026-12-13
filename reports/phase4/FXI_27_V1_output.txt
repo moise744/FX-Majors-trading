@@ -1,0 +1,7 @@
+source dukascopy, years 2021-2023
+AUDNZD: slope -12.50 bp of 20-day return per unit z (HAC t -0.82, p 0.2075, Holm 0.2075) | negative years 3/6 {2021: -3.66, 2022: -1.1, 2023: -143.98} | last two -145.08 -> FAIL
+   dose (20-day reversion in pips, by |z|): {'1-1.5': -3.1, '1.5-2': -1.0, '>=2': 45.4}
+   trade (|z|>=1.5, fade, exit at z=0 or 40 days, net of 2.6 pips): 13 trades, mean +21.2 pips, win 54%, worst -259.8 | random-entry 95th pct +70.9 | by year {2021: 113.9, 2022: -356.0, 2023: 517.9}
+EURGBP: slope -13.41 bp of 20-day return per unit z (HAC t -1.33, p 0.0923, Holm 0.1845) | negative years 3/6 {2021: -44.12, 2022: -42.67, 2023: -17.19} | last two -59.86 -> FAIL
+   dose (20-day reversion in pips, by |z|): {'1-1.5': 20.8, '1.5-2': 23.1, '>=2': 28.8}
+   trade (|z|>=1.5, fade, exit at z=0 or 40 days, net of 1.2 pips): 15 trades, mean +37.2 pips, win 67%, worst -356.1 | random-entry 95th pct +52.8 | by year {2021: -107.9, 2022: 596.9, 2023: 68.3}

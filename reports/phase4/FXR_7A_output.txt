@@ -1,0 +1,13 @@
+BI releases 2015-20 usable (Michigan days excluded): 44; non-zero surprises 22
+USDJPY BI 10:00 -> +5m: n 22, Spearman -0.010 (p 0.9662), halves -0.476 / -0.026, mean |move| 4.15 bp, mean move in surprise direction +0.27 bp, cost 1.10 bp
+USDJPY BI 10:00 -> +15m: n 22, Spearman -0.154 (p 0.4949), halves -0.310 / -0.260, mean |move| 7.06 bp, mean move in surprise direction -2.39 bp, cost 1.10 bp
+USDJPY BI 10:00 -> +30m: n 22, Spearman -0.110 (p 0.6256), halves -0.048 / -0.196, mean |move| 10.27 bp, mean move in surprise direction -1.12 bp, cost 1.10 bp
+USDJPY RetailSales 08:30 (scale) -> +5m: n 54, Spearman +0.520 (p 0.0001), halves +0.787 / +0.313, mean |move| 13.66 bp, mean move in surprise direction +8.14 bp, cost 2.20 bp
+USDJPY RetailSales 08:30 (scale) -> +15m: n 54, Spearman +0.524 (p 0.0000), halves +0.776 / +0.346, mean |move| 16.63 bp, mean move in surprise direction +10.49 bp, cost 2.20 bp
+USDJPY RetailSales 08:30 (scale) -> +30m: n 54, Spearman +0.434 (p 0.0010), halves +0.737 / +0.194, mean |move| 18.20 bp, mean move in surprise direction +10.73 bp, cost 2.20 bp
+EURUSD BI 10:00 -> +5m: n 22, Spearman +0.103 (p 0.6471), halves +0.071 / +0.106, mean |move| 4.31 bp, mean move in surprise direction +0.75 bp, cost 1.00 bp
+EURUSD BI 10:00 -> +15m: n 22, Spearman -0.160 (p 0.4774), halves -0.167 / -0.205, mean |move| 7.24 bp, mean move in surprise direction -1.27 bp, cost 1.00 bp
+EURUSD BI 10:00 -> +30m: n 22, Spearman -0.116 (p 0.6079), halves +0.357 / -0.172, mean |move| 9.48 bp, mean move in surprise direction -1.67 bp, cost 1.00 bp
+EURUSD RetailSales 08:30 (scale) -> +5m: n 54, Spearman +0.427 (p 0.0013), halves +0.743 / +0.194, mean |move| 12.43 bp, mean move in surprise direction +5.41 bp, cost 1.75 bp
+EURUSD RetailSales 08:30 (scale) -> +15m: n 54, Spearman +0.389 (p 0.0036), halves +0.746 / +0.129, mean |move| 14.22 bp, mean move in surprise direction +7.24 bp, cost 1.75 bp
+EURUSD RetailSales 08:30 (scale) -> +30m: n 54, Spearman +0.402 (p 0.0026), halves +0.758 / +0.260, mean |move| 16.69 bp, mean move in surprise direction +7.27 bp, cost 1.75 bp

@@ -1,0 +1,5 @@
+CPI releases 47; actual = consensus on 34%
+G1 (PRIMARY): firing 29, with a surprise 20, same side 30% (6/20), one-sided p 0.9793 -> FAIL; by |gap| tercile {'small': 0.43, 'mid': 0.33, 'large': 0.14}
+G2: firing 27, with a surprise 17, same side 65% (11/17), one-sided p 0.1662 -> FAIL; by |gap| tercile {'small': 0.67, 'mid': 0.6, 'large': 0.67}
+core CPI (descriptive) 2015-20: same side 56% (9/16)
+core CPI (descriptive) 2021-24: same side 42% (8/19)

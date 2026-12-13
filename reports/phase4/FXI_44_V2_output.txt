@@ -1,0 +1,3 @@
+source dukascopy, years 2024-2025
+ECB  EUR : event -2.92 bp (n 14, sd 19.4) vs placebo +1.92 (n 321) | diff by year {2024: -14.4, 2025: 2.0} | two-sided p 0.380 (descriptive)
+ECB  EUR : event +nan bp (n 0, sd nan) vs placebo +nan (n 0) | diff by year {} | two-sided p nan (descriptive)

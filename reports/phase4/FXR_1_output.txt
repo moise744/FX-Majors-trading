@@ -1,0 +1,20 @@
+boundary sample: NFP 2018-01-05 13:30 UTC, surprise -42000, S -0.69, Z -0.09 from 7 ingredients {'ADP Nonfarm Employment Change': np.float64(1.54), 'Initial Jobless Claims': np.float64(-0.21), 'Continuing Jobless Claims': np.float64(-0.58), 'CB Consumer Confidence': np.float64(-1.57), 'JOLTS Job Openings': np.float64(-0.18), 'Chicago PMI': np.float64(1.25), 'ISM Manufacturing Employment': np.float64(-0.88)}
+releases 72, scored 60, ingredients per release 6.7
+T1 Spearman(Z, NFP surprise) -0.193, one-sided p 0.9299 -> FAIL
+   ADP Nonfarm Employment Change    n  60 rho +0.116 p 0.379
+   Initial Jobless Claims           n  60 rho +0.147 p 0.261
+   Continuing Jobless Claims        n  60 rho -0.028 p 0.835
+   CB Consumer Confidence           n  59 rho -0.175 p 0.185
+   JOLTS Job Openings               n  57 rho -0.375 p 0.004
+   Chicago PMI                      n  59 rho -0.337 p 0.009
+   ISM Manufacturing Employment     n  48 rho -0.202 p 0.168
+
+USDJPY: sanity, USD move 08:29->09:30 vs NFP surprise: Spearman +0.339 (p 0.0086, n 59)
+  T2 trades 21 (median stop 23.9 bp): mean R worst-fill -0.821 (p 0.9985), stop-fill -0.511, win 24%, avg win +0.90 / loss -1.36 R, $ total at $15 -259
+   by year R: {2015: -0.66, 2016: -1.3, 2017: -1.04, 2018: 0.17, 2019: -1.86, 2020: -0.09}
+  random-direction 95th +0.022 -> T2 FAIL
+
+EURUSD: sanity, USD move 08:29->09:30 vs NFP surprise: Spearman +0.206 (p 0.1135, n 60)
+  T2 trades 21 (median stop 22.0 bp): mean R worst-fill -0.747 (p 0.9986), stop-fill -0.527, win 24%, avg win +0.68 / loss -1.19 R, $ total at $15 -235
+   by year R: {2015: -0.61, 2016: -0.75, 2017: -1.04, 2018: -0.76, 2019: -0.72, 2020: -0.24}
+  random-direction 95th -0.154 -> T2 FAIL

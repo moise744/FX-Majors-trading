@@ -1,0 +1,2 @@
+USDJPY: positive control first 3 min rho -0.370 | AFTER 13:02-14:00 rho -0.194 p 0.0005 Holm 0.0011 | by year {2015: -0.191, 2016: -0.092, 2017: -0.294, 2018: -0.31, 2019: -0.056, 2020: -0.167} -> PASS
+      trade |z|>=1 (n 94): net +2.95 bp, win 55%

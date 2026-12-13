@@ -1,0 +1,5 @@
+source dukascopy; V1 fix days 35
+H1 USD index 15:00-16:00 London on fix days: +0.87 bp (sd 25.9) p 0.5777 Holm 0.5777 | by year {2021: 10.76, 2022: -2.42, 2023: -6.35} -> FAIL
+H2 reversal rho(S, 16:00-17:00) +0.144 p 0.2042 Holm 0.4084 | by year {2021: 0.27, 2022: -0.03, 2023: -0.15} -> FAIL
+reported trade: buy EURUSD 15:00 -> 16:00 on fix days: mean -3.10 pips, win 57%, by year {2021: -14.74, 2022: 10.92, 2023: -5.69}
+reported placebo (mid-month 15:00-16:00): USD -0.17 bp

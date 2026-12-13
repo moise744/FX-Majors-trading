@@ -1,0 +1,7 @@
+days with signal 1428; mean IC -0.0254 (t -2.55) p 0.9945 Holm 1.0000
+IC by year {2015: -0.057, 2016: -0.0073, 2017: -0.0342, 2018: -0.0141, 2019: -0.0221, 2020: -0.0276} -> positive 0/6; decay gate False
+long-short: gross -771.7 bp/yr, net -1609.8 bp/yr (t -5.11) p 1.0000 Holm 1.0000; turnover 2.22/day; net by year {2015: -1899.0, 2016: -1253.0, 2017: -1544.0, 2018: -1253.0, 2019: -1564.0, 2020: -1609.0}
+RESULT: FAIL
+per-currency next-day rank corr: {'USD': np.float64(0.0051), 'EUR': np.float64(-0.0161), 'GBP': np.float64(-0.0359), 'JPY': np.float64(-0.0353), 'CHF': np.float64(-0.0621), 'CAD': np.float64(-0.0346), 'AUD': np.float64(-0.0012), 'NZD': np.float64(-0.0051)}
+Goldstein version (descriptive): mean IC -0.0161 (t -1.58)
+positive control, same-day tone vs same-day return: mean IC -0.0094 (t -0.91)

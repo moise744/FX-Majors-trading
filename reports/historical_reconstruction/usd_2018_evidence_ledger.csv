@@ -1,0 +1,483 @@
+date_parsed,event,event_type,importance,dimension,actual,forecast,raw_surprise,sign,signed_surprise,z_score
+2018-01-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,233K,236K,-3000.0,-1,3000.0,0.0409272754535029
+2018-01-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,937K","1,925K",12000.0,-1,-12000.0,-0.2834904669883971
+2018-02-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,953K","1,928K",25000.0,-1,-25000.0,-0.5668300805777521
+2018-02-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,238K,-8000.0,-1,8000.0,0.2881309774010844
+2018-02-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,923K","1,945K",-22000.0,-1,22000.0,0.7405697210373806
+2018-02-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,221K,236K,-15000.0,-1,15000.0,0.6638876459310827
+2018-02-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,230K,0.0,-1,-0.0,-0.3265986323710904
+2018-02-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,942K","1,925K",17000.0,-1,-17000.0,-0.438880658528012
+2018-02-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,875K","1,930K",-55000.0,-1,55000.0,1.7684465134602354
+2018-02-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,230K,-8000.0,-1,8000.0,0.2279211529192759
+2018-03-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,226K,-16000.0,-1,16000.0,0.7868621523390394
+2018-03-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,931K","1,930K",1000.0,-1,-1000.0,-0.12837502939176354
+2018-03-02,Michigan Consumer Sentiment  (Feb),Michigan Consumer Sentiment,medium,growth,99.7,99.5,0.20000000000000284,1,0.20000000000000284,-0.18763839770964924
+2018-03-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,220K,11000.0,-1,-11000.0,-1.2681084586573579
+2018-03-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,870K","1,921K",-51000.0,-1,51000.0,1.3789703018339137
+2018-03-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,226K,230K,-4000.0,-1,4000.0,-0.035933942263543996
+2018-03-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,879K","1,900K",-21000.0,-1,21000.0,0.36120402533138307
+2018-03-16,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,102.0,99.3,2.700000000000003,1,2.700000000000003,0.6849207963432618
+2018-03-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,225K,4000.0,-1,-4000.0,-0.640435724487767
+2018-03-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,828K","1,890K",-62000.0,-1,62000.0,1.5368391421033947
+2018-03-29,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,101.4,101.9,-0.5,1,-0.5,-0.5964919452287063
+2018-03-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,215K,230K,-15000.0,-1,15000.0,0.8774444435719968
+2018-03-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,871K","1,875K",-4000.0,-1,4000.0,-0.26515567335017304
+2018-04-02,ISM Manufacturing PMI  (Mar),ISM Manufacturing PMI,high,growth,59.3,60.1,-0.8000000000000043,1,-0.8000000000000043,-2.295987210669376
+2018-04-02,ISM Manufacturing Employment  (Mar),ISM Manufacturing Employment,medium,growth,57.3,54.5,2.799999999999997,1,2.799999999999997,1.1778437792381111
+2018-04-02,ISM Manufacturing Prices  (Mar),ISM Manufacturing Prices,high,growth,78.1,72.6,5.5,1,5.5,2.5999999999999943
+2018-04-04,Factory Orders (MoM)  (Feb),Factory Orders (MoM),medium,growth,1.2%,1.7%,-0.5,1,-0.5,-3.464101615137756
+2018-04-04,Durable Goods Orders (MoM),Durable Goods Orders (MoM),high,growth,3.0%,3.1%,-0.10000000000000009,1,-0.10000000000000009,-0.4902612396325589
+2018-04-04,ISM Non-Manufacturing PMI  (Mar),ISM Non-Manufacturing PMI,high,growth,58.8,59.0,-0.20000000000000284,1,-0.20000000000000284,-0.3394414288821228
+2018-04-04,ADP Nonfarm Employment Change  (Mar),ADP Nonfarm Employment Change,high,labor,241K,208K,33000.0,1,33000.0,-1.6772557387550693
+2018-04-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,242K,225K,17000.0,-1,-17000.0,-1.7065913759987945
+2018-04-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,808K","1,849K",-41000.0,-1,41000.0,0.8112205682506556
+2018-04-06,Unemployment Rate  (Mar),Unemployment Rate,high,labor,4.1%,4.0%,0.09999999999999964,-1,-0.09999999999999964,-1.1547005383792515
+2018-04-06,Private Nonfarm Payrolls  (Mar),Private Nonfarm Payrolls,medium,labor,102K,190K,-88000.0,1,-88000.0,-1.654766436392596
+2018-04-06,Nonfarm Payrolls  (Mar),Nonfarm Payrolls,high,labor,103K,193K,-90000.0,1,-90000.0,-1.519534199655618
+2018-04-06,Average Hourly Earnings (MoM)  (Mar),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,0.5773502691896257
+2018-04-10,PPI (MoM)  (Mar),PPI (MoM),high,inflation,0.3%,0.1%,0.19999999999999998,1,0.19999999999999998,1.2810252304406968
+2018-04-10,Core PPI (MoM)  (Mar),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.5298129428260174
+2018-04-11,Core CPI (YoY)  (Mar),Core CPI (YoY),medium,inflation,2.1%,2.1%,0.0,1,0.0,-1.1547005383792515
+2018-04-11,Core CPI (YoY)  (Mar),Core CPI (YoY),medium,inflation,2.1%,2.1%,0.0,1,0.0,-0.8660254037844386
+2018-04-11,CPI (YoY)  (Mar),CPI (YoY),high,inflation,2.4%,2.4%,0.0,1,0.0,-0.5773502691896256
+2018-04-11,CPI (MoM)  (Mar),CPI (MoM),high,inflation,-0.1%,0.0%,-0.1,1,-0.1,-0.8728715609439696
+2018-04-12,Import Price Index (MoM)  (Mar),Import Price Index (MoM),medium,inflation,0.0%,0.2%,-0.2,1,-0.2,-0.7593263966019991
+2018-04-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,233K,231K,2000.0,-1,-2000.0,-0.37648232675609655
+2018-04-12,Export Price Index (MoM)  (Mar),Export Price Index (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.2182178902359923
+2018-04-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,871K","1,848K",23000.0,-1,-23000.0,-1.107502480472295
+2018-04-13,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,97.8,100.6,-2.799999999999997,1,-2.799999999999997,-1.461225784120597
+2018-04-13,JOLTS Job Openings  (Feb),JOLTS Job Openings,high,labor,6.052M,6.110M,-58000.0,1,-58000.0,-0.30117562254021
+2018-04-16,Core Retail Sales (MoM)  (Mar),Core Retail Sales (MoM),high,growth,0.2%,0.2%,0.0,1,0.0,0.7559289460184543
+2018-04-16,Retail Sales (MoM)  (Mar),Retail Sales (MoM),high,growth,0.6%,0.4%,0.19999999999999996,1,0.19999999999999996,1.8898223650461357
+2018-04-16,NY Empire State Manufacturing Index  (Apr),NY Empire State Manufacturing Index,medium,growth,15.80,18.80,-3.0,1,-3.0,-0.6513257462909445
+2018-04-17,Building Permits  (Mar),Building Permits,medium,growth,1.354M,1.330M,24000.0,1,24000.0,-0.12065939548135232
+2018-04-17,Industrial Production (MoM)  (Mar),Industrial Production (MoM),medium,growth,0.5%,0.3%,0.2,1,0.2,-0.23448415270421957
+2018-04-17,Housing Starts  (Mar),Housing Starts,medium,growth,1.319M,1.270M,49000.0,1,49000.0,0.6823586133798043
+2018-04-19,Philadelphia Fed Manufacturing Index  (Apr),Philadelphia Fed Manufacturing Index,high,growth,23.2,20.8,2.3999999999999986,1,2.3999999999999986,0.530030701028479
+2018-04-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,863K","1,848K",15000.0,-1,-15000.0,-0.7955275463597706
+2018-04-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,232K,230K,2000.0,-1,-2000.0,-0.362806585280489
+2018-04-23,Existing Home Sales  (Mar),Existing Home Sales,high,growth,5.60M,5.55M,50000.0,1,50000.0,0.7053456158585982
+2018-04-23,Existing Home Sales (MoM)  (Mar),Existing Home Sales (MoM),medium,growth,1.1%,0.2%,0.9000000000000001,1,0.9000000000000001,0.5726113359449665
+2018-04-24,CB Consumer Confidence  (Apr),CB Consumer Confidence,high,growth,128.7,126.0,2.6999999999999886,1,2.6999999999999886,0.36916262242113457
+2018-04-24,New Home Sales  (Mar),New Home Sales,high,growth,694K,625K,69000.0,1,69000.0,3.5826949356008226
+2018-04-24,New Home Sales (MoM)  (Mar),New Home Sales (MoM),medium,growth,4.0%,1.9%,2.1,1,2.1,1.628952545213587
+2018-04-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,209K,230K,-21000.0,-1,21000.0,1.4662921518300398
+2018-04-26,Durable Goods Orders (MoM)  (Mar),Durable Goods Orders (MoM),high,growth,2.6%,1.6%,1.0,1,1.0,0.2715687292109811
+2018-04-26,Core Durable Goods Orders (MoM)  (Mar),Core Durable Goods Orders (MoM),medium,growth,0.0%,0.5%,-0.5,1,-0.5,-0.7593263966019992
+2018-04-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,837K","1,850K",-13000.0,-1,13000.0,0.07008014036952027
+2018-04-27,Core PCE Prices,Core PCE Prices,medium,inflation,2.50%,2.40%,0.10000000000000009,1,0.10000000000000009,8.813578979258006e-16
+2018-04-27,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,98.8,98.0,0.7999999999999972,1,0.7999999999999972,0.18308522890687
+2018-04-27,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,2.3%,2.0%,0.2999999999999998,1,0.2999999999999998,1.2001983962979583
+2018-04-27,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,2.0%,2.2%,-0.20000000000000018,1,-0.20000000000000018,-2.0
+2018-04-30,Chicago PMI  (Apr),Chicago PMI,high,growth,57.6,58.2,-0.6000000000000014,1,-0.6000000000000014,0.3945109970392489
+2018-05-01,ISM Manufacturing Prices  (Apr),ISM Manufacturing Prices,high,growth,79.3,78.6,0.7000000000000028,1,0.7000000000000028,-4.983246330323703
+2018-05-01,ISM Manufacturing PMI  (Apr),ISM Manufacturing PMI,high,growth,57.3,58.6,-1.3000000000000043,1,-1.3000000000000043,-1.604347207149844
+2018-05-01,ISM Manufacturing Employment  (Apr),ISM Manufacturing Employment,medium,growth,54.2,57.0,-2.799999999999997,1,-2.799999999999997,-0.9944791263051583
+2018-05-02,ADP Nonfarm Employment Change  (Apr),ADP Nonfarm Employment Change,high,labor,204K,200K,4000.0,1,4000.0,-3.6720508192631724
+2018-05-03,ISM Non-Manufacturing PMI  (Apr),ISM Non-Manufacturing PMI,high,growth,56.8,58.1,-1.3000000000000043,1,-1.3000000000000043,-0.8027511498318364
+2018-05-03,Factory Orders (MoM)  (Mar),Factory Orders (MoM),medium,growth,1.6%,1.3%,0.30000000000000004,1,0.30000000000000004,1.0552897060221729
+2018-05-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,211K,225K,-14000.0,-1,14000.0,0.8018445113606872
+2018-05-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,756K","1,838K",-82000.0,-1,82000.0,2.1705711577739053
+2018-05-04,Unemployment Rate  (Apr),Unemployment Rate,high,labor,3.9%,4.0%,-0.10000000000000009,-1,0.10000000000000009,2.5980762113533236
+2018-05-04,Private Nonfarm Payrolls  (Apr),Private Nonfarm Payrolls,medium,labor,168K,194K,-26000.0,1,-26000.0,-0.28196388672918576
+2018-05-04,Average Hourly Earnings (MoM)  (Apr),Average Hourly Earnings (MoM),high,labor,0.1%,0.2%,-0.1,1,-0.1,-1.5000000000000002
+2018-05-04,Nonfarm Payrolls  (Apr),Nonfarm Payrolls,high,labor,164K,189K,-25000.0,1,-25000.0,-0.277638895132354
+2018-05-08,JOLTS Job Openings  (Mar),JOLTS Job Openings,high,labor,6.550M,6.020M,530000.0,1,530000.0,1.875199412851492
+2018-05-09,PPI (MoM)  (Apr),PPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-0.4629100498862756
+2018-05-09,Core PPI (MoM)  (Apr),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,6.424167446426538e-17
+2018-05-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,790K","1,778K",12000.0,-1,-12000.0,-0.742391598614199
+2018-05-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,211K,219K,-8000.0,-1,8000.0,0.30131476325093315
+2018-05-10,Core CPI (YoY)  (Apr),Core CPI (YoY),medium,inflation,2.1%,2.2%,-0.10000000000000009,1,-0.10000000000000009,-2.556038601690775
+2018-05-10,CPI (YoY)  (Apr),CPI (YoY),high,inflation,2.5%,2.5%,0.0,1,0.0,-0.49999999999999994
+2018-05-10,Core CPI (MoM)  (Apr),Core CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-2.886751345948129
+2018-05-10,CPI (MoM)  (Apr),CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.7071067811865472
+2018-05-11,Export Price Index (MoM)  (Apr),Export Price Index (MoM),medium,inflation,0.6%,0.3%,0.3,1,0.3,0.7284927963857742
+2018-05-11,Import Price Index (MoM)  (Apr),Import Price Index (MoM),medium,inflation,0.3%,0.5%,-0.2,1,-0.2,-0.6324555320336759
+2018-05-11,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,98.8,98.5,0.29999999999999716,1,0.29999999999999716,-0.03046128220675979
+2018-05-15,Retail Sales (MoM)  (Apr),Retail Sales (MoM),high,growth,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,0.22699497253739317
+2018-05-15,Core Retail Sales (MoM)  (Apr),Core Retail Sales (MoM),high,growth,0.3%,0.5%,-0.2,1,-0.2,-0.21004201260420155
+2018-05-15,NY Empire State Manufacturing Index  (May),NY Empire State Manufacturing Index,medium,growth,20.10,15.10,5.000000000000002,1,5.000000000000002,0.9772817195484246
+2018-05-16,Housing Starts  (Apr),Housing Starts,medium,growth,1.287M,1.310M,-23000.0,1,-23000.0,-0.2891636223719056
+2018-05-16,Housing Starts (MoM)  (Apr),Housing Starts (MoM),medium,growth,-3.7%,-0.7%,-3.0,1,-3.0,-0.07789810200641586
+2018-05-16,Building Permits  (Apr),Building Permits,medium,growth,1.352M,1.347M,5000.0,1,5000.0,-0.46054757886475756
+2018-05-16,Industrial Production (MoM)  (Apr),Industrial Production (MoM),medium,growth,0.7%,0.5%,0.19999999999999996,1,0.19999999999999996,-0.21320071635561047
+2018-05-17,Philadelphia Fed Manufacturing Index  (May),Philadelphia Fed Manufacturing Index,high,growth,34.4,21.0,13.399999999999999,1,13.399999999999999,3.7494718461751835
+2018-05-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,707K","1,780K",-73000.0,-1,73000.0,1.6805933457406517
+2018-05-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,215K,7000.0,-1,-7000.0,-0.899902860510027
+2018-05-23,New Home Sales  (Apr),New Home Sales,high,growth,662K,680K,-18000.0,1,-18000.0,-0.09659319235169612
+2018-05-23,New Home Sales (MoM)  (Apr),New Home Sales (MoM),medium,growth,-1.5%,-2.0%,0.5,1,0.5,0.7732775203971122
+2018-05-24,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,741K","1,754K",-13000.0,-1,13000.0,-0.08906054132791148
+2018-05-24,Initial Jobless Claims,Initial Jobless Claims,high,labor,234K,220K,14000.0,-1,-14000.0,-1.4202392183305381
+2018-05-24,Existing Home Sales  (Apr),Existing Home Sales,high,growth,5.46M,5.56M,-100000.0,1,-100000.0,-0.29739434464430403
+2018-05-24,Existing Home Sales (MoM)  (Apr),Existing Home Sales (MoM),medium,growth,-2.5%,-0.2%,-2.3,1,-2.3,-0.6182567683450695
+2018-05-25,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,98.0,98.8,-0.7999999999999972,1,-0.7999999999999972,-0.5065287442285082
+2018-05-25,Durable Goods Orders (MoM)  (Apr),Durable Goods Orders (MoM),high,growth,-1.7%,-1.4%,-0.30000000000000004,1,-0.30000000000000004,-0.7014590849348902
+2018-05-25,Core Durable Goods Orders (MoM)  (Apr),Core Durable Goods Orders (MoM),medium,growth,0.9%,0.5%,0.4,1,0.4,0.790569415042095
+2018-05-29,CB Consumer Confidence  (May),CB Consumer Confidence,high,growth,128.0,128.2,-0.19999999999998863,1,-0.19999999999998863,-0.5218519595577846
+2018-05-30,Core PCE Prices,Core PCE Prices,medium,inflation,2.30%,2.50%,-0.20000000000000018,1,-0.20000000000000018,-2.121320343559645
+2018-05-30,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,1.9%,2.0%,-0.10000000000000009,1,-0.10000000000000009,-0.38729833462074165
+2018-05-30,ADP Nonfarm Employment Change  (May),ADP Nonfarm Employment Change,high,labor,178K,186K,-8000.0,1,-8000.0,-2.161201882498284
+2018-05-30,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,2.2%,2.3%,-0.09999999999999964,1,-0.09999999999999964,-0.4037864265436229
+2018-05-31,Initial Jobless Claims,Initial Jobless Claims,high,labor,221K,234K,-13000.0,-1,13000.0,0.7897746631000041
+2018-05-31,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,726K","1,749K",-23000.0,-1,23000.0,0.18983070843042157
+2018-05-31,Chicago PMI  (May),Chicago PMI,high,growth,62.7,58.2,4.5,1,4.5,2.294371149750987
+2018-06-01,Unemployment Rate  (May),Unemployment Rate,high,labor,3.8%,3.9%,-0.10000000000000009,-1,0.10000000000000009,1.4342743312012738
+2018-06-01,Nonfarm Payrolls  (May),Nonfarm Payrolls,high,labor,223K,189K,34000.0,1,34000.0,0.5182207420449876
+2018-06-01,Average Hourly Earnings (MoM)  (May),Average Hourly Earnings (MoM),high,labor,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,2.556038601690775
+2018-06-01,Private Nonfarm Payrolls  (May),Private Nonfarm Payrolls,medium,labor,218K,183K,35000.0,1,35000.0,0.6255484886747797
+2018-06-01,ISM Manufacturing Employment  (May),ISM Manufacturing Employment,medium,growth,56.3,54.5,1.7999999999999972,1,1.7999999999999972,0.7622612459168071
+2018-06-01,ISM Manufacturing PMI  (May),ISM Manufacturing PMI,high,growth,58.7,58.2,0.5,1,0.5,0.0815176761091001
+2018-06-01,ISM Manufacturing Prices  (May),ISM Manufacturing Prices,high,growth,79.5,77.6,1.9000000000000057,1,1.9000000000000057,-1.0135073505622456
+2018-06-04,Durable Goods Orders (MoM),Durable Goods Orders (MoM),high,growth,-1.6%,-1.6%,0.0,1,0.0,-0.3890137775559231
+2018-06-04,Factory Orders (MoM)  (Apr),Factory Orders (MoM),medium,growth,-0.8%,-0.5%,-0.30000000000000004,1,-0.30000000000000004,-0.978268544825189
+2018-06-05,JOLTS Job Openings  (Apr),JOLTS Job Openings,high,labor,6.698M,6.490M,208000.0,1,208000.0,0.2689961966175549
+2018-06-05,ISM Non-Manufacturing PMI  (May),ISM Non-Manufacturing PMI,high,growth,58.6,57.9,0.7000000000000028,1,0.7000000000000028,0.27979845800201186
+2018-06-06,Unit Labor Costs (QoQ)  (Q1),Unit Labor Costs (QoQ),medium,inflation,2.9%,2.7%,0.19999999999999973,1,0.19999999999999973,-0.22205779584216415
+2018-06-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,223K,-1000.0,-1,1000.0,-0.18672046038383797
+2018-06-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,741K","1,738K",3000.0,-1,-3000.0,-0.5513988566438044
+2018-06-12,CPI (YoY)  (May),CPI (YoY),high,inflation,2.8%,2.7%,0.09999999999999964,1,0.09999999999999964,0.6708203932499319
+2018-06-12,CPI (MoM)  (May),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.15339299776947404
+2018-06-12,Core CPI (YoY)  (May),Core CPI (YoY),medium,inflation,2.2%,2.2%,0.0,1,0.0,-0.22140372138502382
+2018-06-12,Core CPI (MoM)  (May),Core CPI (MoM),high,inflation,0.2%,0.1%,0.1,1,0.1,0.7833494518006404
+2018-06-13,PPI (MoM)  (May),PPI (MoM),high,inflation,0.5%,0.3%,0.2,1,0.2,1.1437255388020802
+2018-06-13,Core PPI (MoM)  (May),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.5345224838248487
+2018-06-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,697K","1,737K",-40000.0,-1,40000.0,0.7027404119018723
+2018-06-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,223K,-5000.0,-1,5000.0,0.14050783165377695
+2018-06-14,Retail Sales (MoM)  (May),Retail Sales (MoM),high,growth,0.8%,0.4%,0.4,1,0.4,1.9437883766017454
+2018-06-14,Export Price Index (MoM)  (May),Export Price Index (MoM),medium,inflation,0.6%,0.3%,0.3,1,0.3,0.629858167745255
+2018-06-14,Import Price Index (MoM)  (May),Import Price Index (MoM),medium,inflation,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,0.4859470941504362
+2018-06-14,Core Retail Sales (MoM)  (May),Core Retail Sales (MoM),high,growth,0.9%,0.5%,0.4,1,0.4,2.700559804154308
+2018-06-15,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,99.3,98.5,0.7999999999999972,1,0.7999999999999972,0.24969923508917963
+2018-06-15,Industrial Production (MoM)  (May),Industrial Production (MoM),medium,growth,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-1.4192854742739498
+2018-06-15,NY Empire State Manufacturing Index  (Jun),NY Empire State Manufacturing Index,medium,growth,25.00,19.10,5.899999999999999,1,5.899999999999999,0.9837402891470899
+2018-06-19,Building Permits  (May),Building Permits,medium,growth,1.301M,1.350M,-49000.0,1,-49000.0,-1.5313987112597311
+2018-06-19,Housing Starts  (May),Housing Starts,medium,growth,1.350M,1.310M,40000.0,1,40000.0,0.6026806467623941
+2018-06-19,Housing Starts (MoM)  (May),Housing Starts (MoM),medium,growth,5.0%,1.4%,3.6,1,3.6,0.7489096197823175
+2018-06-20,Existing Home Sales (MoM)  (May),Existing Home Sales (MoM),medium,growth,-0.4%,1.5%,-1.9,1,-1.9,-0.3908074661917797
+2018-06-20,Existing Home Sales  (May),Existing Home Sales,high,growth,5.43M,5.52M,-90000.0,1,-90000.0,-0.2036532699906392
+2018-06-21,Philadelphia Fed Manufacturing Index  (Jun),Philadelphia Fed Manufacturing Index,high,growth,19.9,28.9,-9.0,1,-9.0,-1.956661486081574
+2018-06-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,723K","1,730K",-7000.0,-1,7000.0,-0.2805378418050133
+2018-06-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,220K,-2000.0,-1,2000.0,-0.11009637651263608
+2018-06-25,New Home Sales  (May),New Home Sales,high,growth,689K,667K,22000.0,1,22000.0,0.6858224535464973
+2018-06-25,New Home Sales (MoM)  (May),New Home Sales (MoM),medium,growth,6.7%,1.5%,5.2,1,5.2,1.5645223008241615
+2018-06-26,CB Consumer Confidence  (Jun),CB Consumer Confidence,high,growth,126.4,127.6,-1.1999999999999886,1,-1.1999999999999886,-0.7932507822128179
+2018-06-27,Durable Goods Orders (MoM)  (May),Durable Goods Orders (MoM),high,growth,-0.6%,-0.9%,0.30000000000000004,1,0.30000000000000004,-0.10818537217179892
+2018-06-27,Core Durable Goods Orders (MoM)  (May),Core Durable Goods Orders (MoM),medium,growth,-0.3%,0.5%,-0.8,1,-0.8,-1.3522468075656267
+2018-06-28,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,2.30%,2.30%,0.0,1,0.0,-0.2201927530252718
+2018-06-28,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,2.2%,1.9%,0.30000000000000027,1,0.30000000000000027,3.1574088695053053
+2018-06-28,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,2.0%,2.2%,-0.20000000000000018,1,-0.20000000000000018,-0.7302967433402224
+2018-06-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,705K","1,725K",-20000.0,-1,20000.0,0.11176559035983737
+2018-06-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,220K,7000.0,-1,-7000.0,-0.8668805788526157
+2018-06-29,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,98.2,99.2,-1.0,1,-1.0,-0.6201736729460432
+2018-06-29,Chicago PMI  (Jun),Chicago PMI,high,growth,64.1,60.0,4.099999999999994,1,4.099999999999994,1.2535791743885756
+2018-06-29,Core PCE Price Index (MoM)  (May),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.4472135954999579
+2018-07-02,ISM Manufacturing Prices  (Jun),ISM Manufacturing Prices,high,growth,76.8,77.0,-0.20000000000000284,1,-0.20000000000000284,-2.018146050739534
+2018-07-02,ISM Manufacturing PMI  (Jun),ISM Manufacturing PMI,high,growth,60.2,58.4,1.8000000000000043,1,1.8000000000000043,1.0625592962581074
+2018-07-02,ISM Manufacturing Employment  (Jun),ISM Manufacturing Employment,medium,growth,56.0,57.0,-1.0,1,-1.0,-0.3444426304153281
+2018-07-03,Factory Orders (MoM)  (May),Factory Orders (MoM),medium,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,1.040312973220599
+2018-07-03,Durable Goods Orders (MoM),Durable Goods Orders (MoM),high,growth,-0.4%,-0.5%,0.09999999999999998,1,0.09999999999999998,-0.2837769848257117
+2018-07-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,739K","1,720K",19000.0,-1,-19000.0,-1.0732242754385917
+2018-07-05,ADP Nonfarm Employment Change  (Jun),ADP Nonfarm Employment Change,high,labor,177K,190K,-13000.0,1,-13000.0,-1.6254822413281158
+2018-07-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,231K,0.0,-1,-0.0,-0.2446116818397208
+2018-07-05,ISM Non-Manufacturing PMI  (Jun),ISM Non-Manufacturing PMI,high,growth,59.1,58.3,0.8000000000000043,1,0.8000000000000043,0.31208727476043197
+2018-07-06,Unemployment Rate  (Jun),Unemployment Rate,high,labor,4.0%,3.8%,0.20000000000000018,-1,-0.20000000000000018,-2.236067977499796
+2018-07-06,Nonfarm Payrolls  (Jun),Nonfarm Payrolls,high,labor,213K,200K,13000.0,1,13000.0,0.17085767503507468
+2018-07-06,Average Hourly Earnings (MoM)  (Jun),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.1070186069251187
+2018-07-06,Private Nonfarm Payrolls  (Jun),Private Nonfarm Payrolls,medium,labor,202K,190K,12000.0,1,12000.0,0.20237538590568038
+2018-07-10,JOLTS Job Openings  (May),JOLTS Job Openings,high,labor,6.638M,6.583M,55000.0,1,55000.0,-0.2655621965820465
+2018-07-11,Core PPI (MoM)  (Jun),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.4838206248226147
+2018-07-11,PPI (MoM)  (Jun),PPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.42937836660795375
+2018-07-12,CPI (MoM)  (Jun),CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-0.7128324356402512
+2018-07-12,CPI (YoY)  (Jun),CPI (YoY),high,inflation,2.9%,2.9%,0.0,1,0.0,-0.5976143046671962
+2018-07-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,226K,-12000.0,-1,12000.0,0.7966024474802557
+2018-07-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,739K","1,720K",19000.0,-1,-19000.0,-1.0313127164357871
+2018-07-12,Core CPI (MoM)  (Jun),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.44721359549995787
+2018-07-12,Core CPI (YoY)  (Jun),Core CPI (YoY),medium,inflation,2.3%,2.3%,0.0,1,0.0,-0.20701966780270628
+2018-07-13,Export Price Index (MoM)  (Jun),Export Price Index (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,-0.051271939470598965
+2018-07-13,Import Price Index (MoM)  (Jun),Import Price Index (MoM),medium,inflation,-0.4%,0.1%,-0.5,1,-0.5,-1.8311934735248656
+2018-07-13,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,97.1,98.1,-1.0,1,-1.0,-0.5859993624893955
+2018-07-16,Core Retail Sales (MoM)  (Jun),Core Retail Sales (MoM),high,growth,0.4%,0.4%,0.0,1,0.0,0.22645540682891913
+2018-07-16,Retail Sales (MoM)  (Jun),Retail Sales (MoM),high,growth,0.5%,0.5%,0.0,1,0.0,0.19352824992904588
+2018-07-16,NY Empire State Manufacturing Index  (Jul),NY Empire State Manufacturing Index,medium,growth,22.60,22.00,0.6000000000000014,1,0.6000000000000014,-0.23169761163040564
+2018-07-17,Industrial Production (MoM)  (Jun),Industrial Production (MoM),medium,growth,0.6%,0.5%,0.09999999999999998,1,0.09999999999999998,-0.19134770076836047
+2018-07-18,Building Permits  (Jun),Building Permits,medium,growth,1.273M,1.330M,-57000.0,1,-57000.0,-1.3211452449490249
+2018-07-18,Housing Starts  (Jun),Housing Starts,medium,growth,1.173M,1.320M,-147000.0,1,-147000.0,-2.2323628084631024
+2018-07-18,Housing Starts (MoM)  (Jun),Housing Starts (MoM),medium,growth,-12.3%,-2.2%,-10.100000000000001,1,-10.100000000000001,-1.1887433033231591
+2018-07-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,751K","1,730K",21000.0,-1,-21000.0,-1.0545135025905041
+2018-07-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,207K,220K,-13000.0,-1,13000.0,0.8607393018028305
+2018-07-19,Philadelphia Fed Manufacturing Index  (Jul),Philadelphia Fed Manufacturing Index,high,growth,25.7,21.6,4.099999999999998,1,4.099999999999998,0.36962609356622783
+2018-07-23,Existing Home Sales  (Jun),Existing Home Sales,high,growth,5.38M,5.46M,-80000.0,1,-80000.0,-0.1133569588257397
+2018-07-23,Existing Home Sales (MoM)  (Jun),Existing Home Sales (MoM),medium,growth,-0.6%,0.5%,-1.1,1,-1.1,-0.021085599952155705
+2018-07-25,New Home Sales  (Jun),New Home Sales,high,growth,631K,669K,-38000.0,1,-38000.0,-0.630469487413005
+2018-07-25,New Home Sales (MoM)  (Jun),New Home Sales (MoM),medium,growth,-5.3%,-2.8%,-2.5,1,-2.5,-0.15700328159671173
+2018-07-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,745K","1,730K",15000.0,-1,-15000.0,-0.8355381297799412
+2018-07-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,215K,2000.0,-1,-2000.0,-0.47646171983609015
+2018-07-26,Durable Goods Orders (MoM)  (Jun),Durable Goods Orders (MoM),high,growth,1.0%,3.0%,-2.0,1,-2.0,-2.296598754749198
+2018-07-26,Core Durable Goods Orders (MoM)  (Jun),Core Durable Goods Orders (MoM),medium,growth,0.4%,0.5%,-0.09999999999999998,1,-0.09999999999999998,0.05360562674188977
+2018-07-27,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,3.2%,2.3%,0.9000000000000004,1,0.9000000000000004,5.031152949374524
+2018-07-27,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,4.1%,4.1%,0.0,1,0.0,0.12909944487358072
+2018-07-27,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,97.9,97.1,0.8000000000000114,1,0.8000000000000114,0.35445877847928875
+2018-07-31,Core PCE Price Index (MoM)  (Jun),Core PCE Price Index (MoM),high,inflation,0.1%,0.1%,0.0,1,0.0,-0.40824829046386296
+2018-07-31,CB Consumer Confidence  (Jul),CB Consumer Confidence,high,growth,127.4,126.5,0.9000000000000057,1,0.9000000000000057,0.028715721325265252
+2018-07-31,Core PCE Price Index (YoY)  (Jun),Core PCE Price Index (YoY),high,inflation,1.9%,2.0%,-0.10000000000000009,1,-0.10000000000000009,-2.857738033247041
+2018-07-31,Chicago PMI  (Jul),Chicago PMI,high,growth,65.5,61.9,3.6000000000000014,1,3.6000000000000014,0.8761283536921115
+2018-08-01,ISM Manufacturing Employment  (Jul),ISM Manufacturing Employment,medium,growth,56.5,56.0,0.5,1,0.5,0.2696217941982622
+2018-08-01,ISM Manufacturing Prices  (Jul),ISM Manufacturing Prices,high,growth,73.2,75.5,-2.299999999999997,1,-2.299999999999997,-2.430173166620602
+2018-08-01,ADP Nonfarm Employment Change  (Jul),ADP Nonfarm Employment Change,high,labor,219K,186K,33000.0,1,33000.0,0.3389817591814773
+2018-08-01,ISM Manufacturing PMI  (Jul),ISM Manufacturing PMI,high,growth,58.1,59.4,-1.2999999999999972,1,-1.2999999999999972,-1.4459369248807428
+2018-08-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,724K","1,750K",-26000.0,-1,26000.0,0.4334717660559358
+2018-08-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,220K,-2000.0,-1,2000.0,-0.11229385836322084
+2018-08-02,Factory Orders (MoM)  (Jun),Factory Orders (MoM),medium,growth,0.7%,0.7%,0.0,1,0.0,-0.044856130401625706
+2018-08-03,Private Nonfarm Payrolls  (Jul),Private Nonfarm Payrolls,medium,labor,170K,189K,-19000.0,1,-19000.0,-0.3374445812845592
+2018-08-03,Average Hourly Earnings (MoM)  (Jul),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,0.37796447300922725
+2018-08-03,Nonfarm Payrolls  (Jul),Nonfarm Payrolls,high,labor,157K,193K,-36000.0,1,-36000.0,-0.6023253451831311
+2018-08-03,Unemployment Rate  (Jul),Unemployment Rate,high,labor,3.9%,3.9%,0.0,-1,-0.0,0.25677629550654685
+2018-08-03,ISM Non-Manufacturing PMI  (Jul),ISM Non-Manufacturing PMI,high,growth,55.7,58.6,-2.8999999999999986,1,-2.8999999999999986,-1.8599622199011074
+2018-08-07,JOLTS Job Openings  (Jun),JOLTS Job Openings,high,labor,6.662M,6.740M,-78000.0,1,-78000.0,-0.7346805873737309
+2018-08-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,755K","1,740K",15000.0,-1,-15000.0,-0.837738546158564
+2018-08-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,220K,-7000.0,-1,7000.0,0.34024214118418145
+2018-08-09,PPI (MoM)  (Jul),PPI (MoM),high,inflation,0.0%,0.2%,-0.2,1,-0.2,-1.2702146976599111
+2018-08-09,Core PPI (MoM)  (Jul),Core PPI (MoM),medium,inflation,0.1%,0.2%,-0.1,1,-0.1,-0.8017837257372729
+2018-08-10,CPI (MoM)  (Jul),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.25677629550654774
+2018-08-10,Core CPI (MoM)  (Jul),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.40824829046386296
+2018-08-10,Core CPI (YoY)  (Jul),Core CPI (YoY),medium,inflation,2.4%,2.3%,0.10000000000000009,1,0.10000000000000009,1.3653316208096145
+2018-08-10,CPI (YoY)  (Jul),CPI (YoY),high,inflation,2.9%,3.0%,-0.10000000000000009,1,-0.10000000000000009,-1.8156825980064075
+2018-08-14,Import Price Index (MoM)  (Jul),Import Price Index (MoM),medium,inflation,0.0%,0.1%,-0.1,1,-0.1,-0.04724555912615337
+2018-08-14,Export Price Index (MoM)  (Jul),Export Price Index (MoM),medium,inflation,-0.5%,0.2%,-0.7,1,-0.7,-2.7434724213377697
+2018-08-15,Core Retail Sales (MoM)  (Jul),Core Retail Sales (MoM),high,growth,0.6%,0.4%,0.19999999999999996,1,0.19999999999999996,0.9526610232449336
+2018-08-15,Retail Sales (MoM)  (Jul),Retail Sales (MoM),high,growth,0.5%,0.2%,0.3,1,0.3,1.1320835321293155
+2018-08-15,NY Empire State Manufacturing Index  (Aug),NY Empire State Manufacturing Index,medium,growth,25.60,20.30,5.300000000000001,1,5.300000000000001,0.8160192339448761
+2018-08-15,Industrial Production (MoM)  (Jul),Industrial Production (MoM),medium,growth,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-0.9313474330563946
+2018-08-15,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,-0.9%,0.4%,-1.3,1,-1.3,-2.6274692712269405
+2018-08-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,212K,215K,-3000.0,-1,3000.0,-0.031442467971832415
+2018-08-16,Building Permits  (Jul),Building Permits,medium,growth,1.311M,1.310M,1000.0,1,1000.0,-0.031243432314634
+2018-08-16,Housing Starts  (Jul),Housing Starts,medium,growth,1.168M,1.270M,-102000.0,1,-102000.0,-1.0023228835014681
+2018-08-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,721K","1,750K",-29000.0,-1,29000.0,0.5467579989891788
+2018-08-16,Housing Starts (MoM)  (Jul),Housing Starts (MoM),medium,growth,0.9%,7.4%,-6.5,1,-6.5,-0.49989615424444056
+2018-08-16,Philadelphia Fed Manufacturing Index  (Aug),Philadelphia Fed Manufacturing Index,high,growth,11.9,21.9,-9.999999999999998,1,-9.999999999999998,-1.67245283579072
+2018-08-17,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,95.3,98.1,-2.799999999999997,1,-2.799999999999997,-1.5472831938532592
+2018-08-22,Existing Home Sales  (Jul),Existing Home Sales,high,growth,5.34M,5.44M,-100000.0,1,-100000.0,-0.27170619158779963
+2018-08-22,Existing Home Sales (MoM)  (Jul),Existing Home Sales (MoM),medium,growth,-0.7%,0.6%,-1.2999999999999998,1,-1.2999999999999998,-0.11218658104371534
+2018-08-23,New Home Sales  (Jul),New Home Sales,high,growth,627K,643K,-16000.0,1,-16000.0,-0.09076960194893738
+2018-08-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,215K,-5000.0,-1,5000.0,0.1548852628378713
+2018-08-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,727K","1,731K",-4000.0,-1,4000.0,-0.24673404969946885
+2018-08-23,New Home Sales (MoM)  (Jul),New Home Sales (MoM),medium,growth,-1.7%,2.2%,-3.9000000000000004,1,-3.9000000000000004,-0.41408235193448634
+2018-08-24,Durable Goods Orders (MoM)  (Jul),Durable Goods Orders (MoM),high,growth,-1.7%,-0.5%,-1.2,1,-1.2,-1.087519684066385
+2018-08-24,Core Durable Goods Orders (MoM)  (Jul),Core Durable Goods Orders (MoM),medium,growth,0.2%,0.5%,-0.3,1,-0.3,-0.30192461352385597
+2018-08-28,CB Consumer Confidence  (Aug),CB Consumer Confidence,high,growth,133.4,126.7,6.700000000000003,1,6.700000000000003,2.2161782456900654
+2018-08-29,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,3.2%,3.0%,0.20000000000000018,1,0.20000000000000018,0.18929799651846688
+2018-08-29,Core PCE Prices,Core PCE Prices,medium,inflation,2.00%,2.00%,0.0,1,0.0,-0.20412414523193123
+2018-08-29,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,4.2%,4.0%,0.20000000000000018,1,0.20000000000000018,0.9683640522700852
+2018-08-30,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,214K,-1000.0,-1,1000.0,-0.22474574936706532
+2018-08-30,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,708K","1,725K",-17000.0,-1,17000.0,0.17007619987802827
+2018-08-30,Core PCE Price Index (MoM)  (Jul),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.3779644730092272
+2018-08-30,Core PCE Price Index (YoY)  (Jul),Core PCE Price Index (YoY),high,inflation,2.0%,2.0%,0.0,1,0.0,0.0
+2018-08-31,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,96.2,95.5,0.7000000000000028,1,0.7000000000000028,0.3754263594955805
+2018-08-31,Chicago PMI  (Aug),Chicago PMI,high,growth,63.6,63.0,0.6000000000000014,1,0.6000000000000014,-0.07692854118001223
+2018-09-04,ISM Manufacturing Prices  (Aug),ISM Manufacturing Prices,high,growth,72.1,71.1,1.0,1,1.0,-0.4691750780817616
+2018-09-04,ISM Manufacturing Employment  (Aug),ISM Manufacturing Employment,medium,growth,58.5,56.0,2.5,1,2.5,1.0984203576040372
+2018-09-04,ISM Manufacturing PMI  (Aug),ISM Manufacturing PMI,high,growth,61.3,57.6,3.6999999999999957,1,3.6999999999999957,2.401607471382849
+2018-09-06,Factory Orders (MoM)  (Jul),Factory Orders (MoM),medium,growth,-0.8%,-0.6%,-0.20000000000000007,1,-0.20000000000000007,-0.7205903922111527
+2018-09-06,ISM Non-Manufacturing PMI  (Aug),ISM Non-Manufacturing PMI,high,growth,58.5,57.0,1.5,1,1.5,0.8189375328037727
+2018-09-06,Durable Goods Orders (MoM),Durable Goods Orders (MoM),high,growth,-1.7%,-1.7%,0.0,1,0.0,-0.014700875878550708
+2018-09-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,707K","1,710K",-3000.0,-1,3000.0,-0.2836817591765859
+2018-09-06,ADP Nonfarm Employment Change  (Aug),ADP Nonfarm Employment Change,high,labor,163K,188K,-25000.0,1,-25000.0,-1.850271059605045
+2018-09-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,203K,214K,-11000.0,-1,11000.0,0.7354099033768565
+2018-09-06,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,-1.0%,-0.9%,-0.09999999999999998,1,-0.09999999999999998,-0.11076975512434219
+2018-09-07,Nonfarm Payrolls  (Aug),Nonfarm Payrolls,high,labor,201K,191K,10000.0,1,10000.0,0.19857285209482267
+2018-09-07,Average Hourly Earnings (YoY) (YoY)  (Aug),Average Hourly Earnings (YoY) (YoY),medium,labor,2.9%,2.7%,0.19999999999999973,1,0.19999999999999973,4.041451884327388
+2018-09-07,Private Nonfarm Payrolls  (Aug),Private Nonfarm Payrolls,medium,labor,204K,190K,14000.0,1,14000.0,0.28444795247688837
+2018-09-07,Unemployment Rate  (Aug),Unemployment Rate,high,labor,3.9%,3.8%,0.10000000000000009,-1,-0.10000000000000009,-0.7245688373094736
+2018-09-07,Average Hourly Earnings (MoM)  (Aug),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,1.7677669529663695
+2018-09-11,JOLTS Job Openings  (Jul),JOLTS Job Openings,high,labor,6.939M,6.646M,293000.0,1,293000.0,0.7437199602693038
+2018-09-12,PPI (MoM)  (Aug),PPI (MoM),high,inflation,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-1.6201851746019653
+2018-09-12,Core PPI (MoM)  (Aug),Core PPI (MoM),medium,inflation,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-2.012691214748533
+2018-09-13,CPI (YoY)  (Aug),CPI (YoY),high,inflation,2.7%,2.8%,-0.09999999999999964,1,-0.09999999999999964,-1.410190187044411
+2018-09-13,Core CPI (MoM)  (Aug),Core CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.7008401285415224
+2018-09-13,Core CPI (YoY)  (Aug),Core CPI (YoY),medium,inflation,2.2%,2.4%,-0.19999999999999973,1,-0.19999999999999973,-3.3333333333333273
+2018-09-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,696K","1,710K",-14000.0,-1,14000.0,0.0798590895823627
+2018-09-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,204K,210K,-6000.0,-1,6000.0,0.2381742802059612
+2018-09-13,CPI (MoM)  (Aug),CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.7245688373094717
+2018-09-14,Core Retail Sales (MoM)  (Aug),Core Retail Sales (MoM),high,growth,0.3%,0.5%,-0.2,1,-0.2,-0.6580887539540605
+2018-09-14,Industrial Production (MoM)  (Aug),Industrial Production (MoM),medium,growth,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,-0.06379472895044268
+2018-09-14,Import Price Index (MoM)  (Aug),Import Price Index (MoM),medium,inflation,-0.6%,-0.2%,-0.39999999999999997,1,-0.39999999999999997,-1.1161222734920067
+2018-09-14,Retail Sales (MoM)  (Aug),Retail Sales (MoM),high,growth,0.1%,0.4%,-0.30000000000000004,1,-0.30000000000000004,-0.9035253315161442
+2018-09-14,Export Price Index (MoM)  (Aug),Export Price Index (MoM),medium,inflation,-0.1%,0.1%,-0.2,1,-0.2,-0.5339383781460851
+2018-09-14,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,100.8,96.7,4.099999999999994,1,4.099999999999994,2.1238487358081564
+2018-09-17,NY Empire State Manufacturing Index  (Sep),NY Empire State Manufacturing Index,medium,growth,19.00,23.20,-4.199999999999999,1,-4.199999999999999,-1.4159688334157883
+2018-09-19,Housing Starts  (Aug),Housing Starts,medium,growth,1.282M,1.235M,47000.0,1,47000.0,0.9087814928774577
+2018-09-19,Building Permits  (Aug),Building Permits,medium,growth,1.229M,1.310M,-81000.0,1,-81000.0,-1.6436316387867485
+2018-09-19,Housing Starts (MoM)  (Aug),Housing Starts (MoM),medium,growth,9.2%,5.8%,3.3999999999999995,1,3.3999999999999995,0.9374174451376889
+2018-09-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,201K,210K,-9000.0,-1,9000.0,0.5277286728258731
+2018-09-20,Philadelphia Fed Manufacturing Index  (Sep),Philadelphia Fed Manufacturing Index,high,growth,22.9,17.0,5.899999999999999,1,5.899999999999999,0.7368212632307322
+2018-09-20,Existing Home Sales (MoM)  (Aug),Existing Home Sales (MoM),medium,growth,0.0%,0.3%,-0.3,1,-0.3,0.39256881295998086
+2018-09-20,Existing Home Sales  (Aug),Existing Home Sales,high,growth,5.34M,5.35M,-10000.0,1,-10000.0,0.5441566070230868
+2018-09-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,645K","1,705K",-60000.0,-1,60000.0,1.6027811427156449
+2018-09-25,CB Consumer Confidence  (Sep),CB Consumer Confidence,high,growth,138.4,132.2,6.200000000000017,1,6.200000000000017,1.4432036747907186
+2018-09-26,New Home Sales  (Aug),New Home Sales,high,growth,629K,630K,-1000.0,1,-1000.0,0.26903235858338476
+2018-09-26,New Home Sales (MoM)  (Aug),New Home Sales (MoM),medium,growth,3.5%,0.5%,3.0,1,3.0,1.0172355734639493
+2018-09-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,208K,6000.0,-1,-6000.0,-0.9601092073599478
+2018-09-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,661K","1,684K",-23000.0,-1,23000.0,0.32819630286391865
+2018-09-27,Core Durable Goods Orders (MoM)  (Aug),Core Durable Goods Orders (MoM),medium,growth,0.1%,0.4%,-0.30000000000000004,1,-0.30000000000000004,-0.2834733547569205
+2018-09-27,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,2.10%,2.00%,0.10000000000000009,1,0.10000000000000009,0.4774552605594236
+2018-09-27,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,3.3%,3.0%,0.2999999999999998,1,0.2999999999999998,0.46394768314203993
+2018-09-27,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,4.2%,4.2%,0.0,1,0.0,0.0
+2018-09-27,Durable Goods Orders (MoM)  (Aug),Durable Goods Orders (MoM),high,growth,4.5%,1.9%,2.6,1,2.6,2.1906772031855115
+2018-09-28,Core PCE Price Index (YoY)  (Aug),Core PCE Price Index (YoY),high,inflation,2.0%,2.0%,0.0,1,0.0,0.0
+2018-09-28,Chicago PMI  (Sep),Chicago PMI,high,growth,60.4,62.3,-1.8999999999999986,1,-1.8999999999999986,-0.837668399498183
+2018-09-28,Core PCE Price Index (MoM)  (Aug),Core PCE Price Index (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,-3.1819805153394634
+2018-09-28,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,100.1,100.5,-0.4000000000000057,1,-0.4000000000000057,-0.3028404378809032
+2018-10-01,ISM Manufacturing Employment  (Sep),ISM Manufacturing Employment,medium,growth,58.8,58.1,0.6999999999999957,1,0.6999999999999957,0.21495737814443783
+2018-10-01,ISM Manufacturing Prices  (Sep),ISM Manufacturing Prices,high,growth,66.9,71.0,-4.099999999999994,1,-4.099999999999994,-2.4185472158341934
+2018-10-01,ISM Manufacturing PMI  (Sep),ISM Manufacturing PMI,high,growth,59.8,60.1,-0.30000000000000426,1,-0.30000000000000426,-0.6039374865930326
+2018-10-03,ISM Non-Manufacturing PMI  (Sep),ISM Non-Manufacturing PMI,high,growth,61.6,58.1,3.5,1,3.5,1.797576920448984
+2018-10-03,ADP Nonfarm Employment Change  (Sep),ADP Nonfarm Employment Change,high,labor,230K,187K,43000.0,1,43000.0,0.8006675011590978
+2018-10-04,Initial Jobless Claims,Initial Jobless Claims,high,labor,207K,211K,-4000.0,-1,4000.0,0.050634969644828984
+2018-10-04,Factory Orders (MoM)  (Aug),Factory Orders (MoM),medium,growth,2.3%,2.1%,0.19999999999999973,1,0.19999999999999973,0.7412605989088259
+2018-10-04,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,650K","1,665K",-15000.0,-1,15000.0,0.0606777982306838
+2018-10-05,Nonfarm Payrolls  (Sep),Nonfarm Payrolls,high,labor,134K,185K,-51000.0,1,-51000.0,-0.8770926122751921
+2018-10-05,Average Hourly Earnings (MoM)  (Sep),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,0.14213381090374025
+2018-10-05,Average Hourly Earnings (YoY) (YoY)  (Sep),Average Hourly Earnings (YoY) (YoY),medium,labor,2.8%,2.8%,0.0,1,0.0,-0.19867985355975715
+2018-10-05,Private Nonfarm Payrolls  (Sep),Private Nonfarm Payrolls,medium,labor,121K,180K,-59000.0,1,-59000.0,-1.1445327265480392
+2018-10-05,Unemployment Rate  (Sep),Unemployment Rate,high,labor,3.7%,3.8%,-0.09999999999999964,-1,0.09999999999999964,1.3333333333333288
+2018-10-10,Core PPI (MoM)  (Sep),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.12433397443204193
+2018-10-10,PPI (MoM)  (Sep),PPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.16666666666666677
+2018-10-11,CPI (YoY)  (Sep),CPI (YoY),high,inflation,2.3%,2.4%,-0.10000000000000009,1,-0.10000000000000009,-1.1973686801785008
+2018-10-11,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,660K","1,660K",0.0,-1,-0.0,-0.4394969324555304
+2018-10-11,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,206K,8000.0,-1,-8000.0,-1.1502949852555893
+2018-10-11,CPI (MoM)  (Sep),CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-0.6666666666666667
+2018-10-11,Core CPI (MoM)  (Sep),Core CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.3480755514093756
+2018-10-11,Core CPI (YoY)  (Sep),Core CPI (YoY),medium,inflation,2.2%,2.3%,-0.09999999999999964,1,-0.09999999999999964,-1.0606601717798183
+2018-10-12,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,99.0,100.4,-1.4000000000000057,1,-1.4000000000000057,-0.7795674970401156
+2018-10-12,Import Price Index (MoM)  (Sep),Import Price Index (MoM),medium,inflation,0.5%,0.2%,0.3,1,0.3,1.4979914031723425
+2018-10-12,Export Price Index (MoM)  (Sep),Export Price Index (MoM),medium,inflation,0.0%,0.2%,-0.2,1,-0.2,-0.4984394300846815
+2018-10-15,Retail Sales (MoM)  (Sep),Retail Sales (MoM),high,growth,0.1%,0.7%,-0.6,1,-0.6,-1.7766726362967533
+2018-10-15,NY Empire State Manufacturing Index  (Oct),NY Empire State Manufacturing Index,medium,growth,21.10,20.40,0.7000000000000028,1,0.7000000000000028,-0.14175117602731294
+2018-10-15,Core Retail Sales (MoM)  (Sep),Core Retail Sales (MoM),high,growth,-0.1%,0.4%,-0.5,1,-0.5,-1.7830300663460754
+2018-10-16,JOLTS Job Openings  (Aug),JOLTS Job Openings,high,labor,7.136M,6.945M,191000.0,1,191000.0,0.2819120028618545
+2018-10-17,Housing Starts (MoM)  (Sep),Housing Starts (MoM),medium,growth,-5.3%,-4.5%,-0.7999999999999998,1,-0.7999999999999998,0.23140224663182396
+2018-10-17,Building Permits  (Sep),Building Permits,medium,growth,1.241M,1.278M,-37000.0,1,-37000.0,-0.5487748086196298
+2018-10-17,Housing Starts  (Sep),Housing Starts,medium,growth,1.201M,1.220M,-19000.0,1,-19000.0,0.013602213379899211
+2018-10-18,Philadelphia Fed Manufacturing Index  (Oct),Philadelphia Fed Manufacturing Index,high,growth,22.2,19.7,2.5,1,2.5,0.21975966802487104
+2018-10-18,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,640K","1,665K",-25000.0,-1,25000.0,0.4077607519313421
+2018-10-18,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,211K,-1000.0,-1,1000.0,-0.22120523530138703
+2018-10-19,Existing Home Sales (MoM)  (Sep),Existing Home Sales (MoM),medium,growth,-3.4%,-0.7%,-2.7,1,-2.7,-0.8972256837477414
+2018-10-19,Existing Home Sales  (Sep),Existing Home Sales,high,growth,5.15M,5.30M,-150000.0,1,-150000.0,-0.7977133328993675
+2018-10-24,New Home Sales  (Sep),New Home Sales,high,growth,553K,627K,-74000.0,1,-74000.0,-1.582837548292222
+2018-10-24,New Home Sales (MoM)  (Sep),New Home Sales (MoM),medium,growth,-5.5%,-1.4%,-4.1,1,-4.1,-0.5429939343977962
+2018-10-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,215K,214K,1000.0,-1,-1000.0,-0.42017421862346405
+2018-10-25,Durable Goods Orders (MoM)  (Sep),Durable Goods Orders (MoM),high,growth,0.8%,-1.3%,2.1,1,2.1,1.4093849608490103
+2018-10-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,636K","1,653K",-17000.0,-1,17000.0,0.13028429317458232
+2018-10-25,Core Durable Goods Orders (MoM)  (Sep),Core Durable Goods Orders (MoM),medium,growth,0.1%,0.5%,-0.4,1,-0.4,-0.46901764712096566
+2018-10-26,Core PCE Prices,Core PCE Prices,medium,inflation,1.60%,2.00%,-0.3999999999999999,1,-0.3999999999999999,-3.1074960227700252
+2018-10-26,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.7%,2.1%,-0.40000000000000013,1,-0.40000000000000013,-1.672952044094985
+2018-10-26,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,3.5%,3.3%,0.20000000000000018,1,0.20000000000000018,0.9176629354822482
+2018-10-26,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,98.6,99.0,-0.4000000000000057,1,-0.4000000000000057,-0.2560291552156979
+2018-10-29,Core PCE Price Index (YoY)  (Sep),Core PCE Price Index (YoY),high,inflation,2.0%,2.0%,0.0,1,0.0,0.0
+2018-10-29,Core PCE Price Index (MoM)  (Sep),Core PCE Price Index (MoM),high,inflation,0.2%,0.1%,0.1,1,0.1,2.0
+2018-10-30,CB Consumer Confidence  (Oct),CB Consumer Confidence,high,growth,137.9,136.0,1.9000000000000057,1,1.9000000000000057,-0.05259687336495758
+2018-10-31,Chicago PMI  (Oct),Chicago PMI,high,growth,58.4,60.3,-1.8999999999999986,1,-1.8999999999999986,-0.7627479513890415
+2018-10-31,ADP Nonfarm Employment Change  (Oct),ADP Nonfarm Employment Change,high,labor,227K,189K,38000.0,1,38000.0,0.5672879637000539
+2018-11-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,631K","1,640K",-9000.0,-1,9000.0,-0.14636695435090294
+2018-11-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,213K,1000.0,-1,-1000.0,-0.4145067193504186
+2018-11-01,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,1.2%,1.0%,0.19999999999999996,1,0.19999999999999996,0.2679871267784833
+2018-11-01,ISM Manufacturing Employment  (Oct),ISM Manufacturing Employment,medium,growth,56.8,57.5,-0.7000000000000028,1,-0.7000000000000028,-0.41823010100324565
+2018-11-01,ISM Manufacturing PMI  (Oct),ISM Manufacturing PMI,high,growth,57.7,59.0,-1.2999999999999972,1,-1.2999999999999972,-1.1726078749938513
+2018-11-01,ISM Manufacturing Prices  (Oct),ISM Manufacturing Prices,high,growth,71.6,65.0,6.599999999999994,1,6.599999999999994,1.6267802865525975
+2018-11-02,Average Hourly Earnings (MoM)  (Oct),Average Hourly Earnings (MoM),high,labor,0.2%,0.2%,0.0,1,0.0,0.13552618543578768
+2018-11-02,Unemployment Rate  (Oct),Unemployment Rate,high,labor,3.7%,3.7%,0.0,-1,-0.0,0.19364916731037066
+2018-11-02,Factory Orders (MoM)  (Sep),Factory Orders (MoM),medium,growth,0.7%,0.5%,0.19999999999999996,1,0.19999999999999996,0.6866971496420822
+2018-11-02,Private Nonfarm Payrolls  (Oct),Private Nonfarm Payrolls,medium,labor,246K,183K,63000.0,1,63000.0,1.3190827930012363
+2018-11-02,Nonfarm Payrolls  (Oct),Nonfarm Payrolls,high,labor,250K,193K,57000.0,1,57000.0,1.1159931172562565
+2018-11-02,Average Hourly Earnings (YoY) (YoY)  (Oct),Average Hourly Earnings (YoY) (YoY),medium,labor,3.1%,3.1%,0.0,1,0.0,-0.18257418583505589
+2018-11-05,ISM Non-Manufacturing PMI  (Oct),ISM Non-Manufacturing PMI,high,growth,60.3,59.3,1.0,1,1.0,0.276727859777752
+2018-11-06,JOLTS Job Openings  (Sep),JOLTS Job Openings,high,labor,7.009M,7.100M,-91000.0,1,-91000.0,-0.9034394017945004
+2018-11-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,623K","1,635K",-12000.0,-1,12000.0,-0.040325454065571496
+2018-11-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,214K,0.0,-1,-0.0,-0.30621311402689627
+2018-11-09,PPI (MoM)  (Oct),PPI (MoM),high,inflation,0.6%,0.2%,0.39999999999999997,1,0.39999999999999997,2.27686454351872
+2018-11-09,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,98.3,98.0,0.29999999999999716,1,0.29999999999999716,0.10331236073573298
+2018-11-09,Core PPI (MoM)  (Oct),Core PPI (MoM),medium,inflation,0.5%,0.2%,0.3,1,0.3,1.8973665961010273
+2018-11-14,CPI (YoY)  (Oct),CPI (YoY),high,inflation,2.5%,2.5%,0.0,1,0.0,0.0
+2018-11-14,Core CPI (MoM)  (Oct),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,7.122084023642829e-17
+2018-11-14,Core CPI (YoY)  (Oct),Core CPI (YoY),medium,inflation,2.1%,2.2%,-0.10000000000000009,1,-0.10000000000000009,-0.9631426606617767
+2018-11-14,CPI (MoM)  (Oct),CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,0.41403933560541245
+2018-11-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,676K","1,630K",46000.0,-1,-46000.0,-2.0810293654506284
+2018-11-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,216K,216K,0.0,-1,-0.0,-0.30254749398018016
+2018-11-15,Philadelphia Fed Manufacturing Index  (Nov),Philadelphia Fed Manufacturing Index,high,growth,12.9,20.7,-7.799999999999999,1,-7.799999999999999,-1.2567055653735584
+2018-11-15,Core Retail Sales (MoM)  (Oct),Core Retail Sales (MoM),high,growth,0.7%,0.5%,0.19999999999999996,1,0.19999999999999996,1.0332279243141418
+2018-11-15,Retail Sales (MoM)  (Oct),Retail Sales (MoM),high,growth,0.8%,0.6%,0.20000000000000007,1,0.20000000000000007,0.8741572761215379
+2018-11-15,Export Price Index (MoM)  (Oct),Export Price Index (MoM),medium,inflation,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.9109829437445005
+2018-11-15,NY Empire State Manufacturing Index  (Nov),NY Empire State Manufacturing Index,medium,growth,23.30,19.30,4.0,1,4.0,0.6208295950914268
+2018-11-15,Import Price Index (MoM)  (Oct),Import Price Index (MoM),medium,inflation,0.5%,0.1%,0.4,1,0.4,1.6140090227839932
+2018-11-16,Industrial Production (MoM)  (Oct),Industrial Production (MoM),medium,growth,0.1%,0.2%,-0.1,1,-0.1,-0.606060606060606
+2018-11-20,Housing Starts (MoM)  (Oct),Housing Starts (MoM),medium,growth,1.5%,1.6%,-0.10000000000000009,1,-0.10000000000000009,0.32617526153238896
+2018-11-20,Housing Starts  (Oct),Housing Starts,medium,growth,1.228M,1.225M,3000.0,1,3000.0,0.2986425397160344
+2018-11-20,Building Permits  (Oct),Building Permits,medium,growth,1.263M,1.260M,3000.0,1,3000.0,0.2424482076634946
+2018-11-21,Durable Goods Orders (MoM)  (Oct),Durable Goods Orders (MoM),high,growth,-4.4%,-2.2%,-2.2,1,-2.2,-1.8479081941485114
+2018-11-21,Existing Home Sales (MoM)  (Oct),Existing Home Sales (MoM),medium,growth,1.4%,1.0%,0.3999999999999999,1,0.3999999999999999,0.8415949045317855
+2018-11-21,Core Durable Goods Orders (MoM)  (Oct),Core Durable Goods Orders (MoM),medium,growth,0.1%,0.4%,-0.30000000000000004,1,-0.30000000000000004,-0.23167166310844373
+2018-11-21,Existing Home Sales  (Oct),Existing Home Sales,high,growth,5.22M,5.20M,20000.0,1,20000.0,0.888471955424882
+2018-11-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,224K,215K,9000.0,-1,-9000.0,-1.2439756993600535
+2018-11-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,668K","1,635K",33000.0,-1,-33000.0,-1.5244228015936567
+2018-11-21,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,97.5,98.4,-0.9000000000000057,1,-0.9000000000000057,-0.519378105066973
+2018-11-27,CB Consumer Confidence  (Nov),CB Consumer Confidence,high,growth,135.7,135.9,-0.20000000000001705,1,-0.20000000000001705,-0.7090870998867288
+2018-11-28,New Home Sales  (Oct),New Home Sales,high,growth,544K,583K,-39000.0,1,-39000.0,-0.5092992568166537
+2018-11-28,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.4%,1.4%,0.0,1,0.0,-0.27854300726557774
+2018-11-28,Core PCE Prices,Core PCE Prices,medium,inflation,1.50%,1.60%,-0.10000000000000009,1,-0.10000000000000009,-0.4523674291626516
+2018-11-28,New Home Sales (MoM)  (Oct),New Home Sales (MoM),medium,growth,-8.9%,3.7%,-12.600000000000001,1,-12.600000000000001,-2.3235813510741155
+2018-11-28,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,3.5%,3.6%,-0.10000000000000009,1,-0.10000000000000009,-0.5581563056514387
+2018-11-29,Core PCE Price Index (YoY)  (Oct),Core PCE Price Index (YoY),high,inflation,1.8%,1.9%,-0.09999999999999987,1,-0.09999999999999987,-2.121320343559638
+2018-11-29,Core PCE Price Index (MoM)  (Oct),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.9378267243985214
+2018-11-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,234K,221K,13000.0,-1,-13000.0,-1.6284103132191345
+2018-11-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,710K","1,664K",46000.0,-1,-46000.0,-1.907626696904945
+2018-11-30,Chicago PMI  (Nov),Chicago PMI,high,growth,66.4,58.6,7.800000000000004,1,7.800000000000004,2.4189614828714476
+2018-12-03,ISM Manufacturing Employment  (Nov),ISM Manufacturing Employment,medium,growth,58.4,56.5,1.8999999999999986,1,1.8999999999999986,0.8114683646576999
+2018-12-03,ISM Manufacturing PMI  (Nov),ISM Manufacturing PMI,high,growth,59.3,57.6,1.6999999999999957,1,1.6999999999999957,0.7474140698432206
+2018-12-03,ISM Manufacturing Prices  (Nov),ISM Manufacturing Prices,high,growth,60.7,70.0,-9.299999999999997,1,-9.299999999999997,-3.3734684469412795
+2018-12-06,ADP Nonfarm Employment Change  (Nov),ADP Nonfarm Employment Change,high,labor,179K,196K,-17000.0,1,-17000.0,-1.4148149393644798
+2018-12-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,631K","1,700K",-69000.0,-1,69000.0,1.9359433718751398
+2018-12-06,Factory Orders (MoM)  (Oct),Factory Orders (MoM),medium,growth,-2.1%,-1.9%,-0.20000000000000018,1,-0.20000000000000018,-0.8459280285273297
+2018-12-06,ISM Non-Manufacturing PMI  (Nov),ISM Non-Manufacturing PMI,high,growth,60.7,59.2,1.5,1,1.5,0.5146549849456945
+2018-12-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,226K,5000.0,-1,-5000.0,-0.7466008113108249
+2018-12-06,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,0.9%,1.1%,-0.20000000000000007,1,-0.20000000000000007,-0.28856827723983036
+2018-12-07,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,97.5,97.1,0.4000000000000057,1,0.4000000000000057,0.17942207210212865
+2018-12-07,Average Hourly Earnings (MoM)  (Nov),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.2974982402692046
+2018-12-07,Average Hourly Earnings (YoY) (YoY)  (Nov),Average Hourly Earnings (YoY) (YoY),medium,labor,3.1%,3.1%,0.0,1,0.0,-0.16951587590520306
+2018-12-07,Private Nonfarm Payrolls  (Nov),Private Nonfarm Payrolls,medium,labor,161K,200K,-39000.0,1,-39000.0,-0.7353615155092119
+2018-12-07,Unemployment Rate  (Nov),Unemployment Rate,high,labor,3.7%,3.7%,0.0,-1,-0.0,0.18521694664415886
+2018-12-07,Nonfarm Payrolls  (Nov),Nonfarm Payrolls,high,labor,155K,200K,-45000.0,1,-45000.0,-0.7928369044733203
+2018-12-10,JOLTS Job Openings  (Oct),JOLTS Job Openings,high,labor,7.079M,7.220M,-141000.0,1,-141000.0,-1.0425321801138778
+2018-12-11,Core PPI (MoM)  (Nov),Core PPI (MoM),medium,inflation,0.3%,0.1%,0.19999999999999998,1,0.19999999999999998,1.021779864211999
+2018-12-11,PPI (MoM)  (Nov),PPI (MoM),high,inflation,0.1%,0.1%,0.0,1,0.0,-0.04110669111072204
+2018-12-12,CPI (YoY)  (Nov),CPI (YoY),high,inflation,2.2%,2.2%,0.0,1,0.0,0.0
+2018-12-12,Core CPI (YoY)  (Nov),Core CPI (YoY),medium,inflation,2.2%,2.2%,0.0,1,0.0,0.17778975055468932
+2018-12-12,CPI (MoM)  (Nov),CPI (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,-0.6883951004425777
+2018-12-12,Core CPI (MoM)  (Nov),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,6.798699777552592e-17
+2018-12-13,Export Price Index (MoM)  (Nov),Export Price Index (MoM),medium,inflation,-0.9%,-0.1%,-0.8,1,-0.8,-2.23606797749979
+2018-12-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,206K,226K,-20000.0,-1,20000.0,1.844487646062234
+2018-12-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,661K","1,650K",11000.0,-1,-11000.0,-0.6965405502799868
+2018-12-13,Import Price Index (MoM)  (Nov),Import Price Index (MoM),medium,inflation,-1.6%,-1.0%,-0.6000000000000001,1,-0.6000000000000001,-1.7775334553649451
+2018-12-14,Retail Sales (MoM)  (Nov),Retail Sales (MoM),high,growth,0.2%,0.1%,0.1,1,0.1,0.5111665643546989
+2018-12-14,Industrial Production (MoM)  (Nov),Industrial Production (MoM),medium,growth,0.6%,0.3%,0.3,1,0.3,0.5669467095138409
+2018-12-14,Core Retail Sales (MoM)  (Nov),Core Retail Sales (MoM),high,growth,0.2%,0.2%,0.0,1,0.0,0.22706219204711087
+2018-12-17,NY Empire State Manufacturing Index  (Dec),NY Empire State Manufacturing Index,medium,growth,10.90,20.10,-9.200000000000001,1,-9.200000000000001,-2.543580356498438
+2018-12-18,Housing Starts (MoM)  (Nov),Housing Starts (MoM),medium,growth,3.2%,-0.2%,3.4000000000000004,1,3.4000000000000004,0.8737441135888352
+2018-12-18,Building Permits  (Nov),Building Permits,medium,growth,1.328M,1.259M,69000.0,1,69000.0,1.5454944236010335
+2018-12-18,Housing Starts  (Nov),Housing Starts,medium,growth,1.256M,1.225M,31000.0,1,31000.0,0.6664148832064939
+2018-12-19,Existing Home Sales (MoM)  (Nov),Existing Home Sales (MoM),medium,growth,1.9%,-0.6%,2.5,1,2.5,1.9253793085596171
+2018-12-19,Existing Home Sales  (Nov),Existing Home Sales,high,growth,5.32M,5.20M,120000.0,1,120000.0,1.7884803110880276
+2018-12-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,688K","1,665K",23000.0,-1,-23000.0,-1.069696806336929
+2018-12-20,Philadelphia Fed Manufacturing Index  (Dec),Philadelphia Fed Manufacturing Index,high,growth,9.4,15.6,-6.199999999999999,1,-6.199999999999999,-0.8954431842534643
+2018-12-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,219K,-5000.0,-1,5000.0,0.2540173395893743
+2018-12-21,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,98.3,97.6,0.7000000000000028,1,0.7000000000000028,0.3370198348435385
+2018-12-21,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,1.60%,1.50%,0.10000000000000009,1,0.10000000000000009,0.6404112602683386
+2018-12-21,Core PCE Price Index (YoY)  (Nov),Core PCE Price Index (YoY),high,inflation,1.9%,1.9%,0.0,1,0.0,0.16854996561581026
+2018-12-21,Core PCE Price Index (MoM)  (Nov),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.5811388300841895
+2018-12-21,Core Durable Goods Orders (MoM)  (Nov),Core Durable Goods Orders (MoM),medium,growth,-0.3%,0.3%,-0.6,1,-0.6,-0.8856148855400953
+2018-12-21,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,3.4%,3.5%,-0.10000000000000009,1,-0.10000000000000009,-0.5266400752650648
+2018-12-21,Durable Goods Orders (MoM)  (Nov),Durable Goods Orders (MoM),high,growth,0.8%,1.6%,-0.8,1,-0.8,-0.6604585937919787
+2018-12-21,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.5%,1.4%,0.10000000000000009,1,0.10000000000000009,0.02658784713278303
+2018-12-27,CB Consumer Confidence  (Dec),CB Consumer Confidence,high,growth,128.1,133.7,-5.599999999999994,1,-5.599999999999994,-2.405101650895363
+2018-12-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,701K","1,665K",36000.0,-1,-36000.0,-1.462296343104615
+2018-12-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,216K,217K,-1000.0,-1,1000.0,-0.15563026327974938
+2018-12-28,Chicago PMI  (Dec),Chicago PMI,high,growth,65.4,62.0,3.4000000000000057,1,3.4000000000000057,0.6533482078230972

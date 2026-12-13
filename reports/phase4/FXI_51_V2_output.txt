@@ -1,0 +1,2 @@
+V2 2024-2025 days 496: coef +1.10 bp per z (t +0.15) one-sided p 0.4386 | by year {2024: +9.80, 2025: -19.79} -> FAIL
+5-day trade |z|>1.5 non-overlapping: n 29, net +12.34 bp, win 48%

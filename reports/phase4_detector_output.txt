@@ -1,0 +1,34 @@
+EURUSD {'S1': 6297, 'S2': 2062, 'S3': 44}
+USDJPY {'S1': 5976, 'S2': 2252, 'S3': 39}
+GBPUSD {'S1': 7626, 'S2': 2123, 'S3': 57}
+USDCHF {'S1': 8619, 'S2': 2149, 'S3': 41}
+USDCAD {'S1': 5978, 'S2': 2119, 'S3': 31}
+AUDUSD {'S1': 5798, 'S2': 2092, 'S3': 47}
+NZDUSD {'S1': 6784, 'S2': 2013, 'S3': 38}
+  pair scale    rate                unit band  fallback  rate_after  within_after
+EURUSD    S1 135.361  per pair per month 2-40      5.21      87.458         False
+EURUSD    S2   1.329 per pair per FX day  1-6       NaN         NaN          True
+EURUSD    S3   7.333   per pair per year 5-25       NaN         NaN          True
+USDJPY    S1 124.000  per pair per month 2-40      5.21      83.000         False
+USDJPY    S2   1.460 per pair per FX day  1-6       NaN         NaN          True
+USDJPY    S3   6.500   per pair per year 5-25       NaN         NaN          True
+GBPUSD    S1 158.667  per pair per month 2-40      5.21     105.917         False
+GBPUSD    S2   1.375 per pair per FX day  1-6       NaN         NaN          True
+GBPUSD    S3   9.500   per pair per year 5-25       NaN         NaN          True
+USDCHF    S1 179.833  per pair per month 2-40      5.21     119.708         False
+USDCHF    S2   1.402 per pair per FX day  1-6       NaN         NaN          True
+USDCHF    S3   6.833   per pair per year 5-25       NaN         NaN          True
+USDCAD    S1 132.847  per pair per month 2-40      5.21      83.028         False
+USDCAD    S2   1.365 per pair per FX day  1-6       NaN         NaN          True
+USDCAD    S3   5.167   per pair per year 5-25       NaN         NaN          True
+AUDUSD    S1 124.889  per pair per month 2-40      5.21      80.528         False
+AUDUSD    S2   1.352 per pair per FX day  1-6       NaN         NaN          True
+AUDUSD    S3   7.833   per pair per year 5-25       NaN         NaN          True
+NZDUSD    S1 144.444  per pair per month 2-40      5.21      94.222         False
+NZDUSD    S2   1.298 per pair per FX day  1-6       NaN         NaN          True
+NZDUSD    S3   6.333   per pair per year 5-25       NaN         NaN          True
+year   2015  2016  2017  2018  2019  2020
+scale                                    
+S1     8580  8002  7908  7069  9133  6386
+S2     2186  2705  2239  2309  2292  3079
+S3       48    63    40    31    67    48

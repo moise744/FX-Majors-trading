@@ -1,0 +1,9 @@
+label,n,win_rate,win_rate_p,mean_reversion_return_bp,mean_reversion_return_p,net_mean_reversion_return_bp,net_mean_reversion_return_p,pair,horizon_min,horizon_role,block
+development_primary,44325,0.520654258319233,0.0,0.046373378454596166,0.384,-0.35213659209121756,0.0,EURUSD,15,primary,development
+validation_primary,37231,0.5060567806397894,0.126,0.07831377078241107,0.15,-0.4171007732504497,0.0,EURUSD,15,primary,validation
+development_secondary,44325,0.5234968979131416,0.0,-0.03568415115623338,0.942,-0.44868203923040567,0.012,EURUSD,60,secondary,development
+validation_secondary,37231,0.5138997072332196,0.018,0.14632967151030032,0.384,-0.366562318139867,0.022,EURUSD,60,secondary,validation
+development_primary,43882,0.5147440864135636,0.0,0.046451848138191636,0.604,-1.1698979966473808,0.0,GBPUSD,15,primary,development
+validation_primary,36837,0.5018323967749817,0.662,0.04135244455303125,0.566,-1.1406545803885317,0.0,GBPUSD,15,primary,validation
+development_secondary,43882,0.5195980128526503,0.0,0.10610728772617169,0.66,-1.1529195880110867,0.0,GBPUSD,60,secondary,development
+validation_secondary,36837,0.5098406493471238,0.11,0.14260390368379933,0.508,-1.0862733800253592,0.0,GBPUSD,60,secondary,validation

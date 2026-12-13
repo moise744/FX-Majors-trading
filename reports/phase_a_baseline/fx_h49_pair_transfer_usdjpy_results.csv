@@ -1,0 +1,5 @@
+label,n,win_rate,win_rate_p,mean_signed_return_true_bp,mean_signed_return_p,fade_net_true_bp,fade_net_p,pair,horizon_min,horizon_role,block
+development_primary,51321,0.46557939245143315,0.0,-0.13300749588994734,0.0,-0.24079535869333948,0.0,USDJPY,15,primary,development
+validation_primary,43895,0.4793712267912063,0.0,-0.04505815205669664,0.096,-0.501535578972235,0.0,USDJPY,15,primary,validation
+development_secondary,51321,0.47723154264336237,0.0,-0.16384024184852583,0.0,-0.21212751580469702,0.0,USDJPY,60,secondary,development
+validation_secondary,43893,0.4888250973959401,0.0,-0.027046282562686874,0.616,-0.5260127733642583,0.0,USDJPY,60,secondary,validation

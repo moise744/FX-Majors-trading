@@ -1,0 +1,7 @@
+boundary OK: dollar jump in six pairs with EURUSD flat -> lag events start at the jump minute; direction = dollar up (sell EURUSD)
+
+EURUSD: lag events 677 (2.2 per active day) | net -0.77 pips (gross mid -0.08) | win 45% | one-sided p 0.959 | halves {'2020-21': -1.11, '2022-23': -0.13} | by year {2020: -0.85, 2021: -1.93, 2022: 0.26, 2023: -0.82}
+   already-moved events 2799: net -1.38 (gross -0.72) | placebo 95th -0.38
+
+USDJPY: lag events 2470 (3.5 per active day) | net -1.01 pips (gross mid -0.17) | win 44% | one-sided p 1.000 | halves {'2020-21': -0.68, '2022-23': -1.54} | by year {2020: -0.38, 2021: -1.13, 2022: -1.11, 2023: -2.55}
+   already-moved events 1512: net -0.61 (gross +0.25) | placebo 95th -0.72

@@ -1,0 +1,18 @@
+2026-12-10 21:41:01.020839: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-10 21:41:04.080037: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+XAUUSD forecasts done 2837 days 16 s
+EURUSD forecasts done 2849 days 761 s
+USDJPY forecasts done 2838 days 101 s
+XAGUSD forecasts done 2829 days 129 s
+GBPUSD forecasts done 2577 days 75 s
+AUDUSD forecasts done 2588 days 36 s
+USDCAD forecasts done 2580 days 39 s
+USDCHF forecasts done 2557 days 36 s
+NZDUSD forecasts done 2584 days 42 s
+
+CHECK 2015-25 model small: H1 pooled -346.7 bp/yr (t -2.08, p 0.9815), hit rate 50.1%; momentum -171.9 bp/yr; random 95th -33.4 bp/yr
+   per instrument H1 bp/yr: {'AUDUSD': np.float64(-360.7), 'EURUSD': np.float64(-94.9), 'GBPUSD': np.float64(117.6), 'NZDUSD': np.float64(-474.9), 'USDCAD': np.float64(-414.8), 'USDCHF': np.float64(-118.9), 'USDJPY': np.float64(-86.2), 'XAGUSD': np.float64(-521.2), 'XAUUSD': np.float64(-568.0)} | hit: {'AUDUSD': 0.504, 'EURUSD': 0.507, 'GBPUSD': 0.51, 'NZDUSD': 0.492, 'USDCAD': 0.488, 'USDCHF': 0.507, 'USDJPY': 0.507, 'XAGUSD': 0.492, 'XAUUSD': 0.498}
+   H5 non-overlapping: -111.0 bp/yr-equivalent (t -0.73, p 0.7680)
+   H1 by year (bp): {2015: -1603.0, 2016: -267.0, 2017: -973.0, 2018: -289.0, 2019: -217.0, 2020: 99.0, 2021: -829.0, 2022: 186.0, 2023: -259.0, 2024: -95.0, 2025: 323.0}
+   PRIMARY (small, H1): FAIL

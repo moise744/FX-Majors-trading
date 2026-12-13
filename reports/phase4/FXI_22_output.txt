@@ -1,0 +1,6 @@
+PM fix: rho(pre, post) -0.024 vs placebo 13:00 -0.062 | p(fix) 0.1708 p(fix<placebo) 0.8385 Holm 0.8800 | negative years 3/6 {2015: 0.064, 2016: -0.037, 2017: -0.154, 2018: 0.047, 2019: -0.088, 2020: 0.008} | last two -0.081 -> FAIL
+     activity ratio (|T-30..T+30| / |T-150..T-90|): fix 1.18 vs placebo 2.01
+     fade trade (T+1 -> T+31, real spread): fix -0.335 USD/oz (-2.53 bp, win 46%) | placebo -0.224 USD/oz | fix by year (bp) {2015: -4.59, 2016: -3.53, 2017: -0.63, 2018: -2.99, 2019: -0.47, 2020: -2.95}
+AM fix: rho(pre, post) -0.067 vs placebo 13:00 -0.063 | p(fix) 0.0043 p(fix<placebo) 0.4400 Holm 0.8800 | negative years 5/6 {2015: -0.003, 2016: 0.056, 2017: -0.175, 2018: -0.053, 2019: -0.093, 2020: -0.094} | last two -0.187 -> FAIL
+     activity ratio (|T-30..T+30| / |T-150..T-90|): fix 0.80 vs placebo 2.01
+     fade trade (T+1 -> T+31, real spread): fix -0.261 USD/oz (-1.92 bp, win 39%) | placebo -0.224 USD/oz | fix by year (bp) {2015: -1.76, 2016: -2.47, 2017: -1.18, 2018: -1.79, 2019: -1.89, 2020: -2.42}

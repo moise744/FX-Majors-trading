@@ -1,0 +1,22 @@
+pair,scale,rate,unit,band,fallback,rate_after,within_after
+EURUSD,S1,135.361,per pair per month,2-40,5.21,87.458,False
+EURUSD,S2,1.329,per pair per FX day,1-6,,,True
+EURUSD,S3,7.333,per pair per year,5-25,,,True
+USDJPY,S1,124.0,per pair per month,2-40,5.21,83.0,False
+USDJPY,S2,1.46,per pair per FX day,1-6,,,True
+USDJPY,S3,6.5,per pair per year,5-25,,,True
+GBPUSD,S1,158.667,per pair per month,2-40,5.21,105.917,False
+GBPUSD,S2,1.375,per pair per FX day,1-6,,,True
+GBPUSD,S3,9.5,per pair per year,5-25,,,True
+USDCHF,S1,179.833,per pair per month,2-40,5.21,119.708,False
+USDCHF,S2,1.402,per pair per FX day,1-6,,,True
+USDCHF,S3,6.833,per pair per year,5-25,,,True
+USDCAD,S1,132.847,per pair per month,2-40,5.21,83.028,False
+USDCAD,S2,1.365,per pair per FX day,1-6,,,True
+USDCAD,S3,5.167,per pair per year,5-25,,,True
+AUDUSD,S1,124.889,per pair per month,2-40,5.21,80.528,False
+AUDUSD,S2,1.352,per pair per FX day,1-6,,,True
+AUDUSD,S3,7.833,per pair per year,5-25,,,True
+NZDUSD,S1,144.444,per pair per month,2-40,5.21,94.222,False
+NZDUSD,S2,1.298,per pair per FX day,1-6,,,True
+NZDUSD,S3,6.333,per pair per year,5-25,,,True

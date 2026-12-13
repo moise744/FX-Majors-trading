@@ -1,0 +1,5 @@
+days traded 1549 (2015-2020); stop median $2.89/oz; mean -0.102 R per trade; win 32%
+at $15 risk: average $-1.54 per trade, $-384 per year (250 trades)
+by year ($): {2015: -219.0, 2016: -737.0, 2017: -299.0, 2018: -308.0, 2019: -490.0, 2020: -328.0}
+winning months 42%, worst month $-218, best month $186
+chance of being up after one year of daily trades: 12%; middle outcome $-390; 1-in-10 worst $-787; 1-in-10 best $+32

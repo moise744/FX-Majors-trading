@@ -1,0 +1,79 @@
+boundary: labeler PASS (up-first, ambiguous, gap-through, timeout, 1:2)
+{'inst': 'MNQ', 'model': 'logit', 'n_train': 2727, 'base_up': np.float64(0.5218), 'test_up': 0.5051, 'auc': np.float64(0.5174), 'n_trades': 611, 'long': 507, 'short': 104, 'R': 0.0072, 't': np.float64(0.16), 'p': np.float64(0.43722015737114894), 'rand95': 0.0341, 'R12': 0.0494, 'win': 0.516, 'cost_R_med': 0.027, 'by_period': 'H1:+0.044 H2:-0.030', 'calib': '0.46/0.45 0.49/0.44 0.50/0.55 0.51/0.54 0.52/0.49 0.52/0.56 0.53/0.45 0.54/0.52 0.56/0.53 0.58/0.52'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\externals\loky\backend\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:
+[WinError 2] The system cannot find the file specified
+Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.
+  warnings.warn(
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\joblib\externals\loky\backend\context.py", line 257, in _count_physical_cores
+    cpu_info = subprocess.run(
+               ^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'MNQ', 'model': 'lgbm', 'n_train': 2727, 'base_up': np.float64(0.5218), 'test_up': 0.5051, 'auc': np.float64(0.492), 'n_trades': 1104, 'long': 779, 'short': 325, 'R': -0.0358, 't': np.float64(-1.08), 'p': np.float64(0.8592755379091266), 'rand95': 0.0152, 'R12': 0.0214, 'win': 0.495, 'cost_R_med': 0.027, 'by_period': 'H1:+0.005 H2:-0.077', 'calib': '0.39/0.51 0.45/0.51 0.48/0.51 0.51/0.48 0.53/0.61 0.54/0.50 0.56/0.48 0.58/0.45 0.61/0.50 0.65/0.51'}
+{'inst': 'XAUUSD', 'model': 'logit', 'n_train': 22781, 'base_up': np.float64(0.4955), 'test_up': 0.4956, 'auc': np.float64(0.5108), 'n_trades': 36, 'long': 30, 'short': 6, 'R': -0.1819, 't': np.float64(-1.28), 'p': np.float64(0.8997655741006721), 'rand95': 0.1926, 'R12': -0.1668, 'win': 0.472, 'cost_R_med': 0.245, 'by_period': '2019:+0.107 2020:-0.228', 'calib': '0.45/0.48 0.47/0.47 0.48/0.49 0.48/0.50 0.49/0.51 0.50/0.49 0.50/0.50 0.51/0.52 0.52/0.49 0.54/0.51'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'XAUUSD', 'model': 'lgbm', 'n_train': 22781, 'base_up': np.float64(0.4955), 'test_up': 0.4956, 'auc': np.float64(0.5198), 'n_trades': 214, 'long': 134, 'short': 80, 'R': 0.0254, 't': np.float64(0.37), 'p': np.float64(0.3541076030994904), 'rand95': -0.0327, 'R12': 0.116, 'win': 0.565, 'cost_R_med': 0.245, 'by_period': '2019:+0.088 2020:+0.010', 'calib': '0.42/0.46 0.45/0.49 0.47/0.47 0.48/0.50 0.49/0.50 0.50/0.49 0.50/0.49 0.52/0.48 0.53/0.53 0.57/0.54'}
+{'inst': 'XAGUSD', 'model': 'logit', 'n_train': 22650, 'base_up': np.float64(0.4981), 'test_up': 0.4855, 'auc': np.float64(0.5191), 'n_trades': 0, 'long': 0, 'short': 0, 'R': nan, 't': nan, 'p': nan, 'rand95': nan, 'R12': nan, 'win': nan, 'cost_R_med': 1.571, 'by_period': '', 'calib': '0.46/0.44 0.47/0.47 0.48/0.47 0.49/0.50 0.49/0.49 0.50/0.47 0.51/0.51 0.51/0.50 0.52/0.49 0.54/0.52'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'XAGUSD', 'model': 'lgbm', 'n_train': 22650, 'base_up': np.float64(0.4981), 'test_up': 0.4855, 'auc': np.float64(0.5185), 'n_trades': 3, 'long': 3, 'short': 0, 'R': -0.5499, 't': nan, 'p': nan, 'rand95': nan, 'R12': -0.2166, 'win': 0.333, 'cost_R_med': 1.571, 'by_period': '2020:-0.550', 'calib': '0.42/0.46 0.46/0.47 0.47/0.46 0.48/0.49 0.49/0.47 0.49/0.49 0.50/0.51 0.52/0.50 0.53/0.50 0.58/0.52'}
+{'inst': 'EURUSD', 'model': 'logit', 'n_train': 23867, 'base_up': np.float64(0.4997), 'test_up': 0.5062, 'auc': np.float64(0.5233), 'n_trades': 0, 'long': 0, 'short': 0, 'R': nan, 't': nan, 'p': nan, 'rand95': nan, 'R12': nan, 'win': nan, 'cost_R_med': 0.187, 'by_period': '', 'calib': '0.47/0.48 0.48/0.49 0.49/0.48 0.49/0.50 0.50/0.52 0.50/0.49 0.51/0.49 0.51/0.52 0.52/0.54 0.53/0.55'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'EURUSD', 'model': 'lgbm', 'n_train': 23867, 'base_up': np.float64(0.4997), 'test_up': 0.5062, 'auc': np.float64(0.5234), 'n_trades': 391, 'long': 136, 'short': 255, 'R': -0.0493, 't': np.float64(-0.94), 'p': np.float64(0.8253304194841392), 'rand95': -0.0391, 'R12': -0.0092, 'win': 0.532, 'cost_R_med': 0.187, 'by_period': '2019:-0.029 2020:-0.059', 'calib': '0.42/0.49 0.46/0.48 0.48/0.49 0.49/0.48 0.50/0.48 0.51/0.51 0.52/0.51 0.53/0.52 0.54/0.56 0.56/0.53'}
+{'inst': 'USDJPY', 'model': 'logit', 'n_train': 24016, 'base_up': np.float64(0.5049), 'test_up': 0.5071, 'auc': np.float64(0.5125), 'n_trades': 4, 'long': 0, 'short': 4, 'R': 0.9641, 't': nan, 'p': nan, 'rand95': nan, 'R12': 1.5387, 'win': 1.0, 'cost_R_med': 0.209, 'by_period': '2019:+0.973 2020:+0.938', 'calib': '0.48/0.51 0.49/0.47 0.50/0.52 0.50/0.47 0.50/0.50 0.51/0.51 0.51/0.51 0.51/0.54 0.52/0.53 0.53/0.51'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'USDJPY', 'model': 'lgbm', 'n_train': 24016, 'base_up': np.float64(0.5049), 'test_up': 0.5071, 'auc': np.float64(0.5118), 'n_trades': 138, 'long': 88, 'short': 50, 'R': 0.0346, 't': np.float64(0.46), 'p': np.float64(0.32436289867489587), 'rand95': 0.0202, 'R12': -0.0659, 'win': 0.572, 'cost_R_med': 0.209, 'by_period': '2019:+0.099 2020:+0.006', 'calib': '0.45/0.49 0.47/0.51 0.48/0.50 0.49/0.52 0.50/0.47 0.51/0.52 0.51/0.51 0.52/0.51 0.54/0.52 0.57/0.53'}
+{'inst': 'GBPUSD', 'model': 'logit', 'n_train': 23527, 'base_up': np.float64(0.5111), 'test_up': 0.5106, 'auc': np.float64(0.5166), 'n_trades': 51, 'long': 50, 'short': 1, 'R': -0.1829, 't': np.float64(-1.64), 'p': np.float64(0.9494170732708341), 'rand95': 0.1308, 'R12': -0.197, 'win': 0.451, 'cost_R_med': 0.21, 'by_period': '2019:-0.199 2020:-0.165', 'calib': '0.46/0.50 0.48/0.50 0.49/0.51 0.50/0.49 0.51/0.48 0.52/0.48 0.52/0.53 0.53/0.51 0.54/0.54 0.56/0.55'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'GBPUSD', 'model': 'lgbm', 'n_train': 23527, 'base_up': np.float64(0.5111), 'test_up': 0.5106, 'auc': np.float64(0.5108), 'n_trades': 245, 'long': 137, 'short': 108, 'R': -0.1259, 't': np.float64(-2.06), 'p': np.float64(0.9804846511561521), 'rand95': -0.0176, 'R12': -0.1815, 'win': 0.49, 'cost_R_med': 0.21, 'by_period': '2019:-0.033 2020:-0.159', 'calib': '0.43/0.51 0.47/0.51 0.48/0.50 0.50/0.48 0.51/0.49 0.52/0.51 0.53/0.52 0.54/0.51 0.55/0.52 0.58/0.54'}
+{'inst': 'AUDUSD', 'model': 'logit', 'n_train': 23959, 'base_up': np.float64(0.5056), 'test_up': 0.5136, 'auc': np.float64(0.5025), 'n_trades': 3, 'long': 3, 'short': 0, 'R': 0.263, 't': nan, 'p': nan, 'rand95': nan, 'R12': 0.9297, 'win': 0.667, 'cost_R_med': 0.295, 'by_period': '2019:+0.927 2020:-0.069', 'calib': '0.48/0.52 0.49/0.53 0.49/0.50 0.50/0.52 0.50/0.50 0.51/0.50 0.51/0.50 0.52/0.52 0.52/0.53 0.54/0.52'}
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+{'inst': 'AUDUSD', 'model': 'lgbm', 'n_train': 23959, 'base_up': np.float64(0.5056), 'test_up': 0.5136, 'auc': np.float64(0.5117), 'n_trades': 53, 'long': 14, 'short': 39, 'R': -0.4253, 't': np.float64(-2.45), 'p': np.float64(0.9928630358598733), 'rand95': 0.0803, 'R12': -0.2372, 'win': 0.358, 'cost_R_med': 0.295, 'by_period': '2019:-0.691 2020:-0.398', 'calib': '0.44/0.51 0.47/0.48 0.49/0.52 0.49/0.51 0.50/0.51 0.51/0.53 0.52/0.48 0.53/0.54 0.54/0.51 0.56/0.55'}
+
+=== FXR-26 DISCOVERY (test years) ===
+  inst model  n_train  base_up  test_up    auc  n_trades  long  short       R     t        p  rand95     R12   win  cost_R_med               by_period  bh  PASS
+   MNQ logit     2727   0.5218   0.5051 0.5174       611   507    104  0.0072  0.16 0.437220  0.0341  0.0494 0.516       0.027     H1:+0.044 H2:-0.030 1.0 False
+   MNQ  lgbm     2727   0.5218   0.5051 0.4920      1104   779    325 -0.0358 -1.08 0.859276  0.0152  0.0214 0.495       0.027     H1:+0.005 H2:-0.077 1.0 False
+XAUUSD logit    22781   0.4955   0.4956 0.5108        36    30      6 -0.1819 -1.28 0.899766  0.1926 -0.1668 0.472       0.245 2019:+0.107 2020:-0.228 1.0 False
+XAUUSD  lgbm    22781   0.4955   0.4956 0.5198       214   134     80  0.0254  0.37 0.354108 -0.0327  0.1160 0.565       0.245 2019:+0.088 2020:+0.010 1.0 False
+XAGUSD logit    22650   0.4981   0.4855 0.5191         0     0      0     NaN   NaN      NaN     NaN     NaN   NaN       1.571                         1.0 False
+XAGUSD  lgbm    22650   0.4981   0.4855 0.5185         3     3      0 -0.5499   NaN      NaN     NaN -0.2166 0.333       1.571             2020:-0.550 1.0 False
+EURUSD logit    23867   0.4997   0.5062 0.5233         0     0      0     NaN   NaN      NaN     NaN     NaN   NaN       0.187                         1.0 False
+EURUSD  lgbm    23867   0.4997   0.5062 0.5234       391   136    255 -0.0493 -0.94 0.825330 -0.0391 -0.0092 0.532       0.187 2019:-0.029 2020:-0.059 1.0 False
+USDJPY logit    24016   0.5049   0.5071 0.5125         4     0      4  0.9641   NaN      NaN     NaN  1.5387 1.000       0.209 2019:+0.973 2020:+0.938 1.0 False
+USDJPY  lgbm    24016   0.5049   0.5071 0.5118       138    88     50  0.0346  0.46 0.324363  0.0202 -0.0659 0.572       0.209 2019:+0.099 2020:+0.006 1.0 False
+GBPUSD logit    23527   0.5111   0.5106 0.5166        51    50      1 -0.1829 -1.64 0.949417  0.1308 -0.1970 0.451       0.210 2019:-0.199 2020:-0.165 1.0 False
+GBPUSD  lgbm    23527   0.5111   0.5106 0.5108       245   137    108 -0.1259 -2.06 0.980485 -0.0176 -0.1815 0.490       0.210 2019:-0.033 2020:-0.159 1.0 False
+AUDUSD logit    23959   0.5056   0.5136 0.5025         3     3      0  0.2630   NaN      NaN     NaN  0.9297 0.667       0.295 2019:+0.927 2020:-0.069 1.0 False
+AUDUSD  lgbm    23959   0.5056   0.5136 0.5117        53    14     39 -0.4253 -2.45 0.992863  0.0803 -0.2372 0.358       0.295 2019:-0.691 2020:-0.398 1.0 False
+
+calibration (decile mean p-hat / realised up-first):
+  MNQ     logit 0.46/0.45 0.49/0.44 0.50/0.55 0.51/0.54 0.52/0.49 0.52/0.56 0.53/0.45 0.54/0.52 0.56/0.53 0.58/0.52
+  MNQ     lgbm  0.39/0.51 0.45/0.51 0.48/0.51 0.51/0.48 0.53/0.61 0.54/0.50 0.56/0.48 0.58/0.45 0.61/0.50 0.65/0.51
+  XAUUSD  logit 0.45/0.48 0.47/0.47 0.48/0.49 0.48/0.50 0.49/0.51 0.50/0.49 0.50/0.50 0.51/0.52 0.52/0.49 0.54/0.51
+  XAUUSD  lgbm  0.42/0.46 0.45/0.49 0.47/0.47 0.48/0.50 0.49/0.50 0.50/0.49 0.50/0.49 0.52/0.48 0.53/0.53 0.57/0.54
+  XAGUSD  logit 0.46/0.44 0.47/0.47 0.48/0.47 0.49/0.50 0.49/0.49 0.50/0.47 0.51/0.51 0.51/0.50 0.52/0.49 0.54/0.52
+  XAGUSD  lgbm  0.42/0.46 0.46/0.47 0.47/0.46 0.48/0.49 0.49/0.47 0.49/0.49 0.50/0.51 0.52/0.50 0.53/0.50 0.58/0.52
+  EURUSD  logit 0.47/0.48 0.48/0.49 0.49/0.48 0.49/0.50 0.50/0.52 0.50/0.49 0.51/0.49 0.51/0.52 0.52/0.54 0.53/0.55
+  EURUSD  lgbm  0.42/0.49 0.46/0.48 0.48/0.49 0.49/0.48 0.50/0.48 0.51/0.51 0.52/0.51 0.53/0.52 0.54/0.56 0.56/0.53
+  USDJPY  logit 0.48/0.51 0.49/0.47 0.50/0.52 0.50/0.47 0.50/0.50 0.51/0.51 0.51/0.51 0.51/0.54 0.52/0.53 0.53/0.51
+  USDJPY  lgbm  0.45/0.49 0.47/0.51 0.48/0.50 0.49/0.52 0.50/0.47 0.51/0.52 0.51/0.51 0.52/0.51 0.54/0.52 0.57/0.53
+  GBPUSD  logit 0.46/0.50 0.48/0.50 0.49/0.51 0.50/0.49 0.51/0.48 0.52/0.48 0.52/0.53 0.53/0.51 0.54/0.54 0.56/0.55
+  GBPUSD  lgbm  0.43/0.51 0.47/0.51 0.48/0.50 0.50/0.48 0.51/0.49 0.52/0.51 0.53/0.52 0.54/0.51 0.55/0.52 0.58/0.54
+  AUDUSD  logit 0.48/0.52 0.49/0.53 0.49/0.50 0.50/0.52 0.50/0.50 0.51/0.50 0.51/0.50 0.52/0.52 0.52/0.53 0.54/0.52
+  AUDUSD  lgbm  0.44/0.51 0.47/0.48 0.49/0.52 0.49/0.51 0.50/0.51 0.51/0.53 0.52/0.48 0.53/0.54 0.54/0.51 0.56/0.55
+
+PASS cells: []

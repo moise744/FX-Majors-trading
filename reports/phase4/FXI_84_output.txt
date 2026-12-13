@@ -1,0 +1,4 @@
+IBIT rows 723 2024-01-05..2026-11-20, dups 0, so<=0 0, max daily |change| 1050.0%
+days 452: z coefficient +44.5 bp per z (t +0.99) one-sided p 0.1617 | half-years positive 2/4 {(2024, 0): -158.4, (2024, 1): 21.6, (2025, 0): 54.0, (2025, 1): -117.0} -> FAIL
+flows chase price? corr(z, prior 5-day BTC return) +0.348
+trade long BTC 5d when z>1.5 (overlapping, descriptive): n 52, net +83.5 bp, win 54%; all-days 5d mean +23.8 bp

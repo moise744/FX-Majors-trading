@@ -1,0 +1,4 @@
+FXI-7: Dukascopy +15.4% (p 0.0024, n 50) | FXCM +13.2% (p 0.0051, n 49) | per-speech dY corr 0.997 (n 49) | R1 True R2 True R3 True
+FXI-7b: Dukascopy +22.1% (p 0.0006, n 47) | FXCM +20.8% (p 0.0016, n 45) | per-speech dY corr 0.969 (n 45) | R1 True R2 True R3 True
+FXI-7-V1: Dukascopy +15.2% (p 0.0063, n 62) | FXCM +15.1% (p 0.0117, n 60) | per-speech dY corr 0.946 (n 60) | R1 True R2 True R3 True
+REPRODUCED

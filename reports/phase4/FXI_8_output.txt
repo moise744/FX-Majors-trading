@@ -1,0 +1,14 @@
+exclusion self-entries removed: 0
+EURUSD prices ready
+USDJPY prices ready
+GBPUSD prices ready
+USDCHF prices ready
+USDCAD prices ready
+AUDUSD prices ready
+NZDUSD prices ready
+Chair events with measures and controls: 49; policy-relevant 27 (speeches 21, testimony 6); low-content 22
+T1 volatility, Chair policy events: +0.566 log (about +76.1%), slope dV 0.46, n 27 | p 0.0000 Holm 0.0000 | years + 5/5 {2015: 0.629, 2016: 0.737, 2017: 0.949, 2018: 0.323, 2019: 0.344}
+T2 direction, tone change vs USD: rho +0.301, n 24 | p 0.0766 Holm 0.0766 | years + 3/4 {2016: 0.6, 2017: 0.7, 2018: 0.2, 2019: -0.286}
+   (descriptive) sign agreement 70.8% of 24; by kind: speech rho +0.28 (n 18), testimony rho +0.60 (n 6)
+F1 Chair low-content (n 22): constant +0.005 | not policy-specific: False
+T1: PASS | T2: FAIL

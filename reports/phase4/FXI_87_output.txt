@@ -1,0 +1,7 @@
+sessions 1103; TOP 345
+T1 TOP k0.25: +0.049 R net (gross +0.111), win 42%, p 0.1731 Holm 0.3462, random 95th +0.027; years {2016: 0.11, 2017: 0.079, 2018: 0.085, 2019: 0.214, 2020: -0.13} gate True -> FAIL
+T2 dose (gross R by tier): {'LOW': 0.009, 'MID': -0.008, 'TOP': 0.111} rho +0.024 p 0.2158 Holm 0.3462
+  k 0.15: TOP net -0.054 R, $/yr at $15 -47; MID -0.152
+  k 0.25: TOP net +0.049 R, $/yr at $15 +43; MID -0.069
+  k 0.5: TOP net +0.031 R, $/yr at $15 +26; MID -0.037
+  gotobi TOP +0.038 (n 113) vs other +0.055

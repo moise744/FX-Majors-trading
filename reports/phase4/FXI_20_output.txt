@@ -1,0 +1,5 @@
+source dukascopy, years 2015-2020: gotobi days 421, other Tokyo business days 1027
+T1 pre-fix 07:00->09:55 JST: gotobi +2.21 bp vs other -0.82 bp | p 0.0071 Holm 0.0142 | yearly diff {2015: 0.25, 2016: 2.68, 2017: 4.85, 2018: 2.15, 2019: 2.43, 2020: 5.82} | last two +8.25 -> PASS
+T2 post-fix 09:55->11:00 JST: gotobi -1.77 bp vs other -1.36 bp | p 0.2899 Holm 0.2899 | yearly diff {2015: 1.03, 2016: -1.39, 2017: -0.77, 2018: -0.27, 2019: -0.77, 2020: -0.19} | last two -0.95 -> FAIL
+dose: month-end/25th gotobi pre-fix -0.34 bp (n 117) vs other gotobi +3.19 bp
+trade buy USDJPY 07:00 ask -> 09:55 bid: gotobi +1.71 pips (win 58%), other days -1.70 pips | gotobi by year {2015: 0.74, 2016: -2.12, 2017: 5.66, 2018: 0.28, 2019: 1.84, 2020: 3.89}

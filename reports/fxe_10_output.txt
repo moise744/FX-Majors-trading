@@ -1,0 +1,10 @@
+MNQ shocks 2020-23: 17035 minutes (median threshold 13.4 bp)
+boundary OK: USDJPY long 150.00 -> 150.10 with a 1.0-pip entry spread = +9.0 pips net
+
+USDJPY: shocks matched 17020; positive control (same-minute FX move in the risk direction) -0.124 pips; unmoved events 3491
+
+EURUSD: shocks matched 17035; positive control (same-minute FX move in the risk direction) +1.535 pips; unmoved events 3039
+  USDJPY 15 min: 2544 trades | net -0.83 pips | win 42% | one-sided p 1.000, Holm 1.000 | halves {'2020-21': -0.96, '2022-23': -0.63} | years {2020: -0.89, 2021: -1.02, 2022: -0.72, 2023: -0.52} | placebo 95th -0.71 -> FAIL
+  USDJPY 30 min: 2152 trades | net -0.73 pips | win 45% | one-sided p 0.999, Holm 1.000 | halves {'2020-21': -1.13, '2022-23': -0.16} | years {2020: -1.06, 2021: -1.2, 2022: 0.08, 2023: -0.48} | placebo 95th -0.56 -> FAIL
+  EURUSD 15 min: 2269 trades | net -1.08 pips | win 43% | one-sided p 1.000, Holm 1.000 | halves {'2020-21': -0.93, '2022-23': -1.38} | years {2020: -0.84, 2021: -1.02, 2022: -1.19, 2023: -1.62} | placebo 95th -0.55 -> FAIL
+  EURUSD 30 min: 1948 trades | net -1.01 pips | win 45% | one-sided p 1.000, Holm 1.000 | halves {'2020-21': -0.79, '2022-23': -1.4} | years {2020: -0.45, 2021: -1.16, 2022: -0.69, 2023: -2.25} | placebo 95th -0.45 -> FAIL

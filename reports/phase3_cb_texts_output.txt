@@ -1,0 +1,7 @@
+                       n       first        last  median_chars
+bank kind                                                     
+BoJ  statement        30  2015-01-21  2017-12-21        5782.5
+ECB  intro_statement  18  2015-01-22  2017-03-09       39593.0
+     press_release    27  2015-01-22  2018-10-25        2660.0
+Fed  statement        40  2015-01-28  2019-12-11        4483.0
+decisions without a text: {'Fed': 0, 'ECB': 13, 'BoJ': 16}

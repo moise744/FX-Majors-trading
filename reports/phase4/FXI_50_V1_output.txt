@@ -1,0 +1,2 @@
+V1 2021-2023 days 745: coef +6.33 bp per z (t +1.88) one-sided p 0.0302 | by year {2021: +5.33, 2022: +12.36, 2023: +3.60} -> PASS
+5-day trade |z|>1.5 non-overlapping: n 45, net +31.18 bp, win 58%

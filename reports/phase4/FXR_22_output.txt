@@ -1,0 +1,13 @@
+2026-12-10 21:37:29.732366: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-12-10 21:37:31.982551: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.48.0. You should pass an instance of `EncoderDecoderCache` instead, e.g. `past_key_values=EncoderDecoderCache.from_legacy_cache(past_key_values)`.
+XAUUSD forecasts done 2338 days 16 s
+EURUSD forecasts done 2087 days 13 s
+USDJPY forecasts done 2087 days 12 s
+XAGUSD forecasts done 2331 days 13 s
+
+DISCOVERY 2006-14 model small: H1 pooled +928.3 bp/yr (t +1.98, p 0.0239), hit rate 51.3%; momentum +908.3 bp/yr; random 95th +357.0 bp/yr
+   per instrument H1 bp/yr: {'EURUSD': np.float64(248.9), 'USDJPY': np.float64(217.5), 'XAGUSD': np.float64(1801.5), 'XAUUSD': np.float64(785.2)} | hit: {'EURUSD': 0.508, 'USDJPY': 0.506, 'XAGUSD': 0.516, 'XAUUSD': 0.521}
+   H5 non-overlapping: +1471.5 bp/yr-equivalent (t +2.72, p 0.0032)
+   H1 by year (bp): {2006: 3609.0, 2007: 1078.0, 2008: 2604.0, 2009: -2521.0, 2010: 1266.0, 2011: 2626.0, 2012: 533.0, 2013: -1417.0, 2014: 853.0}
+   PRIMARY (small, H1): PASS

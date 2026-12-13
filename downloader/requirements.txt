@@ -1,0 +1,14 @@
+# HTTP client used to fetch .bi5 files from Dukascopy's public feed.
+requests>=2.31.0
+
+# Progress bars for the day-by-day download and compile loops.
+tqdm>=4.66.4
+
+# DataFrame handling for the compile and inspect steps.
+pandas>=1.5.3
+
+# Parquet output support (only needed if you use --format parquet/both).
+pyarrow>=13.0.0
+
+# Note: LZMA decompression of .bi5 files uses Python's built-in `lzma`
+# module -- no third-party dependency is required for it.

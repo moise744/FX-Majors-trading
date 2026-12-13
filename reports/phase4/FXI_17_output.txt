@@ -1,0 +1,13 @@
+dropped trades with a missing spread value: 16
+EURUSD B1 (reversion): quiet days +0.23 bp (n 268, win 54%, Holm 1.000, years + 3/6, 2019+20 -2.02) | event days -0.41 bp (n 909) | contrast Holm 1.000 -> FAIL
+      by year (quiet): {2015: 2.93, 2016: 1.04, 2017: -1.61, 2018: 1.11, 2019: -0.92, 2020: -1.1}
+EURUSD B2 (breakout): event days -1.29 bp (n 1052, win 48%, Holm 1.000, years + 2/6, 2019+20 +0.35) | quiet days +0.22 bp (n 376) | contrast Holm 1.000 -> FAIL
+      by year (event): {2015: -1.92, 2016: -5.35, 2017: 0.61, 2018: -1.39, 2019: -0.13, 2020: 0.48}
+USDJPY B1 (reversion): quiet days -0.44 bp (n 265, win 52%, Holm 1.000, years + 3/6, 2019+20 -0.96) | event days -0.57 bp (n 845) | contrast Holm 1.000 -> FAIL
+      by year (quiet): {2015: 0.83, 2016: -2.57, 2017: -1.84, 2018: 2.21, 2019: 0.74, 2020: -1.71}
+USDJPY B2 (breakout): event days -0.80 bp (n 1040, win 47%, Holm 1.000, years + 3/6, 2019+20 +0.53) | quiet days -0.26 bp (n 375) | contrast Holm 1.000 -> FAIL
+      by year (event): {2015: -0.39, 2016: 0.16, 2017: -5.93, 2018: 0.65, 2019: 1.57, 2020: -1.04}
+XAUUSD B1 (reversion): quiet days -1.11 bp (n 250, win 45%, Holm 1.000, years + 2/6, 2019+20 -11.55) | event days -3.45 bp (n 808) | contrast Holm 1.000 -> FAIL
+      by year (quiet): {2015: 5.79, 2016: 2.49, 2017: -2.64, 2018: -0.97, 2019: -2.41, 2020: -9.14}
+XAUUSD B2 (breakout): event days -3.18 bp (n 985, win 44%, Holm 1.000, years + 3/6, 2019+20 -8.26) | quiet days +4.39 bp (n 326) | contrast Holm 1.000 -> FAIL
+      by year (event): {2015: -4.49, 2016: 0.03, 2017: -7.01, 2018: 0.48, 2019: 0.33, 2020: -8.59}

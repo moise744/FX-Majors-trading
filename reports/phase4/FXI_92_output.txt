@@ -1,0 +1,10 @@
+L 21 k2: n 500 (26/yr), mean -0.177 R, win 35%, avg win +1.71, avg loss -1.18, best +11.3, losing run 10, $/yr at $15 -70 | p 0.9856, random 95th -0.058, always-long -0.047
+L 21 k3: n 318 (17/yr), mean -0.152 R, win 35%, avg win +1.42, avg loss -0.99, best +7.5, losing run 8, $/yr at $15 -38 | p 0.9695, random 95th -0.080, always-long +0.010
+L 21 k4: n 170 (9/yr), mean -0.104 R, win 42%, avg win +0.96, avg loss -0.89, best +4.7, losing run 6, $/yr at $15 -14 | p 0.8835, random 95th -0.054, always-long +0.005
+L 63 k2: n 484 (25/yr), mean -0.029 R, win 37%, avg win +1.82, avg loss -1.13, best +9.4, losing run 9, $/yr at $15 -11 | p 0.6346, random 95th -0.068, always-long -0.048
+L 63 k3: n 302 (16/yr), mean -0.010 R, win 40%, avg win +1.37, avg loss -0.94, best +6.3, losing run 10, $/yr at $15 -2 | p 0.5488, random 95th -0.069, always-long +0.009
+L 63 k4: n 210 (11/yr), mean -0.072 R, win 38%, avg win +1.16, avg loss -0.83, best +4.7, losing run 7, $/yr at $15 -12 | p 0.8144, random 95th -0.055, always-long +0.002
+L252 k2: n 485 (26/yr), mean -0.106 R, win 36%, avg win +1.75, avg loss -1.13, best +8.8, losing run 10, $/yr at $15 -41 | p 0.9051, random 95th -0.087, always-long -0.051
+L252 k3: n 309 (16/yr), mean -0.155 R, win 35%, avg win +1.36, avg loss -0.98, best +5.0, losing run 14, $/yr at $15 -38 | p 0.9757, random 95th -0.058, always-long +0.005
+L252 k4: n 213 (11/yr), mean -0.170 R, win 32%, avg win +1.17, avg loss -0.81, best +4.4, losing run 15, $/yr at $15 -29 | p 0.9845, random 95th -0.044, always-long -0.002
+no neighbour-gated cell -> FAIL

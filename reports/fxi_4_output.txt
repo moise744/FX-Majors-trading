@@ -1,0 +1,8 @@
+boundary OK: COT first-known (normal and holiday week)
+
+T1 extreme crowding at swing start: movements 22.5% vs controls 20.9% (n 417) | p 0.4167 | years + 1/6 {2015: -0.058, 2016: -0.07, 2017: -0.013, 2018: -0.013, 2019: -0.017, 2020: 0.201}
+T2 swings AGAINST an extreme crowd: 50.3% of 155 | p 0.5000 | years >50% 4/6 {2015: 0.54, 2016: 0.43, 2017: 0.6, 2018: 0.5, 2019: 0.6, 2020: 0.57}
+falsification, neutral positioning (30-70): against the (weak) crowd 54.4% of 333
+Holm: [0.8333 0.8333] | PASS: none
+
+by pair, T2 against-crowd share: {'EURUSD': '54% of 46', 'GBPUSD': '55% of 33', 'USDJPY': '46% of 76'}

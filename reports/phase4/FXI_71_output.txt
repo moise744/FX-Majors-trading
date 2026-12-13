@@ -1,0 +1,2 @@
+years 2006-2014: month-end 3-day gold +0.159% (n 108) vs other 3-day blocks +0.077% (n 575) | two-sided p 0.6835 | same sign 3/9 years -> FAIL
+rebalancing check: corr(month-to-date gold return, month-end window) +0.102

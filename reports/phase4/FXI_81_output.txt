@@ -1,0 +1,11 @@
+XAUUSD prices ready
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\_core\fromnumeric.py:3860: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\site-packages\numpy\_core\_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+speeches with measures and controls: 167 (policy-relevant 66, Chair 60)
+FXI-81 T1 policy speeches (GOLD): constant +0.1776 (se 0.0610) -> about +19% more movement, one-sided p 0.0018 | positive years 6/6 {2009: np.float64(0.477), 2010: np.float64(0.114), 2011: np.float64(0.068), 2012: np.float64(0.054), 2013: np.float64(0.061), 2014: np.float64(0.233)}
+F1 low-content speeches: constant -0.0268 (se 0.0524) -> policy-specific
+RESULT: PASS
+descriptive: Chair policy speeches n 24 constant +0.3232 (about +38%)

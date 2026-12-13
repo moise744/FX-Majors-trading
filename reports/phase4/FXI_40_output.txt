@@ -1,0 +1,9 @@
+source dukascopy, years 2015-2020
+FOMC USD : event -13.70 bp (n 45, sd 28.6) vs placebo +0.24 (n 962) | diff by year {2015: -18.7, 2016: -13.9, 2017: -10.0, 2018: -6.7, 2019: -6.6, 2020: -27.5} | p 0.0015 Holm 0.0029 years right 6/6 -> PASS
+      trade (short USD basket) over the 24h: net +11.70 bp/event, win 64%, by year {2015: 130.0, 2016: 56.0, 2017: 101.0, 2018: 37.0, 2019: 28.0, 2020: 173.0}
+FOMC RISK: event +6.22 bp (n 45, sd 48.0) vs placebo -2.13 (n 962) | diff by year {2015: -23.1, 2016: 9.8, 2017: 45.6, 2018: 13.4, 2019: -7.0, 2020: 11.3} | p 0.1334 Holm 0.1334 years right 4/6 -> FAIL
+      trade (long risk basket) over the 24h: net +4.22 bp/event, win 51%, by year {2015: -229.0, 2016: 58.0, 2017: 303.0, 2018: 52.0, 2019: -65.0, 2020: 72.0}
+ECB  EUR : event +6.82 bp (n 42, sd 22.7) vs placebo +0.59 (n 965) | diff by year {2015: 2.6, 2016: 8.7, 2017: 18.2, 2018: 4.8, 2019: 6.5, 2020: 0.0} | two-sided p 0.096 (descriptive)
+ECB  RISK: event -6.64 bp (n 42, sd 58.1) vs placebo -2.62 (n 965) | diff by year {2015: -12.1, 2016: 6.4, 2017: 1.8, 2018: -2.6, 2019: 10.5, 2020: -22.7} | two-sided p 0.663 (descriptive)
+BoJ  JPY : event -6.27 bp (n 48, sd 49.2) vs placebo -1.91 (n 968) | diff by year {2015: -16.7, 2016: 14.6, 2017: -10.3, 2018: -9.6, 2019: -3.0, 2020: 4.9} | two-sided p 0.552 (descriptive)
+BoJ  RISK: event +6.45 bp (n 48, sd 66.7) vs placebo +0.97 (n 968) | diff by year {2015: 10.6, 2016: -14.8, 2017: 20.9, 2018: 19.3, 2019: -14.5, 2020: 14.1} | two-sided p 0.581 (descriptive)

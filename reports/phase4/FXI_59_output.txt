@@ -1,0 +1,5 @@
+source dukascopy: HOL -4.81 bp (n 83) | GOTO +2.21 (n 421) | ORD -0.82 (n 1027)
+T1 HOL < GOTO: p 0.0000 | HOL vs ORD two-sided p 0.012 -> mechanism SUPPORTED
+by year: {2015: {'GOTO': 1.23, 'HOL': -2.56, 'ORD': 0.98}, 2016: {'GOTO': -1.23, 'HOL': -12.56, 'ORD': -3.91}, 2017: {'GOTO': 5.64, 'HOL': 1.49, 'ORD': 0.79}, 2018: {'GOTO': 0.83, 'HOL': -0.08, 'ORD': -1.32}, 2019: {'GOTO': 2.23, 'HOL': -5.83, 'ORD': -0.2}, 2020: {'GOTO': 4.59, 'HOL': -6.48, 'ORD': -1.23}}
+source fxcm: HOL -4.84 bp (n 83) | GOTO +2.17 (n 426) | ORD -0.93 (n 1036)
+T1 HOL < GOTO: p 0.0000 | HOL vs ORD two-sided p 0.013 -> mechanism SUPPORTED

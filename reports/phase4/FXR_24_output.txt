@@ -1,0 +1,28 @@
+unit sd: silver 443.5 bp, Japan 13.1 bp, ODM1-T R sd 1.26; Japan entry spread median 1.08 bp (n 152)
+Japan net bp per trade 2015-19 +3.05, 2020-25 +2.63
+silver     trades/yr  14.0  mean +0.064 units  $/yr     +13
+MNQ-open   trades/yr  80.7  mean +0.135 units  $/yr    +164
+Japan-hol  trades/yr  13.8  mean +0.194 units  $/yr     +40
+
+monthly P&L correlations:
+            silver  MNQ-open  Japan-hol
+silver       1.00     -0.08      -0.31
+MNQ-open    -0.08      1.00       0.05
+Japan-hol   -0.31      0.05       1.00
+
+$ at $15 per unit risk, Jul 2020 - Dec 2025:
+              total  per_yr  win_m  lose_m  worst_m  best_m   maxDD  sharpe_m  profit_to_DD
+silver       73.52   13.37   0.38    0.38   -47.75   57.37 -125.40      0.23          0.59
+MNQ-open    902.25  164.05   0.56    0.39   -76.23  138.30 -132.38      1.00          6.82
+Japan-hol   221.69   40.31   0.44    0.33   -40.92   40.02  -56.48      0.77          3.93
+BOOK       1197.47  217.72   0.65    0.35   -83.43  155.65 -117.97      1.25         10.15
+
+by year ($):
+       silver  MNQ-open  Japan-hol   BOOK
+t                                       
+2020   -12.0    -144.0       48.0 -108.0
+2021    12.0     257.0        8.0  278.0
+2022  -114.0     142.0       83.0  111.0
+2023    47.0     -80.0       65.0   32.0
+2024    49.0     466.0       17.0  531.0
+2025    91.0     262.0       -1.0  353.0

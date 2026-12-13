@@ -1,0 +1,7 @@
+source dukascopy, years 2015-2020; range-climate share by series {'EURUSD': 0.68, 'USDJPY': 0.5, 'GBPUSD': 0.62, 'USDCHF': 0.59, 'USDCAD': 0.43, 'AUDUSD': 0.5, 'NZDUSD': 0.46, 'AUDNZD': 0.39, 'EURGBP': 0.56}
+  S : -50.0 bp/yr (portfolio of 9, equal weight), Sharpe -0.18, max DD -837 bp, by year {2015: 93.0, 2016: -666.0, 2017: -41.0, 2018: 299.0, 2019: 38.0, 2020: 15.0}
+  O : -15.4 bp/yr (portfolio of 9, equal weight), Sharpe -0.05, max DD -629 bp, by year {2015: -37.0, 2016: 447.0, 2017: -229.0, 2018: 90.0, 2019: -153.0, 2020: -200.0}
+  MR: +141.7 bp/yr (portfolio of 9, equal weight), Sharpe +0.44, max DD -526 bp, by year {2015: -50.0, 2016: -107.0, 2017: 414.0, 2018: 125.0, 2019: 371.0, 2020: -13.0}
+  TR: -57.0 bp/yr (portfolio of 9, equal weight), Sharpe -0.14, max DD -850 bp, by year {2015: 119.0, 2016: 83.0, 2017: -526.0, 2018: 410.0, 2019: -357.0, 2020: -26.0}
+T1 S > 0: p 0.6788 Holm 1.0000 | T2 S - O > 0: p 0.5707 Holm 1.0000 | S years + 4/6, S-O years + 5/6 | decay gate True -> FAIL
+per series S (bp/yr): {'EURUSD': np.float64(-36.0), 'USDJPY': np.float64(-252.0), 'GBPUSD': np.float64(322.0), 'USDCHF': np.float64(29.0), 'USDCAD': np.float64(102.0), 'AUDUSD': np.float64(-244.0), 'NZDUSD': np.float64(153.0), 'AUDNZD': np.float64(-71.0), 'EURGBP': np.float64(-543.0)} | S-O: {'EURUSD': np.float64(140.0), 'USDJPY': np.float64(-948.0), 'GBPUSD': np.float64(185.0), 'USDCHF': np.float64(225.0), 'USDCAD': np.float64(394.0), 'AUDUSD': np.float64(-278.0), 'NZDUSD': np.float64(268.0), 'AUDNZD': np.float64(199.0), 'EURGBP': np.float64(-619.0)}

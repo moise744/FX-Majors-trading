@@ -1,0 +1,105 @@
+boundary Retail Sales 2018-01-12: prev 0.8, consensus 0.4, actual 0.4 -> S1 -1.0, S2 -1.0, outcome 0.0
+universe 47 series; events 6627; ties (actual = consensus) 10%
+                                series sig   n   hit     p    bh
+            Business Inventories (MoM)  S1  35 0.800 0.000 0.015
+                        Housing Starts  S1  69 0.710 0.000 0.015
+                         Trade Balance  S1  69 0.667 0.004 0.102
+                  Factory Orders (MoM)  S2  59 0.678 0.004 0.102
+         Average Hourly Earnings (MoM)  S1  45 0.689 0.008 0.151
+                        Core CPI (MoM)  S2  42 0.690 0.010 0.153
+             ISM Non-Manufacturing PMI  S1  67 0.642 0.014 0.173
+                 ISM Manufacturing PMI  S1  69 0.638 0.015 0.173
+              Export Price Index (MoM)  S2  63 0.635 0.021 0.224
+           Industrial Production (MoM)  S1  62 0.629 0.028 0.252
+              ISM Manufacturing Prices  S2  64 0.625 0.030 0.252
+        Michigan Consumer Expectations  S1 106 0.594 0.032 0.252
+                       Consumer Credit  S1  70 0.614 0.036 0.261
+            Durable Goods Orders (MoM)  S2  67 0.612 0.043 0.265
+                      Nonfarm Payrolls  S1  67 0.612 0.043 0.265
+                  Retail Control (MoM)  S1  60 0.617 0.046 0.265
+              Private Nonfarm Payrolls  S1  71 0.606 0.048 0.265
+                   Existing Home Sales  S1  70 0.600 0.060 0.312
+           Michigan Consumer Sentiment  S2 138 0.565 0.074 0.342
+                             CPI (YoY)  S1  40 0.625 0.077 0.342
+              Private Nonfarm Payrolls  S2  68 0.588 0.091 0.342
+                   Existing Home Sales  S2  68 0.588 0.091 0.342
+S&P/CS HPI Composite - 20 n.s.a. (YoY)  S2  59 0.593 0.096 0.342
+                        Core PPI (MoM)  S1  50 0.600 0.101 0.342
+                    Retail Sales (MoM)  S1  63 0.587 0.104 0.342
+                     Unemployment Rate  S1  23 0.652 0.105 0.342
+              ISM Manufacturing Prices  S1  65 0.585 0.107 0.342
+                Federal Budget Balance  S1  67 0.582 0.111 0.342
+                      Nonfarm Payrolls  S2  67 0.582 0.111 0.342
+  Philadelphia Fed Manufacturing Index  S1  69 0.580 0.114 0.342
+               Core Retail Sales (MoM)  S1  56 0.589 0.114 0.342
+                             CPI (YoY)  S2  45 0.600 0.116 0.342
+              Export Price Index (MoM)  S1  60 0.583 0.123 0.349
+                 ISM Manufacturing PMI  S2  68 0.574 0.137 0.378
+   NY Empire State Manufacturing Index  S1  70 0.571 0.141 0.378
+           Michigan Consumer Sentiment  S1 110 0.555 0.147 0.378
+                        Core CPI (YoY)  S2  46 0.587 0.151 0.378
+                  Factory Orders (MoM)  S1  61 0.574 0.153 0.378
+       Core Durable Goods Orders (MoM)  S2  65 0.569 0.161 0.385
+   NY Empire State Manufacturing Index  S2  69 0.565 0.168 0.385
+                        Housing Starts  S2  69 0.565 0.168 0.385
+                     Unemployment Rate  S2  45 0.578 0.186 0.409
+              Import Price Index (MoM)  S2  62 0.565 0.187 0.409
+                             CPI (MoM)  S2  42 0.571 0.220 0.471
+                        New Home Sales  S2  69 0.551 0.235 0.481
+                CB Consumer Confidence  S1  69 0.551 0.235 0.481
+              Pending Home Sales (MoM)  S2  66 0.545 0.269 0.539
+       Core Durable Goods Orders (MoM)  S1  59 0.542 0.301 0.588
+  Philadelphia Fed Manufacturing Index  S2  67 0.537 0.313 0.588
+                           Chicago PMI  S2  69 0.536 0.315 0.588
+             Continuing Jobless Claims  S2 289 0.516 0.319 0.588
+             ISM Non-Manufacturing PMI  S2  68 0.529 0.358 0.622
+         ADP Nonfarm Employment Change  S2  68 0.529 0.358 0.622
+            Durable Goods Orders (MoM)  S1  68 0.529 0.358 0.622
+                             CPI (MoM)  S1  33 0.545 0.364 0.622
+                US Leading Index (MoM)  S1  51 0.529 0.390 0.654
+                        New Home Sales  S1  69 0.522 0.405 0.668
+               Personal Spending (MoM)  S1  34 0.529 0.432 0.686
+                             PPI (MoM)  S1  48 0.521 0.443 0.686
+              Import Price Index (MoM)  S1  62 0.516 0.450 0.686
+                    JOLTS Job Openings  S1  68 0.515 0.452 0.686
+                           Chicago PMI  S1  70 0.514 0.452 0.686
+               Core Retail Sales (MoM)  S2  59 0.508 0.500 0.723
+               Personal Spending (MoM)  S2  41 0.512 0.500 0.723
+                    Retail Sales (MoM)  S2  63 0.508 0.500 0.723
+        Michigan Consumer Expectations  S2 123 0.496 0.572 0.814
+           Construction Spending (MoM)  S2  67 0.493 0.596 0.837
+                             PPI (MoM)  S2  55 0.491 0.606 0.838
+            Business Inventories (MoM)  S2  39 0.487 0.625 0.852
+                    JOLTS Job Openings  S2  66 0.485 0.644 0.853
+            Core PCE Price Index (YoY)  S2  29 0.483 0.644 0.853
+              Pending Home Sales (MoM)  S1  67 0.478 0.687 0.888
+                Federal Budget Balance  S2  65 0.477 0.690 0.888
+            Core PCE Price Index (MoM)  S2  28 0.464 0.714 0.895
+                        Core CPI (MoM)  S1  28 0.464 0.714 0.895
+                US Leading Index (MoM)  S2  54 0.463 0.752 0.930
+             Continuing Jobless Claims  S1 294 0.480 0.776 0.940
+         ADP Nonfarm Employment Change  S1  70 0.457 0.799 0.940
+                      Building Permits  S1  68 0.456 0.802 0.940
+           Industrial Production (MoM)  S2  64 0.453 0.809 0.940
+                        Core PPI (MoM)  S2  60 0.450 0.817 0.940
+            Core PCE Price Index (MoM)  S1  19 0.421 0.820 0.940
+                  Retail Control (MoM)  S2  63 0.444 0.843 0.955
+                Initial Jobless Claims  S2 289 0.464 0.902 0.979
+                      Building Permits  S2  68 0.426 0.909 0.979
+           Construction Spending (MoM)  S1  68 0.426 0.909 0.979
+                       Consumer Credit  S2  68 0.426 0.909 0.979
+            Core PCE Price Index (YoY)  S1  19 0.368 0.916 0.979
+         Average Hourly Earnings (MoM)  S2  51 0.373 0.976 0.999
+                         Trade Balance  S2  66 0.379 0.982 0.999
+                CB Consumer Confidence  S2  69 0.377 0.985 0.999
+                Initial Jobless Claims  S1 288 0.438 0.985 0.999
+S&P/CS HPI Composite - 20 n.s.a. (YoY)  S1  47 0.319 0.996 0.999
+                        Core CPI (YoY)  S1  20 0.200 0.999 0.999
+POOLED S1 2015-20: calls 3213, same side 54.4%, p 0.0000 (release-clustered: descriptive)
+   cells above 50%: 36/47
+POOLED S2 2015-20: calls 3389, same side 52.1%, p 0.0067 (release-clustered: descriptive)
+   cells above 50%: 29/47
+S1 by anchoring gap: large 54.4% (n 1402), small 54.2% (n 1401)
+DISCOVERY SURVIVORS:                     series sig  n  hit   p    bh
+Business Inventories (MoM)  S1 35 0.80 0.0 0.015
+            Housing Starts  S1 69 0.71 0.0 0.015

@@ -1,0 +1,12 @@
+EURUSD prices ready
+USDJPY prices ready
+GBPUSD prices ready
+USDCHF prices ready
+USDCAD prices ready
+AUDUSD prices ready
+NZDUSD prices ready
+V1 speeches with measures and controls: 128: policy 62, low-content 66, Chair policy 5
+T1-V1 volatility after policy speeches: +0.141 log (about +15.2%), slope dV 0.30, n 62 | one-sided p 0.0063 | years + 3/3 {2021: 0.049, 2022: 0.221, 2023: 0.164}
+F1-V1 low-content (n 66): constant -0.062 | not policy-specific: False
+RESULT: PASS
+secondary (not gates): tone change vs USD rho +0.203 (n 59); Chair minus others residual +0.670 (Chair n 5)

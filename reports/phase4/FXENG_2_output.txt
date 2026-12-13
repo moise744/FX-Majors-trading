@@ -1,0 +1,14 @@
+markup 0.0%/yr: annual mean +0.91% | Sharpe +0.31 | positive months 56% | worst month -1.84% (2018-12) | max drawdown -5.1% | years + 7/11
+markup 0.5%/yr: annual mean +0.41% | Sharpe +0.14 | positive months 55% | worst month -1.89% (2018-12) | max drawdown -7.2% | years + 6/11
+markup 1.0%/yr: annual mean -0.09% | Sharpe -0.03 | positive months 55% | worst month -1.93% (2018-12) | max drawdown -9.5% | years + 6/11
+markup 2.0%/yr: annual mean -1.09% | Sharpe -0.37 | positive months 53% | worst month -2.01% (2018-12) | max drawdown -14.6% | years + 2/11
+
+At 1.0%/yr markup, by year (net %): {2015: -0.94, 2016: 0.82, 2017: -1.96, 2018: -2.7, 2019: 0.95, 2020: 0.12, 2021: 2.14, 2022: -0.74, 2023: 0.04, 2024: 2.58, 2025: -1.33}
+income part +1.09%/yr | spot part -0.18%/yr (gross, before costs)
+crash months (net < -2%): []
+typical portfolio (most common): USD,CAD,NZD long | EUR,JPY,CHF short
+
+second source (ECB reference rates, 1% markup): annual mean -0.10%; monthly correlation with Dukascopy 0.980 (n 131)
+$500 at 1:1 -> end $493; lowest $464; worst drop -9%
+$500 at 2:1 -> end $481; lowest $429; worst drop -18%
+$500 at 5:1 -> end $423; lowest $327; worst drop -42%

@@ -1,0 +1,7 @@
+source dukascopy, years 2021-2023
+EURUSD: news shocks n 95, R +0.51 bp (p 0.4270, Holm 1.0000) by year {2021: -1.49, 2022: -1.02, 2023: 3.64} | follow trade net -0.44 bp (win 49%) | ex-FOMC R +3.22 (n 75) net +2.28 | no-news R -0.29
+USDJPY: news shocks n 102, R -0.76 bp (p 0.6038, Holm 1.0000) by year {2021: -3.5, 2022: 0.23, 2023: 0.87} | follow trade net -1.95 bp (win 47%) | ex-FOMC R +0.61 (n 80) net -0.56 | no-news R -0.09
+GBPUSD: news shocks n 71, R -1.93 bp (p 0.6743, Holm 1.0000) by year {2021: -2.58, 2022: -7.8, 2023: 4.83} | follow trade net -4.16 bp (win 48%) | ex-FOMC R +3.06 (n 52) net +0.61 | no-news R +0.43
+AUDUSD: news shocks n 93, R -4.70 bp (p 0.8629, Holm 1.0000) by year {2021: -1.58, 2022: -8.58, 2023: -3.15} | follow trade net -7.38 bp (win 46%) | ex-FOMC R -2.76 (n 71) net -5.42 | no-news R -0.63
+XAUUSD: news shocks n 74, R +0.81 bp (p 0.4410, Holm 1.0000) by year {2021: 4.58, 2022: -6.04, 2023: 3.24} | follow trade net -1.58 bp (win 49%) | ex-FOMC R +1.66 (n 56) net -0.68 | no-news R -0.39
+pooled: news R by year {2021: -0.99, 2022: -4.44, 2023: 1.69}, pooled follow net -3.08 bp | instruments passing Holm 0/5 -> FAMILY FAIL

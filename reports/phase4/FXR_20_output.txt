@@ -1,0 +1,52 @@
+XAUUSD 1h 4 signals V1/V2/V3: [145, 50, 38] | M1 share 0.82
+XAUUSD 1h 8 signals V1/V2/V3: [114, 26, 30] | M1 share 0.73
+XAUUSD 1h 16 signals V1/V2/V3: [58, 19, 17] | M1 share 0.5
+XAUUSD 4h 4 signals V1/V2/V3: [49, 21, 16] | M1 share 0.94
+XAUUSD 4h 8 signals V1/V2/V3: [20, 9, 8] | M1 share 0.75
+XAUUSD 4h 16 signals V1/V2/V3: [17, 4, 6] | M1 share 0.59
+EURUSD 1h 4 signals V1/V2/V3: [151, 54, 39] | M1 share 0.81
+EURUSD 1h 8 signals V1/V2/V3: [95, 32, 36] | M1 share 0.72
+EURUSD 1h 16 signals V1/V2/V3: [52, 11, 15] | M1 share 0.33
+EURUSD 4h 4 signals V1/V2/V3: [52, 20, 16] | M1 share 0.9
+EURUSD 4h 8 signals V1/V2/V3: [16, 6, 3] | M1 share 0.88
+EURUSD 4h 16 signals V1/V2/V3: [11, 4, 3] | M1 share 0.91
+USDJPY 1h 4 signals V1/V2/V3: [130, 45, 27] | M1 share 0.88
+USDJPY 1h 8 signals V1/V2/V3: [89, 31, 21] | M1 share 0.74
+USDJPY 1h 16 signals V1/V2/V3: [34, 10, 16] | M1 share 0.44
+USDJPY 4h 4 signals V1/V2/V3: [21, 7, 8] | M1 share 0.9
+USDJPY 4h 8 signals V1/V2/V3: [23, 6, 8] | M1 share 0.78
+USDJPY 4h 16 signals V1/V2/V3: [10, 0, 3] | M1 share 0.8
+  inst tf  len entry exit mtf  n  per_yr      R   win     p   long  short  nl  ns  usd15_yr  rand95  bh    nb
+EURUSD 1h    8    V1   S2  M1 68   7.556  0.306 0.456 0.050  0.530  0.106  32  36    34.649   0.262 1.0 False
+EURUSD 4h    4    V1   S2  M1 47   5.222  0.248 0.426 0.131  0.399  0.126  21  26    19.430   0.272 1.0 False
+EURUSD 1h    8    V1   S2  M0 95  10.556  0.129 0.400 0.196  0.353 -0.081  46  49    20.438   0.181 1.0 False
+EURUSD 4h    4    V1   S1  M1 46   5.111  0.185 0.413 0.199  0.300  0.096  20  26    14.162     NaN 1.0 False
+USDJPY 1h    8    V1   S1  M0 89   9.889  0.118 0.449 0.231 -0.030  0.284  47  42    17.557     NaN 1.0 False
+XAUUSD 4h    4    V1   S2  M1 46   5.111  0.161 0.413 0.232  0.464 -0.357  29  17    12.324   0.254 1.0 False
+XAUUSD 4h    4    V1   S1  M1 46   5.111  0.154 0.435 0.247  0.323 -0.135  29  17    11.780     NaN 1.0 False
+XAUUSD 1h    8    V3   S1  M0 30   3.333  0.135 0.467 0.259  0.167  0.080  19  11     6.762     NaN 1.0 False
+XAUUSD 1h    8    V3   S1  M1 30   3.333  0.135 0.467 0.259  0.167  0.080  19  11     6.762     NaN 1.0 False
+XAUUSD 4h    4    V1   S1  M0 49   5.444  0.138 0.429 0.261  0.278 -0.082  30  19    11.285     NaN 1.0 False
+USDJPY 1h    8    V1   S1  M1 66   7.333  0.118 0.455 0.269 -0.017  0.280  36  30    12.986     NaN 1.0 False
+EURUSD 4h    4    V1   S2  M0 52   5.778  0.124 0.385 0.273  0.220  0.043  24  28    10.769   0.204 1.0 False
+EURUSD 1h    8    V2   S1  M1 31   3.444  0.120 0.419 0.307 -0.009  0.275  17  14     6.183     NaN 1.0 False
+XAUUSD 1h    4    V2   S1  M1 44   4.889  0.099 0.432 0.311  0.065  0.136  23  21     7.256     NaN 1.0 False
+XAUUSD 4h    4    V1   S2  M0 49   5.444  0.087 0.388 0.340  0.414 -0.431  30  19     7.091   0.295 1.0 False
+EURUSD 1h    8    V2   S1  M0 32   3.556  0.084 0.406 0.359 -0.065  0.275  18  14     4.472     NaN 1.0 False
+EURUSD 4h    4    V1   S1  M0 51   5.667  0.061 0.373 0.382  0.122  0.011  23  28     5.200     NaN 1.0 False
+XAUUSD 1h    4    V2   S2  M1 44   4.889  0.051 0.386 0.410  0.190 -0.101  23  21     3.752   0.348 1.0 False
+XAUUSD 1h   16    V1   S2  M0 58   6.444  0.031 0.379 0.436  0.157 -0.136  33  25     2.982   0.191 1.0 False
+EURUSD 1h    8    V1   S1  M1 68   7.556  0.019 0.382 0.457  0.199 -0.140  32  36     2.199     NaN 1.0 False
+XAUUSD 1h    4    V2   S1  M0 50   5.556  0.015 0.400 0.467 -0.035  0.080  28  22     1.287     NaN 1.0 False
+USDJPY 1h    8    V2   S2  M0 31   3.444 -0.007 0.387 0.511 -0.220  0.220  16  15    -0.370   0.186 1.0 False
+USDJPY 1h    8    V1   S2  M1 66   7.333 -0.009 0.364 0.521  0.060 -0.093  36  30    -1.008   0.145 1.0 False
+USDJPY 1h    4    V2   S2  M0 45   5.000 -0.012 0.356 0.522 -0.154  0.247  29  16    -0.878   0.125 1.0 False
+USDJPY 1h    8    V1   S2  M0 89   9.889 -0.016 0.360 0.542  0.049 -0.089  47  42    -2.369   0.097 1.0 False
+
+cells 72, positive 21, p<.05 1, best q 1.000, survivors 0
+   mean R by entry: {'V1': -0.068, 'V2': -0.062, 'V3': -0.138}
+   mean R by exit: {'S1': -0.084, 'S2': -0.08}
+   mean R by mtf: {'M0': -0.092, 'M1': -0.069}
+   mean R by tf: {'1h': -0.11, '4h': 0.145}
+   mean R by len: {4: -0.078, 8: -0.073, 16: -0.148}
+   mean R by inst: {'EURUSD': -0.072, 'USDJPY': -0.113, 'XAUUSD': -0.074}

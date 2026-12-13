@@ -1,0 +1,8 @@
+prices ready
+T-usd: first move (13:59-14:05) vs rest (14:05-15:00): rho -0.162 (n 24) p 0.7749 Holm 1.0000 | same sign 1/3 {2021: 0.1, 2022: -0.52, 2023: 0.0} -> FAIL
+   press-conference meetings rho -0.16 (n 24) | no press conference +nan (n 0)
+   reported trade (follow the first move at 14:05, exit 15:00, real spread, EURUSD pips): mean -7.92, win 42%, by year {2021: 0.54, 2022: -21.79, 2023: -2.5}
+T-gold: first move (13:59-14:05) vs rest (14:05-15:00): rho -0.170 (n 24) p 0.7859 Holm 1.0000 | same sign 1/3 {2021: 0.02, 2022: -0.62, 2023: -0.14} -> FAIL
+   press-conference meetings rho -0.17 (n 24) | no press conference +nan (n 0)
+   reported trade (follow the first move at 14:05, exit 15:00, real spread, gold USD/oz): mean -1.12, win 58%, by year {2021: 2.35, 2022: -3.91, 2023: -1.81}
+placebo (14:00 on other Wednesdays, n 316): USD rho +0.079, gold rho +0.060

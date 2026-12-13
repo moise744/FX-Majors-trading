@@ -1,0 +1,588 @@
+date_parsed,event,event_type,importance,dimension,actual,forecast,raw_surprise,sign,signed_surprise,z_score
+2024-01-10,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.2%,2.2%,0.0,1,0.0,0.07216878364870298
+2024-01-17,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.4%,2.2%,0.19999999999999973,1,0.19999999999999973,0.5960395606792689
+2024-01-18,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.4%,2.4%,0.0,1,0.0,-0.05847053462046869
+2024-01-19,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.4%,2.4%,0.0,1,0.0,-0.05445731402675228
+2024-01-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,833K","1,828K",5000.0,-1,-5000.0,-6.769673475464034
+2024-01-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,214K,200K,14000.0,-1,-14000.0,-4.666666666666667
+2024-02-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,898K","1,840K",58000.0,-1,-58000.0,-4.05593399855084
+2024-02-01,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,4.2%,3.0%,1.2000000000000002,1,1.2000000000000002,4.242948649278958
+2024-02-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,224K,213K,11000.0,-1,-11000.0,-1.2135597524338357
+2024-02-07,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,3.4%,4.2%,-0.8000000000000003,1,-0.8000000000000003,-1.9538221254041814
+2024-02-08,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,3.4%,3.4%,0.0,1,0.0,-0.09894202953258745
+2024-02-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,221K,-3000.0,-1,3000.0,-0.026386693906544405
+2024-02-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,871K","1,878K",-7000.0,-1,7000.0,-0.02926220065185385
+2024-02-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,895K","1,880K",15000.0,-1,-15000.0,-0.6270033291713166
+2024-02-15,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.9%,3.4%,-0.5,1,-0.5,-1.0383726796204618
+2024-02-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,212K,219K,-7000.0,-1,7000.0,0.2704082447076975
+2024-02-16,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.9%,2.9%,0.0,1,0.0,0.0
+2024-02-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,201K,217K,-16000.0,-1,16000.0,0.974888602571782
+2024-02-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,862K","1,885K",-23000.0,-1,23000.0,0.5285451989009574
+2024-02-26,Building Permits,Building Permits,medium,growth,1.489M,1.470M,19000.0,1,19000.0,1.0020384412534276
+2024-02-27,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,3.2%,2.9%,0.30000000000000027,1,0.30000000000000027,0.5946187253790693
+2024-02-29,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,3.0%,3.2%,-0.20000000000000018,1,-0.20000000000000018,-0.455110812589979
+2024-02-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,215K,209K,6000.0,-1,-6000.0,-0.924428020961816
+2024-02-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,905K","1,874K",31000.0,-1,-31000.0,-1.1629366829966936
+2024-03-01,Michigan Consumer Sentiment  (Feb),Michigan Consumer Sentiment,medium,growth,76.9,79.6,-2.6999999999999886,1,-2.6999999999999886,-1.081500973172929
+2024-03-01,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.1%,3.0%,-0.8999999999999999,1,-0.8999999999999999,-1.9110255548799409
+2024-03-06,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.5%,2.1%,0.3999999999999999,1,0.3999999999999999,0.8821397016229733
+2024-03-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,217K,0.0,-1,-0.0,-0.3392390277079948
+2024-03-07,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.5%,2.5%,0.0,1,0.0,0.04909201265930001
+2024-03-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,906K","1,889K",17000.0,-1,-17000.0,-0.5977657610995558
+2024-03-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,811K","1,900K",-89000.0,-1,89000.0,2.772299751470775
+2024-03-14,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.3%,2.5%,-0.20000000000000018,1,-0.20000000000000018,-0.35786950292007574
+2024-03-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,209K,218K,-9000.0,-1,9000.0,0.46089860826277523
+2024-03-15,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,76.5,77.1,-0.5999999999999943,1,-0.5999999999999943,-0.4116450430504098
+2024-03-19,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.1%,2.3%,-0.19999999999999973,1,-0.19999999999999973,-0.3470804699312673
+2024-03-19,Building Permits  (Feb),Building Permits,medium,growth,1.518M,1.500M,18000.0,1,18000.0,0.7467021000412916
+2024-03-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,807K","1,820K",-13000.0,-1,13000.0,0.10395704541226636
+2024-03-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,212K,-2000.0,-1,2000.0,-0.1978867496630834
+2024-03-25,Building Permits,Building Permits,medium,growth,1.524M,1.518M,6000.0,1,6000.0,0.154786471739026
+2024-03-26,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.1%,2.1%,0.0,1,0.0,0.08992422860842347
+2024-03-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,212K,-2000.0,-1,2000.0,-0.18990938305015845
+2024-03-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,819K","1,815K",4000.0,-1,-4000.0,-0.3431199380494151
+2024-03-28,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,79.4,76.5,2.9000000000000057,1,2.9000000000000057,0.4122825551873123
+2024-03-29,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.3%,2.1%,0.19999999999999973,1,0.19999999999999973,0.5265013270794412
+2024-04-01,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.8%,2.3%,0.5,1,0.5,1.1814997563750345
+2024-04-01,ISM Manufacturing Prices  (Mar),ISM Manufacturing Prices,high,growth,55.8,53.3,2.5,1,2.5,0.26109892811385205
+2024-04-01,ISM Manufacturing PMI  (Mar),ISM Manufacturing PMI,high,growth,50.3,48.5,1.7999999999999972,1,1.7999999999999972,0.9055460569193512
+2024-04-02,JOLTS Job Openings  (Feb),JOLTS Job Openings,high,labor,8.756M,8.760M,-4000.0,1,-4000.0,-0.5705981073190894
+2024-04-02,Factory Orders (MoM)  (Feb),Factory Orders (MoM),medium,growth,1.4%,1.1%,0.2999999999999998,1,0.2999999999999998,0.6622661785325216
+2024-04-03,ISM Non-Manufacturing PMI  (Mar),ISM Non-Manufacturing PMI,high,growth,51.4,52.8,-1.3999999999999986,1,-1.3999999999999986,-0.6270894413356959
+2024-04-03,ISM Non-Manufacturing Employment  (Mar),ISM Non-Manufacturing Employment,medium,growth,48.5,49.0,-0.5,1,-0.5,0.6438839655429975
+2024-04-03,ISM Non-Manufacturing Prices  (Mar),ISM Non-Manufacturing Prices,high,growth,53.4,58.4,-5.0,1,-5.0,-1.1500305340529517
+2024-04-03,ADP Nonfarm Employment Change  (Mar),ADP Nonfarm Employment Change,high,labor,184K,148K,36000.0,1,36000.0,0.7976240125867308
+2024-04-04,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.5%,2.8%,-0.2999999999999998,1,-0.2999999999999998,-0.655253730912094
+2024-04-04,Initial Jobless Claims,Initial Jobless Claims,high,labor,221K,213K,8000.0,-1,-8000.0,-1.1730914691111909
+2024-04-05,Average Hourly Earnings (MoM)  (Mar),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,-0.5000000000000001
+2024-04-05,Average Hourly Earnings (YoY) (YoY)  (Mar),Average Hourly Earnings (YoY) (YoY),medium,labor,4.1%,4.1%,0.0,1,0.0,-0.6622661785325201
+2024-04-05,Private Nonfarm Payrolls  (Mar),Private Nonfarm Payrolls,medium,labor,232K,160K,72000.0,1,72000.0,-0.2135659145600285
+2024-04-05,Nonfarm Payrolls  (Mar),Nonfarm Payrolls,high,labor,303K,212K,91000.0,1,91000.0,-0.08561782887958688
+2024-04-05,Unemployment Rate  (Mar),Unemployment Rate,high,labor,3.8%,3.9%,-0.10000000000000009,-1,0.10000000000000009,0.5773502691896283
+2024-04-10,CPI (MoM)  (Mar),CPI (MoM),high,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5773502691896267
+2024-04-10,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.4%,2.5%,-0.10000000000000009,1,-0.10000000000000009,-0.18571227187533584
+2024-04-10,Core CPI (MoM)  (Mar),Core CPI (MoM),high,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5773502691896257
+2024-04-10,CPI (YoY)  (Mar),CPI (YoY),high,inflation,3.5%,3.4%,0.10000000000000009,1,0.10000000000000009,-1.1547005383792515
+2024-04-10,Core CPI (YoY)  (Mar),Core CPI (YoY),medium,inflation,3.8%,3.7%,0.09999999999999964,1,0.09999999999999964,-0.5773502691896298
+2024-04-11,PPI (MoM)  (Mar),PPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.7559289460184542
+2024-04-11,Core PPI (MoM)  (Mar),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,-0.33333333333333326
+2024-04-11,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,817K","1,800K",17000.0,-1,-17000.0,-0.6812931243020286
+2024-04-11,Initial Jobless Claims,Initial Jobless Claims,high,labor,211K,216K,-5000.0,-1,5000.0,0.1959712395623353
+2024-04-12,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,77.9,79.0,-1.0999999999999943,1,-1.0999999999999943,-0.6072758923934389
+2024-04-12,Import Price Index (MoM)  (Mar),Import Price Index (MoM),medium,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,-0.8247860988423225
+2024-04-12,Export Price Index (MoM)  (Mar),Export Price Index (MoM),medium,inflation,0.3%,0.3%,0.0,1,0.0,-0.6405126152203485
+2024-04-15,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.8%,2.4%,0.3999999999999999,1,0.3999999999999999,0.9666106109218143
+2024-04-15,Core Retail Sales (MoM)  (Mar),Core Retail Sales (MoM),high,growth,1.1%,0.5%,0.6000000000000001,1,0.6000000000000001,1.7218920641845565
+2024-04-15,NY Empire State Manufacturing Index  (Apr),NY Empire State Manufacturing Index,medium,growth,-14.30,-5.20,-9.100000000000001,1,-9.100000000000001,0.18666467558741273
+2024-04-15,Retail Sales (MoM)  (Mar),Retail Sales (MoM),high,growth,0.7%,0.4%,0.29999999999999993,1,0.29999999999999993,1.25
+2024-04-16,Housing Starts  (Mar),Housing Starts,medium,growth,1.321M,1.480M,-159000.0,1,-159000.0,-1.4825649438911888
+2024-04-16,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.9%,2.8%,0.10000000000000009,1,0.10000000000000009,0.23939166986372223
+2024-04-16,Industrial Production (MoM)  (Mar),Industrial Production (MoM),medium,growth,0.4%,0.4%,0.0,1,0.0,0.14433756729740646
+2024-04-16,Building Permits  (Mar),Building Permits,medium,growth,1.458M,1.514M,-56000.0,1,-56000.0,-2.6726782975251373
+2024-04-18,Philadelphia Fed Manufacturing Index  (Apr),Philadelphia Fed Manufacturing Index,high,growth,15.5,1.5,14.0,1,14.0,1.0530710735633189
+2024-04-18,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,812K","1,818K",-6000.0,-1,6000.0,-0.009892136766889515
+2024-04-18,Existing Home Sales  (Mar),Existing Home Sales,high,growth,4.19M,4.20M,-9999.999999999534,1,-9999.999999999534,-0.6097664690050557
+2024-04-18,Initial Jobless Claims,Initial Jobless Claims,high,labor,212K,215K,-3000.0,-1,3000.0,-0.013539278268841168
+2024-04-23,Building Permits,Building Permits,medium,growth,1.467M,1.458M,9000.0,1,9000.0,0.48617753263475916
+2024-04-23,New Home Sales  (Mar),New Home Sales,high,growth,693K,668K,25000.0,1,25000.0,1.4358857329626424
+2024-04-24,Core Durable Goods Orders (MoM)  (Mar),Core Durable Goods Orders (MoM),medium,growth,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.2182178902359923
+2024-04-24,Durable Goods Orders (MoM)  (Mar),Durable Goods Orders (MoM),high,growth,2.6%,2.5%,0.10000000000000009,1,0.10000000000000009,1.024295039463168
+2024-04-24,Atlanta Fed GDPNow  (Q1),Atlanta Fed GDPNow,medium,growth,2.7%,2.9%,-0.19999999999999973,1,-0.19999999999999973,-0.46932325446393147
+2024-04-25,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,3.1%,3.0%,0.10000000000000009,1,0.10000000000000009,0.4841820261350422
+2024-04-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,781K","1,814K",-33000.0,-1,33000.0,0.766492115681084
+2024-04-25,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,3.70%,3.40%,0.30000000000000027,1,0.30000000000000027,3.0
+2024-04-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,207K,214K,-7000.0,-1,7000.0,0.40729345442663456
+2024-04-25,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,1.6%,2.5%,-0.8999999999999999,1,-0.8999999999999999,-1.8540840897491522
+2024-04-26,PCE price index (MoM)  (Mar),PCE price index (MoM),medium,inflation,0.3%,0.3%,0.0,1,0.0,0.5773502691896258
+2024-04-26,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,77.2,77.8,-0.5999999999999943,1,-0.5999999999999943,-0.42221631397540194
+2024-04-26,Core PCE Price Index (YoY)  (Mar),Core PCE Price Index (YoY),high,inflation,2.8%,2.6%,0.19999999999999973,1,0.19999999999999973,4.041451884327372
+2024-04-30,CB Consumer Confidence  (Apr),CB Consumer Confidence,high,growth,97.0,104.0,-7.0,1,-7.0,-0.8481389953932866
+2024-04-30,Chicago PMI  (Apr),Chicago PMI,high,growth,37.9,44.9,-7.0,1,-7.0,-2.581511591081088
+2024-05-01,ISM Manufacturing Prices  (Apr),ISM Manufacturing Prices,high,growth,60.9,55.5,5.399999999999999,1,5.399999999999999,0.9412338374348777
+2024-05-01,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.3%,3.9%,-0.6000000000000001,1,-0.6000000000000001,-1.4121486166717792
+2024-05-01,JOLTS Job Openings  (Mar),JOLTS Job Openings,high,labor,8.488M,8.680M,-192000.0,1,-192000.0,-1.7734299950871855
+2024-05-01,ISM Manufacturing PMI  (Apr),ISM Manufacturing PMI,high,growth,49.2,50.0,-0.7999999999999972,1,-0.7999999999999972,-0.8165115766866692
+2024-05-01,ISM Manufacturing Employment  (Apr),ISM Manufacturing Employment,medium,growth,48.6,48.2,0.3999999999999986,1,0.3999999999999986,-0.14349920066683688
+2024-05-01,ADP Nonfarm Employment Change  (Apr),ADP Nonfarm Employment Change,high,labor,192K,179K,13000.0,1,13000.0,0.08694925418857717
+2024-05-02,Factory Orders (MoM)  (Mar),Factory Orders (MoM),medium,growth,1.6%,1.6%,0.0,1,0.0,-0.11274690420042426
+2024-05-02,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.3%,3.3%,0.0,1,0.0,0.06695105497251279
+2024-05-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,208K,212K,-4000.0,-1,4000.0,0.06987878099360517
+2024-05-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,774K","1,800K",-26000.0,-1,26000.0,0.525307735641393
+2024-05-03,ISM Non-Manufacturing PMI  (Apr),ISM Non-Manufacturing PMI,high,growth,49.4,52.0,-2.6000000000000014,1,-2.6000000000000014,-1.3443321448446643
+2024-05-03,Nonfarm Payrolls  (Apr),Nonfarm Payrolls,high,labor,175K,238K,-63000.0,1,-63000.0,-3.10221648321203
+2024-05-03,Average Hourly Earnings (YoY) (YoY)  (Apr),Average Hourly Earnings (YoY) (YoY),medium,labor,3.9%,4.0%,-0.10000000000000009,1,-0.10000000000000009,-1.0147221378038174
+2024-05-03,ISM Non-Manufacturing Prices  (Apr),ISM Non-Manufacturing Prices,high,growth,59.2,55.0,4.200000000000003,1,4.200000000000003,0.7917118693098166
+2024-05-03,Unemployment Rate  (Apr),Unemployment Rate,high,labor,3.9%,3.8%,0.10000000000000009,-1,-0.10000000000000009,-0.8333333333333347
+2024-05-03,Private Nonfarm Payrolls  (Apr),Private Nonfarm Payrolls,medium,labor,167K,181K,-14000.0,1,-14000.0,-1.750647397176605
+2024-05-03,Average Hourly Earnings (MoM)  (Apr),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.0246950765959597
+2024-05-03,ISM Non-Manufacturing Employment  (Apr),ISM Non-Manufacturing Employment,medium,growth,45.9,49.0,-3.1000000000000014,1,-3.1000000000000014,-0.1229900133438156
+2024-05-08,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,4.2%,3.3%,0.9000000000000004,1,0.9000000000000004,2.2133091562998697
+2024-05-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,212K,19000.0,-1,-19000.0,-2.4919308486777942
+2024-05-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,785K","1,790K",-5000.0,-1,5000.0,-0.12129090227740442
+2024-05-10,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,67.4,76.0,-8.599999999999994,1,-8.599999999999994,-2.6251849124353255
+2024-05-14,Core PPI (MoM)  (Apr),Core PPI (MoM),medium,inflation,0.5%,0.2%,0.3,1,0.3,0.8999999999999999
+2024-05-14,PPI (MoM)  (Apr),PPI (MoM),high,inflation,0.5%,0.3%,0.2,1,0.2,0.6301260378126046
+2024-05-15,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.8%,4.2%,-0.40000000000000036,1,-0.40000000000000036,-0.9058197400759161
+2024-05-15,Core CPI (YoY)  (Apr),Core CPI (YoY),medium,inflation,3.6%,3.6%,0.0,1,0.0,-2.4999999999999973
+2024-05-15,Core CPI (MoM)  (Apr),Core CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-1.5
+2024-05-15,NY Empire State Manufacturing Index  (May),NY Empire State Manufacturing Index,medium,growth,-15.60,-9.90,-5.699999999999999,1,-5.699999999999999,0.33583899839616776
+2024-05-15,CPI (YoY)  (Apr),CPI (YoY),high,inflation,3.4%,3.4%,0.0,1,0.0,-2.5980762113533196
+2024-05-15,Core Retail Sales (MoM)  (Apr),Core Retail Sales (MoM),high,growth,0.2%,0.2%,0.0,1,0.0,0.08372183582789212
+2024-05-15,Retail Sales (MoM)  (Apr),Retail Sales (MoM),high,growth,0.0%,0.4%,-0.4,1,-0.4,-0.7901798760112799
+2024-05-15,CPI (MoM)  (Apr),CPI (MoM),high,inflation,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,-3.500000000000001
+2024-05-16,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.6%,3.8%,-0.19999999999999973,1,-0.19999999999999973,-0.4289077585011701
+2024-05-16,Building Permits  (Apr),Building Permits,medium,growth,1.440M,1.480M,-40000.0,1,-40000.0,-1.2844438416774402
+2024-05-16,Export Price Index (MoM)  (Apr),Export Price Index (MoM),medium,inflation,0.5%,0.4%,0.09999999999999998,1,0.09999999999999998,-0.3651483716701108
+2024-05-16,Philadelphia Fed Manufacturing Index  (May),Philadelphia Fed Manufacturing Index,high,growth,4.5,7.7,-3.2,1,-3.2,-1.2896899334851775
+2024-05-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,219K,3000.0,-1,-3000.0,-0.514358399137399
+2024-05-16,Housing Starts  (Apr),Housing Starts,medium,growth,1.360M,1.420M,-60000.0,1,-60000.0,-0.181614540848115
+2024-05-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,794K","1,780K",14000.0,-1,-14000.0,-0.7030291904309623
+2024-05-16,Industrial Production (MoM)  (Apr),Industrial Production (MoM),medium,growth,0.0%,0.1%,-0.1,1,-0.1,-0.3962029078465307
+2024-05-16,Import Price Index (MoM)  (Apr),Import Price Index (MoM),medium,inflation,0.9%,0.2%,0.7,1,0.7,0.785698946572839
+2024-05-16,Import Price Index (MoM)  (Apr),Import Price Index (MoM),medium,inflation,0.9%,0.2%,0.7,1,0.7,0.9467531164008036
+2024-05-22,Existing Home Sales  (Apr),Existing Home Sales,high,growth,4.14M,4.21M,-70000.00000000047,1,-70000.00000000047,-0.7984848594583259
+2024-05-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,794K","1,794K",0.0,-1,-0.0,-0.23852294257324555
+2024-05-23,New Home Sales  (Apr),New Home Sales,high,growth,634K,677K,-43000.0,1,-43000.0,-2.0710357768974417
+2024-05-23,Building Permits,Building Permits,medium,growth,1.440M,1.440M,0.0,1,0.0,0.2678897236415541
+2024-05-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,215K,220K,-5000.0,-1,5000.0,0.307194579331185
+2024-05-24,Core Durable Goods Orders (MoM)  (Apr),Core Durable Goods Orders (MoM),medium,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.8609460320922787
+2024-05-24,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.5%,3.6%,-0.10000000000000009,1,-0.10000000000000009,-0.19271763482774448
+2024-05-24,Durable Goods Orders (MoM)  (Apr),Durable Goods Orders (MoM),high,growth,0.7%,-0.9%,1.6,1,1.6,2.7896868894513007
+2024-05-24,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,69.1,67.4,1.6999999999999886,1,1.6999999999999886,0.42096182151705186
+2024-05-28,CB Consumer Confidence  (May),CB Consumer Confidence,high,growth,102.0,96.0,6.0,1,6.0,2.490177860092317
+2024-05-30,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,1.3%,1.6%,-0.30000000000000004,1,-0.30000000000000004,-0.4667324672442443
+2024-05-30,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,3.60%,3.70%,-0.10000000000000009,1,-0.10000000000000009,-1.02469507659596
+2024-05-30,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,3.1%,3.1%,0.0,1,0.0,0.21320071635561044
+2024-05-30,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,791K","1,800K",-9000.0,-1,9000.0,0.056110392092267855
+2024-05-30,Initial Jobless Claims,Initial Jobless Claims,high,labor,219K,218K,1000.0,-1,-1000.0,-0.3190959033764541
+2024-05-31,Chicago PMI  (May),Chicago PMI,high,growth,35.4,41.1,-5.700000000000003,1,-5.700000000000003,-0.633832205445
+2024-05-31,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.7%,3.5%,-0.7999999999999998,1,-0.7999999999999998,-1.813240674209981
+2024-05-31,PCE price index (MoM)  (Apr),PCE price index (MoM),medium,inflation,0.3%,0.3%,0.0,1,0.0,0.5
+2024-05-31,PCE Price index (YoY)  (Apr),PCE Price index (YoY),medium,inflation,2.7%,2.7%,0.0,1,0.0,-0.5
+2024-05-31,Core PCE Price Index (YoY)  (Apr),Core PCE Price Index (YoY),high,inflation,2.8%,2.8%,0.0,1,0.0,-0.198679853559756
+2024-06-03,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,1.8%,2.7%,-0.9000000000000001,1,-0.9000000000000001,-1.928829855460612
+2024-06-03,ISM Manufacturing Prices  (May),ISM Manufacturing Prices,high,growth,57.0,60.0,-3.0,1,-3.0,-1.336960809512548
+2024-06-03,ISM Manufacturing Employment  (May),ISM Manufacturing Employment,medium,growth,51.1,48.5,2.6000000000000014,1,2.6000000000000014,2.7574350900541726
+2024-06-03,ISM Manufacturing PMI  (May),ISM Manufacturing PMI,high,growth,48.7,49.8,-1.0999999999999943,1,-1.0999999999999943,-0.8845536330491846
+2024-06-04,Factory Orders (MoM)  (Apr),Factory Orders (MoM),medium,growth,0.7%,0.7%,0.0,1,0.0,-0.10397504898200718
+2024-06-04,JOLTS Job Openings  (Apr),JOLTS Job Openings,high,labor,8.059M,8.370M,-311000.0,1,-311000.0,-1.8973602316085167
+2024-06-05,ISM Non-Manufacturing Prices  (May),ISM Non-Manufacturing Prices,high,growth,58.1,59.0,-0.8999999999999986,1,-0.8999999999999986,-0.3038630106197802
+2024-06-05,ADP Nonfarm Employment Change  (May),ADP Nonfarm Employment Change,high,labor,152K,173K,-21000.0,1,-21000.0,-0.8940965950947029
+2024-06-05,ISM Non-Manufacturing PMI  (May),ISM Non-Manufacturing PMI,high,growth,53.8,51.0,2.799999999999997,1,2.799999999999997,2.4227915096406836
+2024-06-05,ISM Non-Manufacturing Employment  (May),ISM Non-Manufacturing Employment,medium,growth,47.1,47.2,-0.10000000000000142,1,-0.10000000000000142,0.7817587374930469
+2024-06-06,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.6%,1.8%,0.8,1,0.8,1.873613116032304
+2024-06-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,220K,9000.0,-1,-9000.0,-1.1544189957906223
+2024-06-06,Unit Labor Costs (QoQ)  (Q1),Unit Labor Costs (QoQ),medium,inflation,4.0%,4.7%,-0.7000000000000002,1,-0.7000000000000002,-0.7107423155935334
+2024-06-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,792K","1,790K",2000.0,-1,-2000.0,-0.3070053634579612
+2024-06-07,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.1%,2.6%,0.5,1,0.5,1.1338632962633153
+2024-06-07,Nonfarm Payrolls  (May),Nonfarm Payrolls,high,labor,272K,182K,90000.0,1,90000.0,0.31934130785881226
+2024-06-07,Unemployment Rate  (May),Unemployment Rate,high,labor,4.0%,3.9%,0.10000000000000009,-1,-0.10000000000000009,-0.7071067811865486
+2024-06-07,Average Hourly Earnings (MoM)  (May),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.3585685828003182
+2024-06-07,Private Nonfarm Payrolls  (May),Private Nonfarm Payrolls,medium,labor,229K,170K,59000.0,1,59000.0,-0.06819615725480499
+2024-06-07,Average Hourly Earnings (YoY) (YoY)  (May),Average Hourly Earnings (YoY) (YoY),medium,labor,4.1%,3.9%,0.19999999999999973,1,0.19999999999999973,0.5535187248173298
+2024-06-12,CPI (YoY)  (May),CPI (YoY),high,inflation,3.3%,3.4%,-0.10000000000000009,1,-0.10000000000000009,-2.6295029405356685
+2024-06-12,CPI (MoM)  (May),CPI (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,-1.565247584249853
+2024-06-12,Core CPI (MoM)  (May),Core CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-2.9211869733608853
+2024-06-12,Core CPI (YoY)  (May),Core CPI (YoY),medium,inflation,3.4%,3.5%,-0.10000000000000009,1,-0.10000000000000009,-2.8284271247461925
+2024-06-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,242K,225K,17000.0,-1,-17000.0,-1.9352416878547447
+2024-06-13,PPI (MoM)  (May),PPI (MoM),high,inflation,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-1.752809295254882
+2024-06-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,820K","1,800K",20000.0,-1,-20000.0,-0.904957608734184
+2024-06-13,Core PPI (MoM)  (May),Core PPI (MoM),medium,inflation,0.0%,0.3%,-0.3,1,-0.3,-1.7591864148251208
+2024-06-14,Export Price Index (MoM)  (May),Export Price Index (MoM),medium,inflation,-0.6%,0.0%,-0.6,1,-0.6,-1.7816421994998402
+2024-06-14,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,65.6,72.1,-6.5,1,-6.5,-1.4772645991352813
+2024-06-14,Import Price Index (MoM)  (May),Import Price Index (MoM),medium,inflation,-0.4%,0.0%,-0.4,1,-0.4,-2.559372500614013
+2024-06-17,NY Empire State Manufacturing Index  (Jun),NY Empire State Manufacturing Index,medium,growth,-6.00,-12.50,6.5,1,6.5,0.981251486339076
+2024-06-18,Core Retail Sales (MoM)  (May),Core Retail Sales (MoM),high,growth,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-0.5022338160360663
+2024-06-18,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.1%,3.1%,0.0,1,0.0,0.056379175912328876
+2024-06-18,Retail Sales (MoM)  (May),Retail Sales (MoM),high,growth,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-0.15596257347301068
+2024-06-18,Industrial Production (MoM)  (May),Industrial Production (MoM),medium,growth,0.9%,0.3%,0.6000000000000001,1,0.6000000000000001,3.82473154987006
+2024-06-20,Philadelphia Fed Manufacturing Index  (Jun),Philadelphia Fed Manufacturing Index,high,growth,1.3,4.8,-3.5,1,-3.5,-1.0268292519795332
+2024-06-20,Building Permits  (May),Building Permits,medium,growth,1.386M,1.450M,-64000.0,1,-64000.0,-2.073984614227636
+2024-06-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,238K,235K,3000.0,-1,-3000.0,-0.36820458465172495
+2024-06-20,Housing Starts  (May),Housing Starts,medium,growth,1.277M,1.370M,-93000.0,1,-93000.0,-0.48382649949371453
+2024-06-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,828K","1,810K",18000.0,-1,-18000.0,-0.8023116598925626
+2024-06-20,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,3.0%,3.1%,-0.10000000000000009,1,-0.10000000000000009,-0.15582094231525828
+2024-06-21,Existing Home Sales  (May),Existing Home Sales,high,growth,4.11M,4.08M,30000.000000000466,1,30000.000000000466,-0.1948324096573909
+2024-06-25,CB Consumer Confidence  (Jun),CB Consumer Confidence,high,growth,100.4,100.0,0.4000000000000057,1,0.4000000000000057,0.4406376635054926
+2024-06-26,Building Permits,Building Permits,medium,growth,1.399M,1.386M,13000.0,1,13000.0,0.8063959442313039
+2024-06-26,New Home Sales  (May),New Home Sales,high,growth,619K,636K,-17000.0,1,-17000.0,-0.38347089114694843
+2024-06-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,233K,236K,-3000.0,-1,3000.0,0.24678379253188204
+2024-06-27,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,1.4%,1.3%,0.09999999999999987,1,0.09999999999999987,0.07396705090823054
+2024-06-27,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,3.70%,3.60%,0.10000000000000009,1,0.10000000000000009,0.3585685828003181
+2024-06-27,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.7%,3.0%,-0.2999999999999998,1,-0.2999999999999998,-0.5822973152962184
+2024-06-27,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,3.1%,3.1%,0.0,1,0.0,0.19576351369295858
+2024-06-27,Core Durable Goods Orders (MoM)  (May),Core Durable Goods Orders (MoM),medium,growth,-0.1%,0.2%,-0.30000000000000004,1,-0.30000000000000004,-0.9503288904374106
+2024-06-27,Durable Goods Orders (MoM)  (May),Durable Goods Orders (MoM),high,growth,0.1%,-0.5%,0.6,1,0.6,0.5948002178533376
+2024-06-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,839K","1,820K",19000.0,-1,-19000.0,-0.8094489301468599
+2024-06-28,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.2%,2.7%,-0.5,1,-0.5,-1.0048841925566576
+2024-06-28,Chicago PMI  (Jun),Chicago PMI,high,growth,47.4,39.7,7.699999999999996,1,7.699999999999996,6.613314524567754
+2024-06-28,Core PCE Price Index (YoY)  (May),Core PCE Price Index (YoY),high,inflation,2.6%,2.6%,0.0,1,0.0,-0.18257418583505483
+2024-06-28,PCE price index (MoM)  (May),PCE price index (MoM),medium,inflation,0.0%,0.0%,0.0,1,0.0,0.447213595499958
+2024-06-28,Core PCE Price Index (MoM)  (May),Core PCE Price Index (MoM),high,inflation,0.1%,0.1%,0.0,1,0.0,0.4472135954999579
+2024-06-28,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,68.2,65.6,2.6000000000000085,1,2.6000000000000085,0.7041785362373102
+2024-06-28,PCE Price index (YoY)  (May),PCE Price index (YoY),medium,inflation,2.6%,2.6%,0.0,1,0.0,-0.4472135954999579
+2024-07-01,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,1.7%,2.2%,-0.5000000000000002,1,-0.5000000000000002,-0.9805566933903295
+2024-07-01,ISM Manufacturing Employment  (Jun),ISM Manufacturing Employment,medium,growth,49.3,50.0,-0.7000000000000028,1,-0.7000000000000028,-1.411634055323952
+2024-07-01,ISM Manufacturing Prices  (Jun),ISM Manufacturing Prices,high,growth,52.1,55.8,-3.6999999999999957,1,-3.6999999999999957,-1.2318176523824895
+2024-07-01,ISM Manufacturing PMI  (Jun),ISM Manufacturing PMI,high,growth,48.5,49.2,-0.7000000000000028,1,-0.7000000000000028,-0.5021881942620142
+2024-07-02,JOLTS Job Openings  (May),JOLTS Job Openings,high,labor,8.140M,7.960M,180000.00000000093,1,180000.00000000093,1.067084964447629
+2024-07-03,ISM Non-Manufacturing Employment  (Jun),ISM Non-Manufacturing Employment,medium,growth,46.1,49.0,-2.8999999999999986,1,-2.8999999999999986,-0.19375499011328187
+2024-07-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,238K,234K,4000.0,-1,-4000.0,-0.47981522128263965
+2024-07-03,ISM Non-Manufacturing PMI  (Jun),ISM Non-Manufacturing PMI,high,growth,48.8,52.6,-3.8000000000000043,1,-3.8000000000000043,-1.6415098250513542
+2024-07-03,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,1.5%,1.7%,-0.19999999999999996,1,-0.19999999999999996,-0.3090089245327199
+2024-07-03,ADP Nonfarm Employment Change  (Jun),ADP Nonfarm Employment Change,high,labor,150K,163K,-13000.0,1,-13000.0,-0.5339577478152682
+2024-07-03,ISM Non-Manufacturing Prices  (Jun),ISM Non-Manufacturing Prices,high,growth,56.3,56.7,-0.4000000000000057,1,-0.4000000000000057,-0.17393349006006073
+2024-07-03,Factory Orders (MoM)  (May),Factory Orders (MoM),medium,growth,-0.5%,0.2%,-0.7,1,-0.7,-2.1288107492195047
+2024-07-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,858K","1,840K",18000.0,-1,-18000.0,-0.7487990581562084
+2024-07-05,Unemployment Rate  (Jun),Unemployment Rate,high,labor,4.1%,4.0%,0.09999999999999964,-1,-0.09999999999999964,-0.6269623282193962
+2024-07-05,Average Hourly Earnings (YoY) (YoY)  (Jun),Average Hourly Earnings (YoY) (YoY),medium,labor,3.9%,3.9%,0.0,1,0.0,-0.4999999999999989
+2024-07-05,Private Nonfarm Payrolls  (Jun),Private Nonfarm Payrolls,medium,labor,136K,160K,-24000.0,1,-24000.0,-1.5010806785796653
+2024-07-05,Average Hourly Earnings (MoM)  (Jun),Average Hourly Earnings (MoM),high,labor,0.3%,0.3%,0.0,1,0.0,-0.3296902366978936
+2024-07-05,Nonfarm Payrolls  (Jun),Nonfarm Payrolls,high,labor,206K,191K,15000.0,1,15000.0,-0.70173216331689
+2024-07-10,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.0%,1.5%,0.5,1,0.5,1.2256231785342526
+2024-07-11,CPI (YoY)  (Jun),CPI (YoY),high,inflation,3.0%,3.1%,-0.10000000000000009,1,-0.10000000000000009,-1.5682313584085532
+2024-07-11,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,852K","1,860K",-8000.0,-1,8000.0,0.17468158588757518
+2024-07-11,CPI (MoM)  (Jun),CPI (MoM),high,inflation,-0.1%,0.1%,-0.2,1,-0.2,-2.203706386767634
+2024-07-11,Core CPI (MoM)  (Jun),Core CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.6329931618554523
+2024-07-11,Core CPI (YoY)  (Jun),Core CPI (YoY),medium,inflation,3.3%,3.4%,-0.10000000000000009,1,-0.10000000000000009,-1.6137430609197574
+2024-07-11,Initial Jobless Claims,Initial Jobless Claims,high,labor,222K,236K,-14000.0,-1,14000.0,1.415111403314341
+2024-07-12,PPI (MoM)  (Jun),PPI (MoM),high,inflation,0.2%,0.1%,0.1,1,0.1,0.3355780276070122
+2024-07-12,Core PPI (MoM)  (Jun),Core PPI (MoM),medium,inflation,0.4%,0.2%,0.2,1,0.2,0.5477225575051661
+2024-07-12,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,66.0,68.5,-2.5,1,-2.5,-0.47933899895829
+2024-07-15,NY Empire State Manufacturing Index  (Jul),NY Empire State Manufacturing Index,medium,growth,-6.60,-5.50,-1.0999999999999996,1,-1.0999999999999996,0.4049399397062152
+2024-07-16,Retail Sales (MoM)  (Jun),Retail Sales (MoM),high,growth,0.0%,-0.3%,0.3,1,0.3,1.3044848302180092
+2024-07-16,Export Price Index (MoM)  (Jun),Export Price Index (MoM),medium,inflation,-0.5%,-0.1%,-0.4,1,-0.4,-0.9284600334575653
+2024-07-16,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.5%,2.0%,0.5,1,0.5,1.1913025778731394
+2024-07-16,Import Price Index (MoM)  (Jun),Import Price Index (MoM),medium,inflation,0.0%,0.2%,-0.2,1,-0.2,-1.2052868114215474
+2024-07-16,Core Retail Sales (MoM)  (Jun),Core Retail Sales (MoM),high,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.8069430373235665
+2024-07-17,Building Permits  (Jun),Building Permits,medium,growth,1.446M,1.400M,46000.0,1,46000.0,1.8298635121607725
+2024-07-17,Industrial Production (MoM)  (Jun),Industrial Production (MoM),medium,growth,0.6%,0.3%,0.3,1,0.3,0.7749130248475833
+2024-07-17,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.7%,2.5%,0.20000000000000018,1,0.20000000000000018,0.510089354766714
+2024-07-17,Housing Starts  (Jun),Housing Starts,medium,growth,1.353M,1.300M,53000.0,1,53000.0,1.0899527569732317
+2024-07-18,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,867K","1,860K",7000.0,-1,-7000.0,-0.35858950488813973
+2024-07-18,Philadelphia Fed Manufacturing Index  (Jul),Philadelphia Fed Manufacturing Index,high,growth,13.9,2.7,11.2,1,11.2,0.8821263472101032
+2024-07-18,Initial Jobless Claims,Initial Jobless Claims,high,labor,243K,229K,14000.0,-1,-14000.0,-1.540125098869587
+2024-07-23,Existing Home Sales  (Jun),Existing Home Sales,high,growth,3.89M,3.99M,-100000.0,1,-100000.0,-0.8859731066779096
+2024-07-24,Building Permits,Building Permits,medium,growth,1.454M,1.446M,8000.0,1,8000.0,0.4145881403526723
+2024-07-24,Atlanta Fed GDPNow  (Q2),Atlanta Fed GDPNow,medium,growth,2.6%,2.7%,-0.10000000000000009,1,-0.10000000000000009,-0.15190512352724675
+2024-07-24,New Home Sales  (Jun),New Home Sales,high,growth,617K,639K,-22000.0,1,-22000.0,-0.5474433209040425
+2024-07-25,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,2.90%,2.70%,0.19999999999999973,1,0.19999999999999973,0.9890707100936776
+2024-07-25,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,2.8%,2.0%,0.7999999999999998,1,0.7999999999999998,1.033132338494205
+2024-07-25,Durable Goods Orders (MoM)  (Jun),Durable Goods Orders (MoM),high,growth,-6.6%,0.3%,-6.8999999999999995,1,-6.8999999999999995,-6.5435988316095575
+2024-07-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,235K,237K,-2000.0,-1,2000.0,0.15614656102418506
+2024-07-25,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,2.3%,2.6%,-0.30000000000000027,1,-0.30000000000000027,-0.6358383670736655
+2024-07-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,851K","1,860K",-9000.0,-1,9000.0,0.22323592529028188
+2024-07-25,Core Durable Goods Orders (MoM)  (Jun),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.2%,0.3,1,0.3,0.9078551168782435
+2024-07-26,Core PCE Price Index (MoM)  (Jun),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.408248290463863
+2024-07-26,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,66.4,66.0,0.4000000000000057,1,0.4000000000000057,0.21373521672391768
+2024-07-26,Core PCE Price Index (YoY)  (Jun),Core PCE Price Index (YoY),high,inflation,2.6%,2.5%,0.10000000000000009,1,0.10000000000000009,0.8475793795260151
+2024-07-26,PCE price index (MoM)  (Jun),PCE price index (MoM),medium,inflation,0.1%,0.1%,0.0,1,0.0,0.4082482904638631
+2024-07-26,PCE Price index (YoY)  (Jun),PCE Price index (YoY),medium,inflation,2.5%,2.5%,0.0,1,0.0,-0.40824829046386296
+2024-07-30,CB Consumer Confidence  (Jul),CB Consumer Confidence,high,growth,100.3,99.7,0.5999999999999943,1,0.5999999999999943,0.4405100091607107
+2024-07-30,JOLTS Job Openings  (Jun),JOLTS Job Openings,high,labor,8.184M,8.020M,163999.99999999907,1,163999.99999999907,0.838003560001439
+2024-07-31,Chicago PMI  (Jul),Chicago PMI,high,growth,45.3,44.8,0.5,1,0.5,0.5831850105343002
+2024-07-31,ADP Nonfarm Employment Change  (Jul),ADP Nonfarm Employment Change,high,labor,122K,147K,-25000.0,1,-25000.0,-0.870294209597692
+2024-08-01,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.5%,2.8%,-0.2999999999999998,1,-0.2999999999999998,-0.5917205729248339
+2024-08-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,877K","1,860K",17000.0,-1,-17000.0,-0.7309932592289535
+2024-08-01,ISM Manufacturing Prices  (Jul),ISM Manufacturing Prices,high,growth,52.9,51.9,1.0,1,1.0,0.07383603579978032
+2024-08-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,249K,236K,13000.0,-1,-13000.0,-1.381939252485787
+2024-08-01,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,0.9%,1.8%,-0.9,1,-0.9,-0.8266616281489991
+2024-08-01,ISM Manufacturing PMI  (Jul),ISM Manufacturing PMI,high,growth,46.8,48.8,-2.0,1,-2.0,-1.374935712019782
+2024-08-01,ISM Manufacturing Employment  (Jul),ISM Manufacturing Employment,medium,growth,43.4,49.0,-5.600000000000001,1,-5.600000000000001,-5.11848217986742
+2024-08-02,Private Nonfarm Payrolls  (Jul),Private Nonfarm Payrolls,medium,labor,97K,148K,-51000.0,1,-51000.0,-1.632175318125583
+2024-08-02,Nonfarm Payrolls  (Jul),Nonfarm Payrolls,high,labor,114K,176K,-62000.0,1,-62000.0,-1.708565816896066
+2024-08-02,Average Hourly Earnings (YoY) (YoY)  (Jul),Average Hourly Earnings (YoY) (YoY),medium,labor,3.6%,3.7%,-0.10000000000000009,1,-0.10000000000000009,-0.9960784162656532
+2024-08-02,Unemployment Rate  (Jul),Unemployment Rate,high,labor,4.3%,4.1%,0.20000000000000018,-1,-0.20000000000000018,-1.3675269175156586
+2024-08-02,Average Hourly Earnings (MoM)  (Jul),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.0223972648864954
+2024-08-02,Factory Orders (MoM)  (Jun),Factory Orders (MoM),medium,growth,-3.3%,-2.7%,-0.5999999999999996,1,-0.5999999999999996,-1.2609566266933439
+2024-08-05,ISM Non-Manufacturing Employment  (Jul),ISM Non-Manufacturing Employment,medium,growth,51.1,46.4,4.700000000000003,1,4.700000000000003,2.4260916867399542
+2024-08-05,ISM Non-Manufacturing Prices  (Jul),ISM Non-Manufacturing Prices,high,growth,57.0,56.0,1.0,1,1.0,0.1628935113160768
+2024-08-05,ISM Non-Manufacturing PMI  (Jul),ISM Non-Manufacturing PMI,high,growth,51.4,51.4,0.0,1,0.0,0.37128637044164153
+2024-08-06,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.9%,2.5%,0.3999999999999999,1,0.3999999999999999,0.972477700408795
+2024-08-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,875K","1,870K",5000.0,-1,-5000.0,-0.27029336858491104
+2024-08-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,233K,241K,-8000.0,-1,8000.0,0.8010777241550477
+2024-08-08,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.9%,2.9%,0.0,1,0.0,0.06355748552229123
+2024-08-13,PPI (MoM)  (Jul),PPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-0.5617690055391233
+2024-08-13,Core PPI (MoM)  (Jul),Core PPI (MoM),medium,inflation,0.0%,0.2%,-0.2,1,-0.2,-1.0588286038931702
+2024-08-14,Core CPI (YoY)  (Jul),Core CPI (YoY),medium,inflation,3.2%,3.2%,0.0,1,0.0,-0.37796447300922614
+2024-08-14,CPI (YoY)  (Jul),CPI (YoY),high,inflation,2.9%,3.0%,-0.10000000000000009,1,-0.10000000000000009,-1.2349939611324479
+2024-08-14,Core CPI (MoM)  (Jul),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.1587768372074891
+2024-08-14,CPI (MoM)  (Jul),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.11757927025044314
+2024-08-15,Philadelphia Fed Manufacturing Index  (Aug),Philadelphia Fed Manufacturing Index,high,growth,-7.0,5.4,-12.4,1,-12.4,-2.110235532717542
+2024-08-15,Core Retail Sales (MoM)  (Jul),Core Retail Sales (MoM),high,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.7186330445033344
+2024-08-15,Import Price Index (MoM)  (Jul),Import Price Index (MoM),medium,inflation,0.1%,-0.1%,0.2,1,0.2,-0.16338578657348776
+2024-08-15,NY Empire State Manufacturing Index  (Aug),NY Empire State Manufacturing Index,medium,growth,-4.70,-5.90,1.2000000000000002,1,1.2000000000000002,0.5153872041219603
+2024-08-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,864K","1,880K",-16000.0,-1,16000.0,0.5205739243192146
+2024-08-15,Industrial Production (MoM)  (Jul),Industrial Production (MoM),medium,growth,-0.6%,-0.3%,-0.3,1,-0.3,-1.3856406460551016
+2024-08-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,236K,-9000.0,-1,9000.0,0.8823938230391007
+2024-08-15,Retail Sales (MoM)  (Jul),Retail Sales (MoM),high,growth,1.0%,0.4%,0.6,1,0.6,1.9159170607699427
+2024-08-15,Export Price Index (MoM)  (Jul),Export Price Index (MoM),medium,inflation,0.7%,0.0%,0.7,1,0.7,1.2074641539400117
+2024-08-15,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.4%,2.9%,-0.5,1,-0.5,-1.0608067223550355
+2024-08-16,Building Permits  (Jul),Building Permits,medium,growth,1.396M,1.430M,-34000.0,1,-34000.0,-0.9095244824903677
+2024-08-16,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,67.8,66.7,1.0999999999999943,1,1.0999999999999943,0.37461179453119603
+2024-08-16,Housing Starts  (Jul),Housing Starts,medium,growth,1.238M,1.340M,-102000.0,1,-102000.0,-0.6891544059092188
+2024-08-16,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.0%,2.4%,-0.3999999999999999,1,-0.3999999999999999,-0.8144189823510375
+2024-08-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,232K,232K,0.0,-1,-0.0,-0.058705131725844115
+2024-08-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,863K","1,870K",-7000.0,-1,7000.0,0.16934841414252222
+2024-08-22,Existing Home Sales  (Jul),Existing Home Sales,high,growth,3.95M,3.94M,10000.0,1,10000.0,-0.16735680074376075
+2024-08-23,Building Permits  (Jul),Building Permits,medium,growth,1.406M,1.396M,10000.0,1,10000.0,0.5252496140525761
+2024-08-23,New Home Sales  (Jul),New Home Sales,high,growth,739K,624K,115000.0,1,115000.0,5.22194991430446
+2024-08-26,Core Durable Goods Orders (MoM)  (Jul),Core Durable Goods Orders (MoM),medium,growth,-0.2%,0.0%,-0.2,1,-0.2,-0.6719368409052928
+2024-08-26,Durable Goods Orders (MoM)  (Jul),Durable Goods Orders (MoM),high,growth,9.9%,4.0%,5.9,1,5.9,2.4548014405375738
+2024-08-26,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.0%,2.0%,0.0,1,0.0,0.09964693592161379
+2024-08-27,CB Consumer Confidence  (Aug),CB Consumer Confidence,high,growth,103.3,100.9,2.3999999999999915,1,2.3999999999999915,0.7757552296116281
+2024-08-29,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,2.5%,2.3%,0.20000000000000018,1,0.20000000000000018,0.8660254037844394
+2024-08-29,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,3.0%,2.8%,0.20000000000000018,1,0.20000000000000018,0.05945939511472269
+2024-08-29,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,2.80%,2.90%,-0.10000000000000009,1,-0.10000000000000009,-1.1458926253426147
+2024-08-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,232K,-1000.0,-1,1000.0,0.045678100066587464
+2024-08-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,868K","1,870K",-2000.0,-1,2000.0,-0.025656844647799725
+2024-08-30,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.5%,2.0%,0.5,1,0.5,1.236036177821102
+2024-08-30,PCE price index (MoM)  (Jul),PCE price index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.37796447300922714
+2024-08-30,PCE Price index (YoY)  (Jul),PCE Price index (YoY),medium,inflation,2.5%,2.6%,-0.10000000000000009,1,-0.10000000000000009,-3.023715784073818
+2024-08-30,Chicago PMI  (Aug),Chicago PMI,high,growth,46.1,45.0,1.1000000000000014,1,1.1000000000000014,0.6524795993880658
+2024-08-30,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,67.9,67.8,0.10000000000000853,1,0.10000000000000853,0.11261237478358943
+2024-08-30,Core PCE Price Index (MoM)  (Jul),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.37796447300922714
+2024-08-30,Core PCE Price Index (YoY)  (Jul),Core PCE Price Index (YoY),high,inflation,2.6%,2.7%,-0.10000000000000009,1,-0.10000000000000009,-1.3516906706687501
+2024-09-03,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.0%,2.5%,-0.5,1,-0.5,-1.056536357025106
+2024-09-03,ISM Manufacturing Prices  (Aug),ISM Manufacturing Prices,high,growth,54.0,52.1,1.8999999999999986,1,1.8999999999999986,0.2980453965633602
+2024-09-03,ISM Manufacturing PMI  (Aug),ISM Manufacturing PMI,high,growth,47.2,47.5,-0.29999999999999716,1,-0.29999999999999716,-0.008397898772681538
+2024-09-04,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.1%,2.0%,0.10000000000000009,1,0.10000000000000009,0.3207923397169312
+2024-09-04,JOLTS Job Openings  (Jul),JOLTS Job Openings,high,labor,7.673M,8.090M,-417000.0,1,-417000.0,-2.177183631243535
+2024-09-04,Factory Orders (MoM)  (Jul),Factory Orders (MoM),medium,growth,5.0%,4.7%,0.2999999999999998,1,0.2999999999999998,1.0156972979005425
+2024-09-05,ADP Nonfarm Employment Change  (Aug),ADP Nonfarm Employment Change,high,labor,99K,144K,-45000.0,1,-45000.0,-1.4309956549623073
+2024-09-05,ISM Non-Manufacturing Employment  (Aug),ISM Non-Manufacturing Employment,medium,growth,50.2,50.5,-0.29999999999999716,1,-0.29999999999999716,0.32280610157135653
+2024-09-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,231K,-4000.0,-1,4000.0,0.3603114330734554
+2024-09-05,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,0.4%,0.9%,-0.5,1,-0.5,-0.2179617658634172
+2024-09-05,ISM Non-Manufacturing Prices  (Aug),ISM Non-Manufacturing Prices,high,growth,57.3,56.0,1.2999999999999972,1,1.2999999999999972,0.22891453269125325
+2024-09-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,838K","1,870K",-32000.0,-1,32000.0,1.147159413088365
+2024-09-05,ISM Non-Manufacturing PMI  (Aug),ISM Non-Manufacturing PMI,high,growth,51.5,51.3,0.20000000000000284,1,0.20000000000000284,0.4400790018814772
+2024-09-06,Average Hourly Earnings (MoM)  (Aug),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5400617248673217
+2024-09-06,Unemployment Rate  (Aug),Unemployment Rate,high,labor,4.2%,4.2%,0.0,-1,-0.0,0.38188130791298736
+2024-09-06,Average Hourly Earnings (YoY) (YoY)  (Aug),Average Hourly Earnings (YoY) (YoY),medium,labor,3.8%,3.7%,0.09999999999999964,1,0.09999999999999964,0.20305262000808066
+2024-09-06,Nonfarm Payrolls  (Aug),Nonfarm Payrolls,high,labor,142K,164K,-22000.0,1,-22000.0,-0.8468132331023108
+2024-09-06,Private Nonfarm Payrolls  (Aug),Private Nonfarm Payrolls,medium,labor,118K,139K,-21000.0,1,-21000.0,-0.8659683203614497
+2024-09-09,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.5%,2.1%,0.3999999999999999,1,0.3999999999999999,1.0018843047395145
+2024-09-11,CPI (YoY)  (Aug),CPI (YoY),high,inflation,2.5%,2.5%,0.0,1,0.0,-0.2879144609812177
+2024-09-11,Core CPI (MoM)  (Aug),Core CPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,1.0485032066517361
+2024-09-11,CPI (MoM)  (Aug),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.11101325894672148
+2024-09-11,Core CPI (YoY)  (Aug),Core CPI (YoY),medium,inflation,3.2%,3.2%,0.0,1,0.0,-0.35355339059327273
+2024-09-12,PPI (MoM)  (Aug),PPI (MoM),high,inflation,0.2%,0.1%,0.1,1,0.1,0.40376083723934014
+2024-09-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,227K,3000.0,-1,-3000.0,-0.3902349949869662
+2024-09-12,Core PPI (MoM)  (Aug),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.24414115718606835
+2024-09-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,850K","1,850K",0.0,-1,-0.0,-0.13567295310650046
+2024-09-13,Import Price Index (MoM)  (Aug),Import Price Index (MoM),medium,inflation,-0.3%,-0.2%,-0.09999999999999998,1,-0.09999999999999998,-0.8524826841213415
+2024-09-13,Export Price Index (MoM)  (Aug),Export Price Index (MoM),medium,inflation,-0.7%,-0.1%,-0.6,1,-0.6,-1.306662385364768
+2024-09-13,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,69.0,68.3,0.7000000000000028,1,0.7000000000000028,0.26344479045256164
+2024-09-16,NY Empire State Manufacturing Index  (Sep),NY Empire State Manufacturing Index,medium,growth,11.50,-4.10,15.6,1,15.6,1.4095231751371906
+2024-09-17,Retail Sales (MoM)  (Aug),Retail Sales (MoM),high,growth,0.1%,-0.2%,0.30000000000000004,1,0.30000000000000004,0.7306834506711822
+2024-09-17,Industrial Production (MoM)  (Aug),Industrial Production (MoM),medium,growth,0.8%,0.2%,0.6000000000000001,1,0.6000000000000001,1.8189540263569062
+2024-09-17,Core Retail Sales (MoM)  (Aug),Core Retail Sales (MoM),high,growth,0.1%,0.2%,-0.1,1,-0.1,-0.2562924505401837
+2024-09-17,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.0%,2.5%,0.5,1,0.5,1.2125284311068503
+2024-09-18,Building Permits  (Aug),Building Permits,medium,growth,1.475M,1.410M,65000.0,1,65000.0,2.275791207250677
+2024-09-18,Housing Starts  (Aug),Housing Starts,medium,growth,1.356M,1.310M,46000.0,1,46000.0,0.9878555795730374
+2024-09-18,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.9%,3.0%,-0.10000000000000009,1,-0.10000000000000009,-0.17628706848966186
+2024-09-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,219K,230K,-11000.0,-1,11000.0,1.1236738373246968
+2024-09-19,Philadelphia Fed Manufacturing Index  (Sep),Philadelphia Fed Manufacturing Index,high,growth,1.7,-0.8,2.5,1,2.5,-0.01929888050085889
+2024-09-19,Existing Home Sales  (Aug),Existing Home Sales,high,growth,3.86M,3.92M,-60000.0,1,-60000.0,-0.5787767842813984
+2024-09-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,829K","1,850K",-21000.0,-1,21000.0,0.6952941054634116
+2024-09-24,CB Consumer Confidence  (Sep),CB Consumer Confidence,high,growth,98.7,103.9,-5.200000000000003,1,-5.200000000000003,-0.9098870331172507
+2024-09-25,New Home Sales  (Aug),New Home Sales,high,growth,716K,699K,17000.0,1,17000.0,0.2300790136995299
+2024-09-25,Building Permits  (Aug),Building Permits,medium,growth,1.470M,1.475M,-5000.0,1,-5000.0,-0.10025454155059488
+2024-09-26,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,2.5%,2.5%,0.0,1,0.0,0.18502209824453578
+2024-09-26,Durable Goods Orders (MoM)  (Aug),Durable Goods Orders (MoM),high,growth,0.0%,-2.8%,2.8,1,2.8,0.8180962605873987
+2024-09-26,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,2.80%,2.80%,0.0,1,0.0,-0.33071891388307356
+2024-09-26,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,3.0%,3.0%,0.0,1,0.0,-0.243451303291127
+2024-09-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,224K,-6000.0,-1,6000.0,0.5538407628215068
+2024-09-26,Core Durable Goods Orders (MoM)  (Aug),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.1%,0.4,1,0.4,1.2302493704584911
+2024-09-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,834K","1,828K",6000.0,-1,-6000.0,-0.3923659695831478
+2024-09-27,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.1%,2.9%,0.20000000000000018,1,0.20000000000000018,0.5126465871862553
+2024-09-27,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,70.1,69.0,1.0999999999999943,1,1.0999999999999943,0.3614727932006047
+2024-09-27,Core PCE Price Index (MoM)  (Aug),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-2.4748737341529172
+2024-09-27,PCE price index (MoM)  (Aug),PCE price index (MoM),medium,inflation,0.1%,0.2%,-0.1,1,-0.1,-2.474873734152916
+2024-09-27,Core PCE Price Index (YoY)  (Aug),Core PCE Price Index (YoY),high,inflation,2.7%,2.7%,0.0,1,0.0,-0.12613124477737786
+2024-09-27,PCE Price index (YoY)  (Aug),PCE Price index (YoY),medium,inflation,2.2%,2.3%,-0.09999999999999964,1,-0.09999999999999964,-1.8708286933869622
+2024-09-30,Chicago PMI  (Sep),Chicago PMI,high,growth,46.6,46.1,0.5,1,0.5,0.4723960842909271
+2024-10-01,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.5%,3.1%,-0.6000000000000001,1,-0.6000000000000001,-1.337429121355717
+2024-10-01,ISM Manufacturing PMI  (Sep),ISM Manufacturing PMI,high,growth,47.2,47.6,-0.3999999999999986,1,-0.3999999999999986,-0.07980169975041475
+2024-10-01,ISM Manufacturing Employment  (Sep),ISM Manufacturing Employment,medium,growth,43.9,47.0,-3.1000000000000014,1,-3.1000000000000014,-1.0938274465795066
+2024-10-01,ISM Manufacturing Prices  (Sep),ISM Manufacturing Prices,high,growth,48.3,53.5,-5.200000000000003,1,-5.200000000000003,-1.632896958320349
+2024-10-01,JOLTS Job Openings  (Aug),JOLTS Job Openings,high,labor,8.040M,7.640M,399999.99999999907,1,399999.99999999907,1.847239112730903
+2024-10-02,ADP Nonfarm Employment Change  (Sep),ADP Nonfarm Employment Change,high,labor,143K,124K,19000.0,1,19000.0,0.77089709449337
+2024-10-03,Factory Orders (MoM)  (Aug),Factory Orders (MoM),medium,growth,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-0.4926762330034625
+2024-10-03,ISM Non-Manufacturing Prices  (Sep),ISM Non-Manufacturing Prices,high,growth,59.4,56.3,3.1000000000000014,1,3.1000000000000014,0.6979457419681578
+2024-10-03,ISM Non-Manufacturing Employment  (Sep),ISM Non-Manufacturing Employment,medium,growth,48.1,50.0,-1.8999999999999986,1,-1.8999999999999986,-0.1571821278539791
+2024-10-03,ISM Non-Manufacturing PMI  (Sep),ISM Non-Manufacturing PMI,high,growth,54.9,51.7,3.1999999999999957,1,3.1999999999999957,1.8808792773040899
+2024-10-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,225K,222K,3000.0,-1,-3000.0,-0.43074819681506904
+2024-10-04,Nonfarm Payrolls  (Sep),Nonfarm Payrolls,high,labor,254K,147K,107000.0,1,107000.0,0.8983014904321791
+2024-10-04,Average Hourly Earnings (YoY) (YoY)  (Sep),Average Hourly Earnings (YoY) (YoY),medium,labor,4.0%,3.8%,0.20000000000000018,1,0.20000000000000018,0.7698003589195023
+2024-10-04,Unemployment Rate  (Sep),Unemployment Rate,high,labor,4.1%,4.2%,-0.10000000000000053,-1,0.10000000000000053,1.1686130949362918
+2024-10-04,Private Nonfarm Payrolls  (Sep),Private Nonfarm Payrolls,medium,labor,223K,125K,98000.0,1,98000.0,1.0092931428531833
+2024-10-04,Average Hourly Earnings (MoM)  (Sep),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5039526306789698
+2024-10-08,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.2%,2.5%,0.7000000000000002,1,0.7000000000000002,1.6716365877852
+2024-10-09,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.2%,3.2%,0.0,1,0.0,0.040084195177723395
+2024-10-10,CPI (MoM)  (Sep),CPI (MoM),high,inflation,0.2%,0.1%,0.1,1,0.1,1.0540925533894598
+2024-10-10,Core CPI (YoY)  (Sep),Core CPI (YoY),medium,inflation,3.3%,3.2%,0.09999999999999964,1,0.09999999999999964,0.6666666666666647
+2024-10-10,Core CPI (MoM)  (Sep),Core CPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.9333333333333329
+2024-10-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,861K","1,830K",31000.0,-1,-31000.0,-1.392482233808637
+2024-10-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,258K,231K,27000.0,-1,-27000.0,-3.0533771068008955
+2024-10-10,CPI (YoY)  (Sep),CPI (YoY),high,inflation,2.4%,2.3%,0.10000000000000009,1,0.10000000000000009,0.5443310539518181
+2024-10-11,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,68.9,70.9,-2.0,1,-2.0,-0.49258110107907177
+2024-10-11,Core PPI (MoM)  (Sep),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,-0.1849000654084097
+2024-10-11,PPI (MoM)  (Sep),PPI (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,-0.5967782030988502
+2024-10-15,NY Empire State Manufacturing Index  (Oct),NY Empire State Manufacturing Index,medium,growth,-11.90,3.40,-15.3,1,-15.3,-0.7127936174584169
+2024-10-16,Import Price Index (MoM)  (Sep),Import Price Index (MoM),medium,inflation,-0.4%,-0.3%,-0.10000000000000003,1,-0.10000000000000003,-0.7824192530672215
+2024-10-16,Export Price Index (MoM)  (Sep),Export Price Index (MoM),medium,inflation,-0.7%,-0.4%,-0.29999999999999993,1,-0.29999999999999993,-0.6016299267309012
+2024-10-17,Core Retail Sales (MoM)  (Sep),Core Retail Sales (MoM),high,growth,0.5%,0.1%,0.4,1,0.4,0.9701425001453318
+2024-10-17,Retail Sales (MoM)  (Sep),Retail Sales (MoM),high,growth,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.16798421022632337
+2024-10-17,Philadelphia Fed Manufacturing Index  (Oct),Philadelphia Fed Manufacturing Index,high,growth,10.3,4.2,6.1000000000000005,1,6.1000000000000005,0.37777439495123094
+2024-10-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,867K","1,870K",-3000.0,-1,3000.0,0.011218954417253478
+2024-10-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,241K,241K,0.0,-1,-0.0,-0.019491644647289516
+2024-10-17,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.4%,3.2%,0.19999999999999973,1,0.19999999999999973,0.4953104475328996
+2024-10-17,Industrial Production (MoM)  (Sep),Industrial Production (MoM),medium,growth,-0.3%,-0.1%,-0.19999999999999998,1,-0.19999999999999998,-0.9230072626770777
+2024-10-18,Building Permits  (Sep),Building Permits,medium,growth,1.428M,1.450M,-22000.0,1,-22000.0,-0.6036107996603391
+2024-10-18,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.4%,3.4%,0.0,1,0.0,0.032224802099654976
+2024-10-18,Housing Starts  (Sep),Housing Starts,medium,growth,1.354M,1.350M,4000.0,1,4000.0,0.42252293197616503
+2024-10-18,Housing Starts (MoM)  (Sep),Housing Starts (MoM),medium,growth,-0.5%,-0.4%,-0.09999999999999998,1,-0.09999999999999998,2.4865504339963347
+2024-10-23,Existing Home Sales  (Sep),Existing Home Sales,high,growth,3.84M,3.88M,-40000.0,1,-40000.0,-0.41273376940024875
+2024-10-24,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,897K","1,880K",17000.0,-1,-17000.0,-0.7948425741525175
+2024-10-24,Building Permits  (Sep),Building Permits,medium,growth,1.425M,1.428M,-3000.0,1,-3000.0,-0.006383957777970747
+2024-10-24,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,243K,-16000.0,-1,16000.0,1.5988991188189217
+2024-10-24,New Home Sales  (Sep),New Home Sales,high,growth,738K,719K,19000.0,1,19000.0,0.2610061661320651
+2024-10-25,Core Durable Goods Orders (MoM)  (Sep),Core Durable Goods Orders (MoM),medium,growth,0.4%,-0.1%,0.5,1,0.5,1.371820676157888
+2024-10-25,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,3.3%,3.4%,-0.10000000000000009,1,-0.10000000000000009,-0.1989841947566426
+2024-10-25,Durable Goods Orders (MoM)  (Sep),Durable Goods Orders (MoM),high,growth,-0.8%,-1.1%,0.30000000000000004,1,0.30000000000000004,0.022518809194023288
+2024-10-25,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,70.5,68.9,1.5999999999999943,1,1.5999999999999943,0.5237902147377022
+2024-10-29,JOLTS Job Openings  (Sep),JOLTS Job Openings,high,labor,7.443M,7.980M,-537000.0,1,-537000.0,-2.101474815380191
+2024-10-29,CB Consumer Confidence  (Oct),CB Consumer Confidence,high,growth,108.7,99.5,9.200000000000003,1,9.200000000000003,2.285194296789542
+2024-10-29,Atlanta Fed GDPNow  (Q3),Atlanta Fed GDPNow,medium,growth,2.8%,3.3%,-0.5,1,-0.5,-1.1281955426062826
+2024-10-30,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.20%,2.10%,0.10000000000000009,1,0.10000000000000009,0.3901371573204357
+2024-10-30,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.8%,1.9%,-0.09999999999999987,1,-0.09999999999999987,-0.14035087719298206
+2024-10-30,ADP Nonfarm Employment Change  (Oct),ADP Nonfarm Employment Change,high,labor,233K,110K,123000.0,1,123000.0,4.0203251426913535
+2024-10-30,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,2.8%,3.0%,-0.20000000000000018,1,-0.20000000000000018,-0.5495987420894469
+2024-10-31,Core PCE Price Index (MoM)  (Sep),Core PCE Price Index (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,0.5039526306789697
+2024-10-31,PCE Price index (YoY)  (Sep),PCE Price index (YoY),medium,inflation,2.1%,2.1%,0.0,1,0.0,0.18490006540840914
+2024-10-31,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,862K","1,890K",-28000.0,-1,28000.0,1.0428860328877418
+2024-10-31,Core PCE Price Index (YoY)  (Sep),Core PCE Price Index (YoY),high,inflation,2.7%,2.6%,0.10000000000000009,1,0.10000000000000009,0.9578949441428012
+2024-10-31,PCE price index (MoM)  (Sep),PCE price index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.5039526306789697
+2024-10-31,Chicago PMI  (Oct),Chicago PMI,high,growth,41.6,46.9,-5.299999999999997,1,-5.299999999999997,-0.8410764979738568
+2024-10-31,Initial Jobless Claims,Initial Jobless Claims,high,labor,216K,229K,-13000.0,-1,13000.0,1.2364668198551463
+2024-11-01,ISM Manufacturing Prices  (Oct),ISM Manufacturing Prices,high,growth,54.8,49.9,4.899999999999999,1,4.899999999999999,1.1664556455098467
+2024-11-01,ISM Manufacturing PMI  (Oct),ISM Manufacturing PMI,high,growth,46.5,47.6,-1.1000000000000014,1,-1.1000000000000014,-0.6092076990801729
+2024-11-01,ISM Manufacturing Employment  (Oct),ISM Manufacturing Employment,medium,growth,44.4,45.0,-0.6000000000000014,1,-0.6000000000000014,-3.388964404492158e-16
+2024-11-01,Private Nonfarm Payrolls  (Oct),Private Nonfarm Payrolls,medium,labor,-28K,90K,-118000.0,1,-118000.0,-2.3618233121190197
+2024-11-01,Average Hourly Earnings (MoM)  (Oct),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.474341649025257
+2024-11-01,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.3%,2.7%,-0.40000000000000036,1,-0.40000000000000036,-0.8769817095024144
+2024-11-01,Average Hourly Earnings (YoY) (YoY)  (Oct),Average Hourly Earnings (YoY) (YoY),medium,labor,4.0%,4.0%,0.0,1,0.0,-0.47434164902525594
+2024-11-01,Unemployment Rate  (Oct),Unemployment Rate,high,labor,4.1%,4.1%,0.0,-1,-0.0,0.23968063858108826
+2024-11-01,Nonfarm Payrolls  (Oct),Nonfarm Payrolls,high,labor,12K,106K,-94000.0,1,-94000.0,-1.8194569732822303
+2024-11-04,Factory Orders (MoM)  (Sep),Factory Orders (MoM),medium,growth,-0.5%,-0.4%,-0.09999999999999998,1,-0.09999999999999998,0.024421741771891776
+2024-11-05,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.4%,2.3%,0.10000000000000009,1,0.10000000000000009,0.297674473277915
+2024-11-05,ISM Non-Manufacturing PMI  (Oct),ISM Non-Manufacturing PMI,high,growth,56.0,53.8,2.200000000000003,1,2.200000000000003,1.0796583656215712
+2024-11-05,ISM Non-Manufacturing Prices  (Oct),ISM Non-Manufacturing Prices,high,growth,58.1,58.0,0.10000000000000142,1,0.10000000000000142,-0.17943223610259995
+2024-11-05,ISM Non-Manufacturing Employment  (Oct),ISM Non-Manufacturing Employment,medium,growth,53.0,48.0,5.0,1,5.0,1.9601132807022081
+2024-11-07,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,1.9%,1.1%,0.7999999999999998,1,0.7999999999999998,1.5492519124413777
+2024-11-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,892K","1,880K",12000.0,-1,-12000.0,-0.6011259425199903
+2024-11-07,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,4.75%,4.75%,0.0,1,0.0,0.408248290463863
+2024-11-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,221K,223K,-2000.0,-1,2000.0,0.11453380142431137
+2024-11-07,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.5%,2.4%,0.10000000000000009,1,0.10000000000000009,0.295349086246405
+2024-11-08,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,73.0,71.0,2.0,1,2.0,0.6209989879511362
+2024-11-13,CPI (MoM)  (Oct),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,2.6331251014325257e-17
+2024-11-13,Core CPI (YoY)  (Oct),Core CPI (YoY),medium,inflation,3.3%,3.3%,0.0,1,0.0,-0.4140393356054114
+2024-11-13,Core CPI (MoM)  (Oct),Core CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.36439934858051226
+2024-11-13,CPI (YoY)  (Oct),CPI (YoY),high,inflation,2.6%,2.6%,0.0,1,0.0,-0.34077710054823873
+2024-11-14,PPI (MoM)  (Oct),PPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.05078185267991492
+2024-11-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,224K,-7000.0,-1,7000.0,0.6129712300145329
+2024-11-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,873K","1,880K",-7000.0,-1,7000.0,0.18301657693376136
+2024-11-14,Core PPI (MoM)  (Oct),Core PPI (MoM),medium,inflation,0.3%,0.3%,0.0,1,0.0,-0.17616606585441102
+2024-11-15,Export Price Index (MoM)  (Oct),Export Price Index (MoM),medium,inflation,0.8%,-0.1%,0.9,1,0.9,1.6162535564733498
+2024-11-15,Import Price Index (MoM)  (Oct),Import Price Index (MoM),medium,inflation,0.3%,-0.1%,0.4,1,0.4,0.48507125007266594
+2024-11-15,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.5%,2.5%,0.0,1,0.0,0.057268002371660284
+2024-11-15,NY Empire State Manufacturing Index  (Nov),NY Empire State Manufacturing Index,medium,growth,31.20,-0.30,31.5,1,31.5,2.3219620996342587
+2024-11-15,Core Retail Sales (MoM)  (Oct),Core Retail Sales (MoM),high,growth,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-0.5870952657480979
+2024-11-15,Retail Sales (MoM)  (Oct),Retail Sales (MoM),high,growth,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.16010281506708465
+2024-11-15,Industrial Production (MoM)  (Oct),Industrial Production (MoM),medium,growth,-0.3%,-0.3%,0.0,1,0.0,-0.24048144481686076
+2024-11-19,Housing Starts  (Oct),Housing Starts,medium,growth,1.311M,1.340M,-29000.0,1,-29000.0,0.017362938350696994
+2024-11-19,Building Permits  (Oct),Building Permits,medium,growth,1.416M,1.440M,-24000.0,1,-24000.0,-0.660479826868399
+2024-11-19,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.6%,2.5%,0.10000000000000009,1,0.10000000000000009,0.29437422113707756
+2024-11-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,908K","1,870K",38000.0,-1,-38000.0,-1.6749963301556585
+2024-11-21,Philadelphia Fed Manufacturing Index  (Nov),Philadelphia Fed Manufacturing Index,high,growth,-5.5,7.4,-12.9,1,-12.9,-1.8420623395233762
+2024-11-21,Existing Home Sales  (Oct),Existing Home Sales,high,growth,3.96M,3.95M,10000.0,1,10000.0,-0.05953291869856976
+2024-11-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,220K,-7000.0,-1,7000.0,0.6039044504902469
+2024-11-22,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,71.8,73.7,-1.9000000000000057,1,-1.9000000000000057,-0.5227971195824452
+2024-11-26,CB Consumer Confidence  (Nov),CB Consumer Confidence,high,growth,111.7,111.8,-0.09999999999999432,1,-0.09999999999999432,0.04178511980791379
+2024-11-26,New Home Sales  (Oct),New Home Sales,high,growth,610K,725K,-115000.0,1,-115000.0,-2.8031299199750257
+2024-11-26,Building Permits  (Oct),Building Permits,medium,growth,1.419M,1.416M,3000.0,1,3000.0,0.2153186203429034
+2024-11-27,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.7%,2.6%,0.10000000000000009,1,0.10000000000000009,0.2921735254024975
+2024-11-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,907K","1,910K",-3000.0,-1,3000.0,0.052133900453055895
+2024-11-27,PCE price index (MoM)  (Oct),PCE price index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.4743416490252569
+2024-11-27,PCE Price index (YoY)  (Oct),PCE Price index (YoY),medium,inflation,2.3%,2.3%,0.0,1,0.0,0.1761660658544105
+2024-11-27,Core Durable Goods Orders (MoM)  (Oct),Core Durable Goods Orders (MoM),medium,growth,0.1%,0.2%,-0.1,1,-0.1,-0.5512974746170862
+2024-11-27,Durable Goods Orders (MoM)  (Oct),Durable Goods Orders (MoM),high,growth,0.2%,-0.8%,1.0,1,1.0,0.2364528153477056
+2024-11-27,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.9%,1.8%,0.09999999999999987,1,0.09999999999999987,0.5353196840945641
+2024-11-27,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,2.8%,2.8%,0.0,1,0.0,-0.18307923295711662
+2024-11-27,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.10%,2.20%,-0.10000000000000009,1,-0.10000000000000009,-1.1078234188139946
+2024-11-27,Core PCE Price Index (MoM)  (Oct),Core PCE Price Index (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,0.47434164902525683
+2024-11-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,213K,215K,-2000.0,-1,2000.0,0.08842193527515928
+2024-11-27,Core PCE Price Index (YoY)  (Oct),Core PCE Price Index (YoY),high,inflation,2.8%,2.8%,0.0,1,0.0,-0.21764287503300322
+2024-11-29,Chicago PMI  (Nov),Chicago PMI,high,growth,40.2,44.9,-4.699999999999996,1,-4.699999999999996,-0.6371609244561799
+2024-12-02,ISM Manufacturing PMI  (Nov),ISM Manufacturing PMI,high,growth,48.4,47.7,0.6999999999999957,1,0.6999999999999957,0.8453797934388988
+2024-12-02,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.2%,2.7%,0.5,1,0.5,1.2523656350330972
+2024-12-02,ISM Manufacturing Prices  (Nov),ISM Manufacturing Prices,high,growth,50.3,55.2,-4.900000000000006,1,-4.900000000000006,-1.3816507610361681
+2024-12-03,JOLTS Job Openings  (Oct),JOLTS Job Openings,high,labor,7.744M,7.510M,234000.0,1,234000.0,0.9222763399255168
+2024-12-04,ISM Non-Manufacturing PMI  (Nov),ISM Non-Manufacturing PMI,high,growth,52.1,55.5,-3.3999999999999986,1,-3.3999999999999986,-1.4718648185141499
+2024-12-04,ISM Non-Manufacturing Employment  (Nov),ISM Non-Manufacturing Employment,medium,growth,51.5,53.0,-1.5,1,-1.5,-0.18404874073204358
+2024-12-04,Factory Orders (MoM)  (Oct),Factory Orders (MoM),medium,growth,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,0.023401818860045463
+2024-12-04,ISM Non-Manufacturing Prices  (Nov),ISM Non-Manufacturing Prices,high,growth,58.2,56.4,1.8000000000000043,1,1.8000000000000043,0.322201799629885
+2024-12-04,ADP Nonfarm Employment Change  (Nov),ADP Nonfarm Employment Change,high,labor,146K,166K,-20000.0,1,-20000.0,-0.5804488032086964
+2024-12-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,224K,215K,9000.0,-1,-9000.0,-1.0394308883616283
+2024-12-05,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.3%,3.2%,0.09999999999999964,1,0.09999999999999964,0.27207977321594945
+2024-12-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,871K","1,910K",-39000.0,-1,39000.0,1.524138808934955
+2024-12-06,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,74.0,73.1,0.9000000000000057,1,0.9000000000000057,0.31336684050628466
+2024-12-06,Average Hourly Earnings (MoM)  (Nov),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.44946657497549486
+2024-12-06,Private Nonfarm Payrolls  (Nov),Private Nonfarm Payrolls,medium,labor,194K,160K,34000.0,1,34000.0,0.13244272326397905
+2024-12-06,Average Hourly Earnings (YoY) (YoY)  (Nov),Average Hourly Earnings (YoY) (YoY),medium,labor,4.0%,3.9%,0.10000000000000009,1,0.10000000000000009,0.1685499656158116
+2024-12-06,Nonfarm Payrolls  (Nov),Nonfarm Payrolls,high,labor,227K,202K,25000.0,1,25000.0,-0.082822987711551
+2024-12-06,Unemployment Rate  (Nov),Unemployment Rate,high,labor,4.2%,4.2%,0.0,-1,-0.0,0.22901430620717217
+2024-12-09,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.3%,3.3%,0.0,1,0.0,0.028944577042336602
+2024-12-10,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,0.8%,1.9%,-1.0999999999999999,1,-1.0999999999999999,-1.1356971050190685
+2024-12-11,Core CPI (MoM)  (Nov),Core CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.3468729675471603
+2024-12-11,Core CPI (YoY)  (Nov),Core CPI (YoY),medium,inflation,3.3%,3.3%,0.0,1,0.0,-0.39336862882432894
+2024-12-11,CPI (YoY)  (Nov),CPI (YoY),high,inflation,2.7%,2.7%,0.0,1,0.0,-0.32465650237178245
+2024-12-11,CPI (MoM)  (Nov),CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,2.5232341468753554e-17
+2024-12-12,PPI (MoM)  (Nov),PPI (MoM),high,inflation,0.4%,0.2%,0.2,1,0.2,1.021779864211999
+2024-12-12,Core PPI (MoM)  (Nov),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,-0.16854996561581054
+2024-12-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,242K,221K,21000.0,-1,-21000.0,-2.2462412147784634
+2024-12-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,886K","1,880K",6000.0,-1,-6000.0,-0.3442609393498943
+2024-12-13,Export Price Index (MoM)  (Nov),Export Price Index (MoM),medium,inflation,0.0%,-0.2%,0.2,1,0.2,0.1857531726412972
+2024-12-13,Import Price Index (MoM)  (Nov),Import Price Index (MoM),medium,inflation,0.1%,-0.2%,0.30000000000000004,1,0.30000000000000004,0.20972821580359358
+2024-12-16,NY Empire State Manufacturing Index  (Dec),NY Empire State Manufacturing Index,medium,growth,0.20,6.40,-6.2,1,-6.2,-0.24824760239569715
+2024-12-17,Retail Sales (MoM)  (Nov),Retail Sales (MoM),high,growth,0.7%,0.6%,0.09999999999999998,1,0.09999999999999998,0.15322284464137448
+2024-12-17,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.1%,3.3%,-0.19999999999999973,1,-0.19999999999999973,-0.4568995734911652
+2024-12-17,Industrial Production (MoM)  (Nov),Industrial Production (MoM),medium,growth,-0.1%,0.3%,-0.4,1,-0.4,-1.493537748911797
+2024-12-17,Core Retail Sales (MoM)  (Nov),Core Retail Sales (MoM),high,growth,0.2%,0.4%,-0.2,1,-0.2,-0.553048245578203
+2024-12-18,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.2%,3.1%,0.10000000000000009,1,0.10000000000000009,0.2789784598401598
+2024-12-18,Fed Interest Rate Decision,Fed Interest Rate Decision,high,policy_expectation,4.50%,4.50%,0.0,1,0.0,0.3779644730092272
+2024-12-18,Building Permits  (Nov),Building Permits,medium,growth,1.505M,1.430M,75000.0,1,75000.0,2.540675461265418
+2024-12-18,Housing Starts  (Nov),Housing Starts,medium,growth,1.289M,1.350M,-61000.0,1,-61000.0,-0.3738017349546526
+2024-12-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,220K,229K,-9000.0,-1,9000.0,0.8372396317484028
+2024-12-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,874K","1,890K",-16000.0,-1,16000.0,0.5558584243553238
+2024-12-19,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.20%,2.10%,0.10000000000000009,1,0.10000000000000009,0.4672901361052342
+2024-12-19,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,1.9%,1.9%,0.0,1,0.0,0.1580348853102535
+2024-12-19,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,3.1%,2.8%,0.30000000000000027,1,0.30000000000000027,0.35028472205202993
+2024-12-19,Existing Home Sales  (Nov),Existing Home Sales,high,growth,4.15M,4.09M,60000.000000000466,1,60000.000000000466,0.2915283759955818
+2024-12-19,Philadelphia Fed Manufacturing Index  (Dec),Philadelphia Fed Manufacturing Index,high,growth,-16.4,2.9,-19.299999999999997,1,-19.299999999999997,-2.1973833291390723
+2024-12-20,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,74.0,74.0,0.0,1,0.0,0.03647292977931218
+2024-12-20,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.1%,3.2%,-0.10000000000000009,1,-0.10000000000000009,-0.21409779308905283
+2024-12-20,Core PCE Price Index (MoM)  (Nov),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-2.0225995873897267
+2024-12-20,PCE Price index (YoY)  (Nov),PCE Price index (YoY),medium,inflation,2.4%,2.5%,-0.10000000000000009,1,-0.10000000000000009,-1.6854996561581082
+2024-12-20,Core PCE Price Index (YoY)  (Nov),Core PCE Price Index (YoY),high,inflation,2.8%,2.9%,-0.10000000000000009,1,-0.10000000000000009,-1.3524068651867793
+2024-12-20,PCE price index (MoM)  (Nov),PCE price index (MoM),medium,inflation,0.1%,0.2%,-0.1,1,-0.1,-2.0225995873897262
+2024-12-23,Building Permits  (Nov),Building Permits,medium,growth,1.493M,1.505M,-12000.0,1,-12000.0,-0.34692356091753623
+2024-12-23,CB Consumer Confidence  (Dec),CB Consumer Confidence,high,growth,104.7,112.9,-8.200000000000003,1,-8.200000000000003,-1.5109890170737952
+2024-12-23,New Home Sales  (Nov),New Home Sales,high,growth,664K,666K,-2000.0,1,-2000.0,0.01955143818265759
+2024-12-23,Durable Goods Orders (MoM)  (Nov),Durable Goods Orders (MoM),high,growth,-1.1%,-0.3%,-0.8,1,-0.8,-0.3550604607935396
+2024-12-23,Core Durable Goods Orders (MoM)  (Nov),Core Durable Goods Orders (MoM),medium,growth,-0.1%,0.3%,-0.4,1,-0.4,-1.4241498587866477
+2024-12-24,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,3.1%,3.1%,0.0,1,0.0,0.034406287970460574
+2024-12-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,219K,223K,-4000.0,-1,4000.0,0.3293610401737649
+2024-12-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,910K","1,880K",30000.0,-1,-30000.0,-1.3390422828021917
+2024-12-30,Chicago PMI  (Dec),Chicago PMI,high,growth,36.9,42.7,-5.800000000000004,1,-5.800000000000004,-0.8551931366635103

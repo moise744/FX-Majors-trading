@@ -1,0 +1,4 @@
+source dukascopy: HOL -5.54 bp (n 42) | GOTO +2.37 (n 213) | ORD +1.02 (n 523)
+FXI-60 PRIMARY: HOL -5.54 vs ORD +1.02, one-sided p 0.0001; HOL-ORD by year {2021: -4.86, 2022: -9.76, 2023: -5.14} -> PASS; short trade net +4.14 bp (win 57%)
+source fxcm: HOL -5.94 bp (n 41) | GOTO +2.37 (n 213) | ORD +1.02 (n 512)
+FXI-60 PRIMARY: HOL -5.94 vs ORD +1.02, one-sided p 0.0000; HOL-ORD by year {2021: -4.83, 2022: -9.78, 2023: -6.56} -> PASS; short trade net +4.54 bp (win 59%)

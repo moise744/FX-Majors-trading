@@ -1,0 +1,5 @@
+source fxcm, years 2021-2023: gotobi days 213, other Tokyo business days 512
+T1 pre-fix 07:00->09:55 JST: gotobi +2.37 bp vs other +1.02 bp | p 0.1602 Holm 0.3204 | yearly diff {2021: 0.66, 2022: 0.75, 2023: 2.68} | last two +3.43 -> FAIL
+T2 post-fix 09:55->11:00 JST: gotobi -1.71 bp vs other -1.04 bp | p 0.2444 Holm 0.3204 | yearly diff {2021: -0.49, 2022: -1.57, 2023: 0.07} | last two -1.49 -> FAIL
+dose: month-end/25th gotobi pre-fix +6.09 bp (n 60) vs other gotobi +0.91 bp
+trade buy USDJPY 07:00 ask -> 09:55 bid: gotobi +1.40 pips (win 54%), other days -0.44 pips | gotobi by year {2021: 2.64, 2022: 3.16, 2023: -1.66}

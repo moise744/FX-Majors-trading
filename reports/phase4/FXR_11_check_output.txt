@@ -1,0 +1,2 @@
+CHECK 2021-24 AUD Employment Change S0: calls 19, same side 63.2%, p 0.1796, Holm 0.3593 -> FAIL
+CHECK 2021-24 CAD Employment Change S0: calls 43, same side 51.2%, p 0.5000, Holm 0.5000 -> FAIL

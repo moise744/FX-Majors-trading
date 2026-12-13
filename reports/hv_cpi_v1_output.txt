@@ -1,0 +1,24 @@
+releases scored: headline 60, core 59  (2016-01 -> 2020-12)
+
+== core CPI m/m
+   MAE hv_raw  0.094
+   MAE hv_adj  0.095
+   MAE cons    0.080
+   MAE last    0.105
+   H1 view-vs-consensus sign = surprise sign: 50.0% of 12 | p 0.6128 | by year {2017: 1.0, 2018: 0.33, 2020: 0.2}
+   H2 Spearman(view - cons, actual - cons) -0.081 | p 0.7287 | by year {2016: -0.36, 2017: 0.09, 2018: -0.22, 2019: 0.19, 2020: -0.58}
+   H3 USD 08:29->08:35 moved the view's way: 63.6% of 11 | p 0.2744 | by year {2017: 1.0, 2018: 0.0, 2020: 0.75}
+   dose: |view - cons| >= 0.10: hit 0.0% of 2
+
+== headline CPI m/m
+   MAE hv_raw  0.083
+   MAE hv_adj  0.086
+   MAE cons    0.080
+   MAE last    0.217
+   H1 view-vs-consensus sign = surprise sign: 83.3% of 12 | p 0.0193 | by year {2016: 1.0, 2017: 1.0, 2018: 1.0, 2019: 1.0, 2020: 0.5}
+   H2 Spearman(view - cons, actual - cons) +0.257 | p 0.0238 | by year {2016: 0.16, 2017: 0.72, 2018: 0.34, 2019: 0.19, 2020: -0.07}
+   H3 USD 08:29->08:35 moved the view's way: 54.5% of 11 | p 0.5000 | by year {2016: 0.0, 2017: 1.0, 2018: 0.0, 2020: 0.5}
+   dose: |view - cons| >= 0.10: hit 83.3% of 6
+
+Holm: {'H1 core': np.float64(1.0), 'H2 core': np.float64(1.0), 'H3 core': np.float64(1.0), 'H1 headline': np.float64(0.1157), 'H2 headline': np.float64(0.119), 'H3 headline': np.float64(1.0)}
+PASS: none

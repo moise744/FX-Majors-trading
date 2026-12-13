@@ -1,0 +1,14 @@
+EURUSD prices ready
+USDJPY prices ready
+GBPUSD prices ready
+USDCHF prices ready
+USDCAD prices ready
+AUDUSD prices ready
+NZDUSD prices ready
+
+speeches with measures and controls: 202; NEW (primary sample) 82: policy 45, low-content 37
+T1b volatility, new policy speeches: +0.189 log (about +20.8%), slope dV 0.42, n 45 | p 0.0016 Holm 0.0033 | years + 5/6 {2015: 0.192, 2016: -0.056, 2017: 0.493, 2018: 0.086, 2019: 0.151, 2020: 0.106}
+T3b tone change vs USD, new policy speeches: rho -0.002, n 39 | p 0.5051 Holm 0.5051 | years + 4/5 {2016: 0.6, 2017: 0.357, 2018: 0.3, 2019: -0.035, 2020: 0.1}
+F1b low-content new speeches (n 37): constant +0.025 | not policy-specific: False
+T1b: PASS | T3b: FAIL
+reported, not tested: FXI-7-type speeches under this run +0.106 (n 49); all 94 policy speeches +0.146

@@ -1,0 +1,32 @@
+area,check,status,detail
+2015,rows / sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2015,"frozen share (runs >= 30 identical minutes, open)",WARN,5.18%
+2015,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.031, p99 0.073, max 0.17"
+2015,minute jumps > 3% (bad-tick screen),PASS,0 minutes: 
+2016,rows / sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2016,"frozen share (runs >= 30 identical minutes, open)",WARN,5.02%
+2016,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.030, p99 0.081, max 0.30"
+2016,minute jumps > 3% (bad-tick screen),PASS,0 minutes: 
+2017,rows / sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2017,"frozen share (runs >= 30 identical minutes, open)",WARN,5.23%
+2017,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.030, p99 0.073, max 0.27"
+2017,minute jumps > 3% (bad-tick screen),PASS,1 minutes: 2017-07-06 23:06:00+00:00 3.5%
+2018,rows / sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2018,"frozen share (runs >= 30 identical minutes, open)",WARN,5.19%
+2018,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.023, p99 0.076, max 0.16"
+2018,minute jumps > 3% (bad-tick screen),PASS,0 minutes: 
+2019,rows / sorted / duplicates,PASS,"450,720 rows, 0 duplicates"
+2019,"frozen share (runs >= 30 identical minutes, open)",WARN,5.10%
+2019,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.022, p99 0.079, max 0.27"
+2019,minute jumps > 3% (bad-tick screen),PASS,0 minutes: 
+2020,rows / sorted / duplicates,PASS,"452,160 rows, 0 duplicates"
+2020,"frozen share (runs >= 30 identical minutes, open)",WARN,5.05%
+2020,"spread sanity (median < $0.06, p99 < $0.30)",PASS,"median 0.030, p99 0.106, max 1.00"
+2020,minute jumps > 3% (bad-tick screen),WARN,"4 minutes: 2020-03-18 12:23:00+00:00 3.2%, 2020-04-07 06:00:00+00:00 4.7%, 2020-04-07 06:11:00+00:00 5.6%, 2020-07-28 03:04:00+00:00 3.0%"
+2021,file present,FAIL,C:\Users\USER\Desktop\MNQ-Futures-trading\xauusd-dukascopy-downloader\data\processed\xagusd_m1_2021.parquet
+2022,file present,FAIL,C:\Users\USER\Desktop\MNQ-Futures-trading\xauusd-dukascopy-downloader\data\processed\xagusd_m1_2022.parquet
+2023,file present,FAIL,C:\Users\USER\Desktop\MNQ-Futures-trading\xauusd-dukascopy-downloader\data\processed\xagusd_m1_2023.parquet
+2024,file present,FAIL,C:\Users\USER\Desktop\MNQ-Futures-trading\xauusd-dukascopy-downloader\data\processed\xagusd_m1_2024.parquet
+2025,file present,FAIL,C:\Users\USER\Desktop\MNQ-Futures-trading\xauusd-dukascopy-downloader\data\processed\xagusd_m1_2025.parquet
+WB,"monthly mean vs World Bank silver (median < 0.5%, max < 2%)",PASS,72 months; median |dev| 0.181%; max 0.960% in 2020-07; corr of changes 0.9986
+JOIN,2018->2019 silver jump vs gold (|diff| < 1.5%),PASS,"silver +0.02%, gold -0.02%"

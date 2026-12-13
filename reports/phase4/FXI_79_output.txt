@@ -1,0 +1,2 @@
+CHAIR policy: n 19, rho -0.054, one-sided p 0.5875, sign hit 47% -> FAIL
+Governor/VC policy (placebo): n 39, rho +0.097, one-sided p 0.2777, sign hit 54%

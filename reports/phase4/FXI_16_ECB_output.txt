@@ -1,0 +1,7 @@
+source ecb; months 66; policy signal active 80% of currency-months
+T1 policy-cycle portfolio: -0.41%/yr net, Sharpe -0.08 | p 0.5782 Holm 1.0000 | years + 3/6 {2015: 2.33, 2016: -2.57, 2017: -7.51, 2018: 4.11, 2019: 3.03, 2020: -1.65} | 2019+2020 +1.38%
+T2 trend filtered by the cycle: -1.56%/yr vs unfiltered -3.41%/yr vs against-the-cycle -1.90%/yr | filtered-unfiltered +1.85%/yr | p 0.8574 Holm 1.0000 | years + 4/6 {2015: 4.19, 2016: -2.6, 2017: 0.28, 2018: 3.78, 2019: 4.75, 2020: -0.25} | 2019+2020 +4.50%
+T1: FAIL | T2: FAIL
+   policy          : worst month -4.48%, max drawdown -13.9%, $500 -> $485
+   filtered trend  : worst month -3.23%, max drawdown -12.3%, $500 -> $457
+   unfiltered trend: worst month -3.22%, max drawdown -17.5%, $500 -> $412

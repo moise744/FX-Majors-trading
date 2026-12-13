@@ -1,0 +1,8 @@
+prices ready
+T-usd: first move (13:59-14:05) vs rest (14:05-15:00): rho +0.349 (n 46) p 0.0175 Holm 0.0308 | same sign 4/6 {2015: 0.76, 2016: -0.39, 2017: 0.79, 2018: 0.07, 2019: 0.45, 2020: -0.54} -> PASS
+   press-conference meetings rho +0.38 (n 30) | no press conference +0.23 (n 16)
+   reported trade (follow the first move at 14:05, exit 15:00, real spread, EURUSD pips): mean +10.62, win 67%, by year {2015: 27.1, 2016: -0.41, 2017: 24.53, 2018: 3.46, 2019: 6.64, 2020: -0.36}
+T-gold: first move (13:59-14:05) vs rest (14:05-15:00): rho +0.352 (n 47) p 0.0154 Holm 0.0308 | same sign 4/6 {2015: 0.71, 2016: 0.55, 2017: 0.62, 2018: -0.19, 2019: 0.24, 2020: -0.36} -> PASS
+   press-conference meetings rho +0.38 (n 31) | no press conference +0.12 (n 16)
+   reported trade (follow the first move at 14:05, exit 15:00, real spread, gold USD/oz): mean +1.65, win 64%, by year {2015: 4.17, 2016: 1.72, 2017: 3.22, 2018: 0.6, 2019: -0.14, 2020: 0.17}
+placebo (14:00 on other Wednesdays, n 616): USD rho -0.132, gold rho -0.041

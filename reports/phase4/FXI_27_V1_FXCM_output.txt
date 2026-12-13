@@ -1,0 +1,7 @@
+source fxcm, years 2021-2023
+AUDNZD: slope -12.08 bp of 20-day return per unit z (HAC t -0.79, p 0.2146, Holm 0.2146) | negative years 3/6 {2021: -3.36, 2022: -2.2, 2023: -138.46} | last two -140.65 -> FAIL
+   dose (20-day reversion in pips, by |z|): {'1-1.5': -9.9, '1.5-2': -0.9, '>=2': 46.5}
+   trade (|z|>=1.5, fade, exit at z=0 or 40 days, net of 2.6 pips): 13 trades, mean +13.7 pips, win 62%, worst -267.2 | random-entry 95th pct +74.9 | by year {2021: 26.7, 2022: -367.6, 2023: 519.1}
+EURGBP: slope -13.73 bp of 20-day return per unit z (HAC t -1.35, p 0.0893, Holm 0.1786) | negative years 3/6 {2021: -44.03, 2022: -42.78, 2023: -18.22} | last two -61.00 -> FAIL
+   dose (20-day reversion in pips, by |z|): {'1-1.5': 19.5, '1.5-2': 23.5, '>=2': 30.7}
+   trade (|z|>=1.5, fade, exit at z=0 or 40 days, net of 1.2 pips): 17 trades, mean +47.9 pips, win 71%, worst -355.9 | random-entry 95th pct +49.2 | by year {2021: -96.5, 2022: 633.5, 2023: 277.9}

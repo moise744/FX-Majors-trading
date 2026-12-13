@@ -1,0 +1,34 @@
+EURUSD S2 meaningful 208 controls 388 shortfalls 79
+EURUSD S3 meaningful 9 controls 1 shortfalls 9
+USDJPY S2 meaningful 242 controls 417 shortfalls 104
+USDJPY S3 meaningful 17 controls 2 shortfalls 17
+GBPUSD S2 meaningful 235 controls 435 shortfalls 93
+GBPUSD S3 meaningful 18 controls 3 shortfalls 18
+USDCHF S2 meaningful 215 controls 395 shortfalls 84
+USDCHF S3 meaningful 11 controls 0 shortfalls 11
+USDCAD S2 meaningful 201 controls 388 shortfalls 73
+USDCAD S3 meaningful 7 controls 1 shortfalls 7
+AUDUSD S2 meaningful 200 controls 339 shortfalls 88
+AUDUSD S3 meaningful 7 controls 0 shortfalls 7
+NZDUSD S2 meaningful 205 controls 394 shortfalls 75
+NZDUSD S3 meaningful 20 controls 1 shortfalls 20
+  pair scale  rate  fallback_k  rate_after  within
+EURUSD    S2 0.134         NaN         NaN    True
+EURUSD    S3 1.500         NaN         NaN    True
+USDJPY    S2 0.157         NaN         NaN    True
+USDJPY    S3 2.833         NaN         NaN    True
+GBPUSD    S2 0.152         NaN         NaN    True
+GBPUSD    S3 3.000         NaN         NaN    True
+USDCHF    S2 0.140         NaN         NaN    True
+USDCHF    S3 1.833         NaN         NaN    True
+USDCAD    S2 0.130         NaN         NaN    True
+USDCAD    S3 1.167         NaN         NaN    True
+AUDUSD    S2 0.129         NaN         NaN    True
+AUDUSD    S3 1.167         NaN         NaN    True
+NZDUSD    S2 0.132         NaN         NaN    True
+NZDUSD    S3 0.833         1.5       3.333    True
+start  2015  2016  2017  2018  2019  2020
+scale                                    
+S2      228   307   191   188   222   370
+S3       12    24    12     7    15    19
+controls per movement: {0: 662, 1: 12, 2: 11, 3: 910}

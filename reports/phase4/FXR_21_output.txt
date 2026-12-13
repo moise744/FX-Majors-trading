@@ -1,0 +1,17 @@
+S3 frozen from 187 inspected trades: stop = 5.86 ATR (80th pct adverse), target = 3.52 ATR (median favourable)
+GBPUSD 2015 - 2020 trades so far 35
+AUDUSD 2015 - 2020 trades so far 39
+USDCAD 2015 - 2020 trades so far 33
+USDCHF 2015 - 2020 trades so far 38
+NZDUSD 2015 - 2020 trades so far 36
+XAGUSD 2006 - 2014 trades so far 64
+
+PRIMARY S1: trades 243, mean R -0.338 (p 0.9999), win 29%, long -0.319 / short -0.356, markets positive 0/6
+   per market: {'AUDUSD': {'mean': -0.3, 'size': 38}, 'GBPUSD': {'mean': -0.092, 'size': 35}, 'NZDUSD': {'mean': -0.416, 'size': 35}, 'USDCAD': {'mean': -0.323, 'size': 33}, 'USDCHF': {'mean': -0.179, 'size': 38}, 'XAGUSD': {'mean': -0.557, 'size': 64}}
+   per length: {4: -0.396, 8: -0.255, 16: -0.168}
+
+SECONDARY S3: trades 245, mean R -0.087 (p 0.9835), win 48%, long -0.063 / short -0.110, markets positive 0/6
+   per market: {'AUDUSD': {'mean': -0.035, 'size': 39}, 'GBPUSD': {'mean': -0.069, 'size': 35}, 'NZDUSD': {'mean': -0.158, 'size': 36}, 'USDCAD': {'mean': -0.195, 'size': 33}, 'USDCHF': {'mean': -0.088, 'size': 38}, 'XAGUSD': {'mean': -0.033, 'size': 64}}
+   per length: {4: -0.098, 8: -0.07, 16: -0.062}
+
+Holm: S1 1.0000, S3 1.0000 -> PRIMARY FAIL

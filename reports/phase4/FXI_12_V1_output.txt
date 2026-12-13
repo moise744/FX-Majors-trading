@@ -1,0 +1,11 @@
+events 72; durations 0 days 01:42:00 .. 0 days 03:07:00, median 0 days 02:20:30
+prices ready
+
+events with measures: 72
+T1 GDT change vs NZD index (t0 -> t0+60): rho +0.145 (n 66) | p 0.1222 Holm 0.2444 | years + 2/3 {2021: 0.244, 2022: -0.016, 2023: 0.141}
+F1 AUD index rho +0.039 | not NZD-specific: False
+T2 NZD activity after results: +3.9% (p 0.2621 Holm 0.2621) | years + 2/3
+T1-V1: FAIL | T2-V1: FAIL
+reported: rho incl. the auction and first minutes (12:00 -> t0+60) +0.034; rho in the 5-min gap (t_r -> t0) +0.230
+reported trade NZDUSD in sign of c, t0 -> t0+60, all: n 69, net +1.26 pips/trade, win 51%, by year {2021: 3.74, 2022: -0.19, 2023: 0.24}
+reported trade NZDUSD in sign of c, t0 -> t0+60, |c| >= 1%: n 55, net +0.88 pips/trade, win 51%, by year {2021: 2.88, 2022: -0.32, 2023: 0.35}

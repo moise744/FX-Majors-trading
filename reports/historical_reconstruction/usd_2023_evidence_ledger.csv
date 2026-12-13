@@ -1,0 +1,522 @@
+date_parsed,event,event_type,importance,dimension,actual,forecast,raw_surprise,sign,signed_surprise,z_score
+2023-01-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,186K,205K,-19000.0,-1,19000.0,0.09044312632922709
+2023-01-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,675K","1,659K",16000.0,-1,-16000.0,-1.4658013959901406
+2023-02-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,655K","1,677K",-22000.0,-1,22000.0,0.041177103843452106
+2023-02-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,183K,200K,-17000.0,-1,17000.0,-0.24885056862419894
+2023-02-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,688K","1,658K",30000.0,-1,-30000.0,-1.60990206972307
+2023-02-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,196K,190K,6000.0,-1,-6000.0,-4.5980689715518634
+2023-02-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,696K","1,695K",1000.0,-1,-1000.0,-0.38069349381344053
+2023-02-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,194K,200K,-6000.0,-1,6000.0,-0.746237120158691
+2023-02-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,654K","1,700K",-46000.0,-1,46000.0,1.0990048627334132
+2023-02-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,192K,200K,-8000.0,-1,8000.0,-0.47818253479750367
+2023-02-24,Michigan Consumer Sentiment  (Feb),Michigan Consumer Sentiment,medium,growth,67.0,66.4,0.5999999999999943,1,0.5999999999999943,-0.6818952339930315
+2023-03-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,190K,195K,-5000.0,-1,5000.0,-0.7494389074564975
+2023-03-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,655K","1,665K",-10000.0,-1,10000.0,-0.15000887652751022
+2023-03-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,211K,195K,16000.0,-1,-16000.0,-2.892140571304121
+2023-03-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,718K","1,659K",59000.0,-1,-59000.0,-2.408907527578836
+2023-03-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,684K","1,715K",-31000.0,-1,31000.0,0.6504195078189621
+2023-03-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,192K,205K,-13000.0,-1,13000.0,0.33560050029793914
+2023-03-17,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,63.4,66.9,-3.500000000000007,1,-3.500000000000007,-2.9477634872624185
+2023-03-23,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,694K","1,684K",10000.0,-1,-10000.0,-0.5366170999910115
+2023-03-23,Building Permits  (Feb),Building Permits,medium,growth,1.550M,1.524M,26000.0,1,26000.0,-0.15049414599729583
+2023-03-23,Initial Jobless Claims,Initial Jobless Claims,high,labor,191K,197K,-6000.0,-1,6000.0,-0.2664839008396784
+2023-03-30,Initial Jobless Claims,Initial Jobless Claims,high,labor,198K,196K,2000.0,-1,-2000.0,-0.9558132622005934
+2023-03-30,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,689K","1,697K",-8000.0,-1,8000.0,0.012067083924096694
+2023-03-31,Michigan Consumer Sentiment  (Mar),Michigan Consumer Sentiment,medium,growth,62.0,63.2,-1.2000000000000028,1,-1.2000000000000028,-0.6522728851830335
+2023-04-03,ISM Manufacturing PMI  (Mar),ISM Manufacturing PMI,high,growth,46.3,47.5,-1.2000000000000028,1,-1.2000000000000028,-3.4437841283691215
+2023-04-03,ISM Manufacturing Prices  (Mar),ISM Manufacturing Prices,high,growth,49.2,51.2,-2.0,1,-2.0,-0.9121731044363907
+2023-04-04,JOLTS Job Openings  (Feb),JOLTS Job Openings,high,labor,9.931M,10.400M,-469000.0,1,-469000.0,-4.38293321764866
+2023-04-04,Factory Orders (MoM)  (Feb),Factory Orders (MoM),medium,growth,-0.7%,-0.5%,-0.19999999999999996,1,-0.19999999999999996,0.38710088452653174
+2023-04-05,ADP Nonfarm Employment Change  (Mar),ADP Nonfarm Employment Change,high,labor,145K,200K,-55000.0,1,-55000.0,-0.9038814848533655
+2023-04-05,ISM Non-Manufacturing PMI  (Mar),ISM Non-Manufacturing PMI,high,growth,51.2,54.5,-3.299999999999997,1,-3.299999999999997,-0.6437263095787178
+2023-04-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,823K","1,699K",124000.0,-1,-124000.0,-3.981180417145148
+2023-04-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,228K,200K,28000.0,-1,-28000.0,-3.179557499573668
+2023-04-07,Average Hourly Earnings (YoY) (YoY)  (Mar),Average Hourly Earnings (YoY) (YoY),medium,labor,4.2%,4.3%,-0.09999999999999964,1,-0.09999999999999964,0.132453235706506
+2023-04-07,Nonfarm Payrolls  (Mar),Nonfarm Payrolls,high,labor,236K,239K,-3000.0,1,-3000.0,-0.9796578943676794
+2023-04-07,Private Nonfarm Payrolls  (Mar),Private Nonfarm Payrolls,medium,labor,189K,215K,-26000.0,1,-26000.0,-1.194458773897856
+2023-04-07,Unemployment Rate  (Mar),Unemployment Rate,high,labor,3.5%,3.6%,-0.10000000000000009,-1,0.10000000000000009,0.14433756729740646
+2023-04-07,Average Hourly Earnings (YoY) (YoY)  (Mar),Average Hourly Earnings (YoY) (YoY),medium,labor,4.2%,4.3%,-0.09999999999999964,1,-0.09999999999999964,0.12126781251816801
+2023-04-12,CPI (MoM)  (Mar),CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.1547005383792515
+2023-04-12,CPI (YoY)  (Mar),CPI (YoY),high,inflation,5.0%,5.2%,-0.20000000000000018,1,-0.20000000000000018,-2.3094010767585025
+2023-04-12,Core CPI (YoY)  (Mar),Core CPI (YoY),medium,inflation,5.6%,5.6%,0.0,1,0.0,-0.5773502691896257
+2023-04-12,Core CPI (MoM)  (Mar),Core CPI (MoM),high,inflation,0.4%,0.4%,0.0,1,0.0,-0.5773502691896257
+2023-04-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,239K,232K,7000.0,-1,-7000.0,-0.8588931691076097
+2023-04-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,810K","1,814K",-4000.0,-1,4000.0,0.12207720509380723
+2023-04-13,Core PPI (MoM)  (Mar),Core PPI (MoM),medium,inflation,-0.1%,0.3%,-0.4,1,-0.4,-1.0910894511799618
+2023-04-13,PPI (MoM)  (Mar),PPI (MoM),high,inflation,-0.5%,0.1%,-0.6,1,-0.6,-1.072221928495019
+2023-04-14,Export Price Index (MoM)  (Mar),Export Price Index (MoM),medium,inflation,-0.3%,-0.1%,-0.19999999999999998,1,-0.19999999999999998,0.0410046184052365
+2023-04-14,Retail Sales (MoM)  (Mar),Retail Sales (MoM),high,growth,-1.0%,-0.4%,-0.6,1,-0.6,-1.0641091617910754
+2023-04-14,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,63.5,62.0,1.5,1,1.5,0.47774296178031045
+2023-04-14,Core Retail Sales (MoM)  (Mar),Core Retail Sales (MoM),high,growth,-0.8%,-0.3%,-0.5,1,-0.5,-0.6820992997396823
+2023-04-14,Industrial Production (MoM)  (Mar),Industrial Production (MoM),medium,growth,0.4%,0.2%,0.2,1,0.2,3.0424349222966556
+2023-04-14,Import Price Index (MoM)  (Mar),Import Price Index (MoM),medium,inflation,-0.6%,-0.1%,-0.5,1,-0.5,-1.3362494649938652
+2023-04-17,NY Empire State Manufacturing Index  (Apr),NY Empire State Manufacturing Index,medium,growth,10.80,-18.00,28.8,1,28.8,1.9963833686945338
+2023-04-18,Building Permits  (Mar),Building Permits,medium,growth,1.413M,1.450M,-37000.0,1,-37000.0,-0.7683616885681701
+2023-04-18,Housing Starts  (Mar),Housing Starts,medium,growth,1.420M,1.400M,20000.0,1,20000.0,-0.17998683428484472
+2023-04-20,Philadelphia Fed Manufacturing Index  (Apr),Philadelphia Fed Manufacturing Index,high,growth,-31.3,-19.2,-12.100000000000001,1,-12.100000000000001,-0.48768327495741637
+2023-04-20,Existing Home Sales (MoM)  (Mar),Existing Home Sales (MoM),medium,growth,-2.4%,5.0%,-7.4,1,-7.4,-1.7958044431124773
+2023-04-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,865K","1,820K",45000.0,-1,-45000.0,-0.9541666070364742
+2023-04-20,Existing Home Sales  (Mar),Existing Home Sales,high,growth,4.44M,4.50M,-60000.0,1,-60000.0,-0.7070438573349275
+2023-04-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,245K,240K,5000.0,-1,-5000.0,-0.6717252702260267
+2023-04-25,CB Consumer Confidence  (Apr),CB Consumer Confidence,high,growth,101.3,104.0,-2.700000000000003,1,-2.700000000000003,-0.28667205339898255
+2023-04-25,Building Permits  (Mar),Building Permits,medium,growth,1.430M,1.413M,17000.0,1,17000.0,-0.07951337339438609
+2023-04-25,New Home Sales  (Mar),New Home Sales,high,growth,683K,630K,53000.0,1,53000.0,1.236194054430826
+2023-04-26,Core Durable Goods Orders (MoM)  (Mar),Core Durable Goods Orders (MoM),medium,growth,0.3%,-0.2%,0.5,1,0.5,0.8247860988423226
+2023-04-26,Durable Goods Orders (MoM)  (Mar),Durable Goods Orders (MoM),high,growth,3.2%,0.7%,2.5,1,2.5,0.8813609960558921
+2023-04-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,248K,-18000.0,-1,18000.0,0.9876826895663322
+2023-04-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,858K","1,878K",-20000.0,-1,20000.0,0.5305615956581404
+2023-04-27,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,1.1%,2.0%,-0.8999999999999999,1,-0.8999999999999999,-3.401680257083047
+2023-04-27,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,4.90%,4.70%,0.20000000000000018,1,0.20000000000000018,0.26490647141300905
+2023-04-27,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,4.0%,3.7%,0.2999999999999998,1,0.2999999999999998,0.499999999999999
+2023-04-28,Core PCE Price Index (YoY)  (Mar),Core PCE Price Index (YoY),high,inflation,4.6%,4.5%,0.09999999999999964,1,0.09999999999999964,-1.1015152586160369e-15
+2023-04-28,PCE price index (MoM)  (Mar),PCE price index (MoM),medium,inflation,0.1%,0.3%,-0.19999999999999998,1,-0.19999999999999998,-0.8728715609439693
+2023-04-28,Core PCE Price Index (MoM)  (Mar),Core PCE Price Index (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.2182178902359922
+2023-04-28,Chicago PMI  (Apr),Chicago PMI,high,growth,48.6,43.5,5.100000000000001,1,5.100000000000001,6.245106046150494
+2023-04-28,Michigan Consumer Sentiment  (Apr),Michigan Consumer Sentiment,medium,growth,63.5,63.5,0.0,1,0.0,-0.19289946535839717
+2023-05-01,ISM Manufacturing PMI  (Apr),ISM Manufacturing PMI,high,growth,47.1,46.8,0.30000000000000426,1,0.30000000000000426,1.772372519485141
+2023-05-01,ISM Manufacturing Employment  (Apr),ISM Manufacturing Employment,medium,growth,50.2,47.9,2.3000000000000043,1,2.3000000000000043,0.5461596158689876
+2023-05-01,ISM Manufacturing Prices  (Apr),ISM Manufacturing Prices,high,growth,53.2,49.0,4.200000000000003,1,4.200000000000003,0.5642989579288875
+2023-05-02,JOLTS Job Openings  (Mar),JOLTS Job Openings,high,labor,9.590M,9.775M,-185000.0,1,-185000.0,-0.8645137982777827
+2023-05-02,Factory Orders (MoM)  (Mar),Factory Orders (MoM),medium,growth,0.9%,1.1%,-0.20000000000000007,1,-0.20000000000000007,0.3459867633174416
+2023-05-03,ADP Nonfarm Employment Change  (Apr),ADP Nonfarm Employment Change,high,labor,296K,148K,148000.0,1,148000.0,1.9547146615479982
+2023-05-03,ISM Non-Manufacturing PMI  (Apr),ISM Non-Manufacturing PMI,high,growth,51.9,51.8,0.10000000000000142,1,0.10000000000000142,0.20559363197628672
+2023-05-04,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,805K","1,865K",-60000.0,-1,60000.0,1.4118522639581432
+2023-05-04,Initial Jobless Claims,Initial Jobless Claims,high,labor,242K,240K,2000.0,-1,-2000.0,-0.4889713561711884
+2023-05-05,Average Hourly Earnings (MoM)  (Apr),Average Hourly Earnings (MoM),high,labor,0.5%,0.3%,0.2,1,0.2,4.618802153517006
+2023-05-05,Private Nonfarm Payrolls  (Apr),Private Nonfarm Payrolls,medium,labor,230K,160K,70000.0,1,70000.0,-0.08730921952071694
+2023-05-05,Average Hourly Earnings (YoY) (YoY)  (Apr),Average Hourly Earnings (YoY) (YoY),medium,labor,4.4%,4.2%,0.20000000000000018,1,0.20000000000000018,1.7888543819998293
+2023-05-05,Unemployment Rate  (Apr),Unemployment Rate,high,labor,3.4%,3.6%,-0.20000000000000018,-1,0.20000000000000018,0.6603381797442179
+2023-05-05,Nonfarm Payrolls  (Apr),Nonfarm Payrolls,high,labor,253K,180K,73000.0,1,73000.0,-0.2725450525512613
+2023-05-10,CPI (MoM)  (Apr),CPI (MoM),high,inflation,0.4%,0.4%,0.0,1,0.0,0.8660254037844386
+2023-05-10,Core CPI (MoM)  (Apr),Core CPI (MoM),high,inflation,0.4%,0.4%,0.0,1,0.0,-0.5
+2023-05-10,Core CPI (YoY)  (Apr),Core CPI (YoY),medium,inflation,5.5%,5.5%,0.0,1,0.0,-0.5000000000000001
+2023-05-10,CPI (YoY)  (Apr),CPI (YoY),high,inflation,4.9%,5.0%,-0.09999999999999964,1,-0.09999999999999964,-0.6123724356957918
+2023-05-11,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,813K","1,820K",-7000.0,-1,7000.0,0.13659530841523407
+2023-05-11,PPI (MoM)  (Apr),PPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,0.4433103474667867
+2023-05-11,Initial Jobless Claims,Initial Jobless Claims,high,labor,264K,245K,19000.0,-1,-19000.0,-1.708974599755669
+2023-05-11,Core PPI (MoM)  (Apr),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.5
+2023-05-12,Export Price Index (MoM)  (Apr),Export Price Index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.18826639212705187
+2023-05-12,Import Price Index (MoM)  (Apr),Import Price Index (MoM),medium,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,-0.1637804455201046
+2023-05-12,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,57.7,63.0,-5.299999999999997,1,-5.299999999999997,-2.590909090909088
+2023-05-15,NY Empire State Manufacturing Index  (May),NY Empire State Manufacturing Index,medium,growth,-31.80,-3.70,-28.1,1,-28.1,-1.136822529669941
+2023-05-16,Core Retail Sales (MoM)  (Apr),Core Retail Sales (MoM),high,growth,0.4%,0.4%,0.0,1,0.0,-0.07540958086521826
+2023-05-16,Retail Sales (MoM)  (Apr),Retail Sales (MoM),high,growth,0.4%,0.8%,-0.4,1,-0.4,-0.5669467095138409
+2023-05-16,Industrial Production (MoM)  (Apr),Industrial Production (MoM),medium,growth,0.5%,-0.1%,0.6,1,0.6,2.4346292027408833
+2023-05-17,Building Permits  (Apr),Building Permits,medium,growth,1.416M,1.437M,-21000.0,1,-21000.0,-0.5302397225441345
+2023-05-17,Housing Starts  (Apr),Housing Starts,medium,growth,1.401M,1.400M,1000.0,1,1000.0,-0.40451273514229175
+2023-05-18,Philadelphia Fed Manufacturing Index  (May),Philadelphia Fed Manufacturing Index,high,growth,-10.4,-19.8,9.4,1,9.4,2.226454232085669
+2023-05-18,Initial Jobless Claims,Initial Jobless Claims,high,labor,242K,254K,-12000.0,-1,12000.0,0.6063026084608653
+2023-05-18,Existing Home Sales  (Apr),Existing Home Sales,high,growth,4.28M,4.30M,-20000.0,1,-20000.0,-0.41607190732947974
+2023-05-18,Existing Home Sales (MoM)  (Apr),Existing Home Sales (MoM),medium,growth,-3.4%,0.1%,-3.5,1,-3.5,-0.5835587785835269
+2023-05-18,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,799K","1,818K",-19000.0,-1,19000.0,0.4040189218312798
+2023-05-23,Building Permits  (Apr),Building Permits,medium,growth,1.417M,1.416M,1000.0,1,1000.0,-0.20369087044699338
+2023-05-23,New Home Sales  (Apr),New Home Sales,high,growth,683K,663K,20000.0,1,20000.0,-0.09053574604251852
+2023-05-25,Initial Jobless Claims,Initial Jobless Claims,high,labor,229K,250K,-21000.0,-1,21000.0,1.2216562389624999
+2023-05-25,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,5.00%,4.90%,0.09999999999999964,1,0.09999999999999964,-0.2401922307076331
+2023-05-25,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,1.3%,1.1%,0.19999999999999996,1,0.19999999999999996,0.8514202182000767
+2023-05-25,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,4.1%,4.0%,0.09999999999999964,1,0.09999999999999964,-0.7319250547114021
+2023-05-25,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,794K","1,800K",-6000.0,-1,6000.0,0.09238771383449824
+2023-05-26,Core Durable Goods Orders (MoM)  (Apr),Core Durable Goods Orders (MoM),medium,growth,-0.2%,0.0%,-0.2,1,-0.2,-1.2172540068010336
+2023-05-26,Core PCE Price Index (YoY)  (Apr),Core PCE Price Index (YoY),high,inflation,4.7%,4.6%,0.10000000000000053,1,0.10000000000000053,3.0836003742847345e-15
+2023-05-26,PCE Price index (YoY)  (Apr),PCE Price index (YoY),medium,inflation,4.4%,3.9%,0.5000000000000004,1,0.5000000000000004,1.2566761606227737
+2023-05-26,Core PCE Price Index (MoM)  (Apr),Core PCE Price Index (MoM),high,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.5960395606792701
+2023-05-26,Durable Goods Orders (MoM)  (Apr),Durable Goods Orders (MoM),high,growth,1.1%,-1.0%,2.1,1,2.1,0.5370689492262327
+2023-05-26,Michigan Consumer Sentiment  (May),Michigan Consumer Sentiment,medium,growth,59.2,57.9,1.3000000000000043,1,1.3000000000000043,0.5474445076791197
+2023-05-26,PCE price index (MoM)  (Apr),PCE price index (MoM),medium,inflation,0.4%,0.4%,0.0,1,0.0,0.7071067811865476
+2023-05-30,CB Consumer Confidence  (May),CB Consumer Confidence,high,growth,102.3,99.0,3.299999999999997,1,3.299999999999997,1.3786977382356684
+2023-05-31,Chicago PMI  (May),Chicago PMI,high,growth,40.4,47.0,-6.600000000000001,1,-6.600000000000001,-2.543882261573088
+2023-05-31,JOLTS Job Openings  (Apr),JOLTS Job Openings,high,labor,10.103M,9.775M,328000.0,1,328000.0,0.3013363767717038
+2023-06-01,ISM Manufacturing PMI  (May),ISM Manufacturing PMI,high,growth,46.9,47.0,-0.10000000000000142,1,-0.10000000000000142,0.49731138332776637
+2023-06-01,Unit Labor Costs (QoQ)  (Q1),Unit Labor Costs (QoQ),medium,inflation,4.2%,6.3%,-2.0999999999999996,1,-2.0999999999999996,-2.7484046409099654
+2023-06-01,ADP Nonfarm Employment Change  (May),ADP Nonfarm Employment Change,high,labor,278K,170K,108000.0,1,108000.0,0.8414894881091535
+2023-06-01,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,795K","1,800K",-5000.0,-1,5000.0,0.06656290354988086
+2023-06-01,ISM Manufacturing Employment  (May),ISM Manufacturing Employment,medium,growth,51.4,48.5,2.8999999999999986,1,2.8999999999999986,0.6912203250536473
+2023-06-01,Initial Jobless Claims,Initial Jobless Claims,high,labor,232K,235K,-3000.0,-1,3000.0,-0.10648933210235548
+2023-06-01,ISM Manufacturing Prices  (May),ISM Manufacturing Prices,high,growth,44.2,52.0,-7.799999999999997,1,-7.799999999999997,-2.279879973785448
+2023-06-02,Private Nonfarm Payrolls  (May),Private Nonfarm Payrolls,medium,labor,283K,160K,123000.0,1,123000.0,0.4277933909907014
+2023-06-02,Unemployment Rate  (May),Unemployment Rate,high,labor,3.7%,3.5%,0.20000000000000018,-1,-0.20000000000000018,-1.7320508075688772
+2023-06-02,Average Hourly Earnings (MoM)  (May),Average Hourly Earnings (MoM),high,labor,0.3%,0.4%,-0.10000000000000003,1,-0.10000000000000003,-0.7071067811865477
+2023-06-02,Average Hourly Earnings (YoY) (YoY)  (May),Average Hourly Earnings (YoY) (YoY),medium,labor,4.3%,4.3%,0.0,1,0.0,0.3227486121839507
+2023-06-02,Nonfarm Payrolls  (May),Nonfarm Payrolls,high,labor,339K,180K,159000.0,1,159000.0,0.39649183101434005
+2023-06-05,Factory Orders (MoM)  (Apr),Factory Orders (MoM),medium,growth,0.4%,0.8%,-0.4,1,-0.4,-0.13483997249264856
+2023-06-05,ISM Non-Manufacturing PMI  (May),ISM Non-Manufacturing PMI,high,growth,50.3,52.2,-1.9000000000000057,1,-1.9000000000000057,-0.32156881123367276
+2023-06-08,Initial Jobless Claims,Initial Jobless Claims,high,labor,261K,235K,26000.0,-1,-26000.0,-2.180241976922724
+2023-06-08,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,757K","1,800K",-43000.0,-1,43000.0,0.9875262116789136
+2023-06-13,Core CPI (MoM)  (May),Core CPI (MoM),high,inflation,0.4%,0.4%,0.0,1,0.0,-0.4472135954999579
+2023-06-13,CPI (YoY)  (May),CPI (YoY),high,inflation,4.0%,4.1%,-0.09999999999999964,1,-0.09999999999999964,-0.5393598899705915
+2023-06-13,CPI (MoM)  (May),CPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.0954451150103324
+2023-06-13,Core CPI (YoY)  (May),Core CPI (YoY),medium,inflation,5.3%,5.3%,0.0,1,0.0,-0.447213595499958
+2023-06-14,PPI (MoM)  (May),PPI (MoM),high,inflation,-0.3%,-0.1%,-0.19999999999999998,1,-0.19999999999999998,0.1140531897024404
+2023-06-14,Core PPI (MoM)  (May),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.447213595499958
+2023-06-15,Philadelphia Fed Manufacturing Index  (Jun),Philadelphia Fed Manufacturing Index,high,growth,-13.7,-13.5,-0.1999999999999993,1,-0.1999999999999993,0.4511633488138926
+2023-06-15,Core Retail Sales (MoM)  (May),Core Retail Sales (MoM),high,growth,0.1%,0.1%,0.0,1,0.0,-0.06960762941429856
+2023-06-15,Import Price Index (MoM)  (May),Import Price Index (MoM),medium,inflation,-0.6%,-0.6%,0.0,1,0.0,-0.30151134457776363
+2023-06-15,Initial Jobless Claims,Initial Jobless Claims,high,labor,262K,250K,12000.0,-1,-12000.0,-1.0051878093692228
+2023-06-15,Export Price Index (MoM)  (May),Export Price Index (MoM),medium,inflation,-1.9%,0.0%,-1.9,1,-1.9,-1.4713238961869126
+2023-06-15,Industrial Production (MoM)  (May),Industrial Production (MoM),medium,growth,-0.2%,0.1%,-0.30000000000000004,1,-0.30000000000000004,-0.4
+2023-06-15,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,775K","1,761K",14000.0,-1,-14000.0,-0.43972180012746664
+2023-06-15,NY Empire State Manufacturing Index  (Jun),NY Empire State Manufacturing Index,medium,growth,6.60,-16.00,22.6,1,22.6,1.1332431533017946
+2023-06-15,Retail Sales (MoM)  (May),Retail Sales (MoM),high,growth,0.3%,-0.1%,0.4,1,0.4,0.6143190654944868
+2023-06-16,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,63.9,60.0,3.8999999999999986,1,3.8999999999999986,1.4823893774008776
+2023-06-20,Building Permits  (May),Building Permits,medium,growth,1.491M,1.425M,66000.0,1,66000.0,0.7072019092239213
+2023-06-20,Housing Starts  (May),Housing Starts,medium,growth,1.631M,1.400M,231000.0,1,231000.0,2.9205066624516953
+2023-06-22,Existing Home Sales  (May),Existing Home Sales,high,growth,4.30M,4.25M,50000.0,1,50000.0,-0.020312159070015004
+2023-06-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,264K,260K,4000.0,-1,-4000.0,-0.4321242419628055
+2023-06-22,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,759K","1,782K",-23000.0,-1,23000.0,0.4868268651823686
+2023-06-27,Building Permits  (May),Building Permits,medium,growth,1.496M,1.491M,5000.0,1,5000.0,-0.22305963551395785
+2023-06-27,Durable Goods Orders (MoM)  (May),Durable Goods Orders (MoM),high,growth,1.7%,-1.0%,2.7,1,2.7,0.7707775610046719
+2023-06-27,New Home Sales  (May),New Home Sales,high,growth,763K,675K,88000.0,1,88000.0,2.283483705019969
+2023-06-27,Core Durable Goods Orders (MoM)  (May),Core Durable Goods Orders (MoM),medium,growth,0.6%,-0.1%,0.7,1,0.7,1.4279918904394515
+2023-06-27,CB Consumer Confidence  (Jun),CB Consumer Confidence,high,growth,109.7,104.0,5.700000000000003,1,5.700000000000003,1.653839269783389
+2023-06-29,GDP Price Index (QoQ)  (Q1),GDP Price Index (QoQ),medium,growth,4.1%,4.2%,-0.10000000000000053,1,-0.10000000000000053,-1.8973665961010302
+2023-06-29,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,742K","1,765K",-23000.0,-1,23000.0,0.47506164191440003
+2023-06-29,GDP (QoQ)  (Q1),GDP (QoQ),high,growth,2.0%,1.4%,0.6000000000000001,1,0.6000000000000001,1.5670371345842193
+2023-06-29,Core PCE Prices  (Q1),Core PCE Prices,medium,inflation,4.90%,5.00%,-0.09999999999999964,1,-0.09999999999999964,-1.321156518151631
+2023-06-29,Initial Jobless Claims,Initial Jobless Claims,high,labor,239K,266K,-27000.0,-1,27000.0,1.6749495560690573
+2023-06-30,Core PCE Price Index (YoY)  (May),Core PCE Price Index (YoY),high,inflation,4.6%,4.7%,-0.10000000000000053,1,-0.10000000000000053,-1.0690449676496987
+2023-06-30,Chicago PMI  (Jun),Chicago PMI,high,growth,41.5,44.0,-2.5,1,-2.5,-0.44420641673874506
+2023-06-30,PCE Price index (YoY)  (May),PCE Price index (YoY),medium,inflation,3.8%,4.6%,-0.7999999999999998,1,-0.7999999999999998,-1.8834270087522096
+2023-06-30,Core PCE Price Index (MoM)  (May),Core PCE Price Index (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.35082320772281167
+2023-06-30,PCE price index (MoM)  (May),PCE price index (MoM),medium,inflation,0.1%,0.5%,-0.4,1,-0.4,-2.4542879643115856
+2023-06-30,Michigan Consumer Sentiment  (Jun),Michigan Consumer Sentiment,medium,growth,64.4,63.9,0.5000000000000071,1,0.5000000000000071,0.07749018469374319
+2023-07-03,ISM Manufacturing Prices  (Jun),ISM Manufacturing Prices,high,growth,41.8,44.0,-2.200000000000003,1,-2.200000000000003,-0.4666728031015303
+2023-07-03,ISM Manufacturing PMI  (Jun),ISM Manufacturing PMI,high,growth,46.0,47.2,-1.2000000000000028,1,-1.2000000000000028,-1.6782927833565466
+2023-07-03,ISM Manufacturing Employment  (Jun),ISM Manufacturing Employment,medium,growth,48.1,50.8,-2.6999999999999957,1,-2.6999999999999957,-1.5854053792419853
+2023-07-05,Factory Orders (MoM)  (May),Factory Orders (MoM),medium,growth,0.3%,0.8%,-0.5,1,-0.5,-0.3761773969316396
+2023-07-06,ISM Non-Manufacturing Prices  (Jun),ISM Non-Manufacturing Prices,high,growth,54.1,53.3,0.8000000000000043,1,0.8000000000000043,1.2071199286845025
+2023-07-06,ISM Non-Manufacturing PMI  (Jun),ISM Non-Manufacturing PMI,high,growth,53.9,51.0,2.8999999999999986,1,2.8999999999999986,1.0586717362912659
+2023-07-06,ISM Non-Manufacturing Employment  (Jun),ISM Non-Manufacturing Employment,medium,growth,53.1,49.9,3.200000000000003,1,3.200000000000003,86.02519010925616
+2023-07-06,JOLTS Job Openings  (May),JOLTS Job Openings,high,labor,9.824M,9.935M,-111000.0,1,-111000.0,-0.6986754191474914
+2023-07-06,ADP Nonfarm Employment Change  (Jun),ADP Nonfarm Employment Change,high,labor,497K,228K,269000.0,1,269000.0,2.535453729455779
+2023-07-06,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,720K","1,745K",-25000.0,-1,25000.0,0.5152472911451349
+2023-07-06,Initial Jobless Claims,Initial Jobless Claims,high,labor,248K,245K,3000.0,-1,-3000.0,-0.4053571972217544
+2023-07-07,Unemployment Rate  (Jun),Unemployment Rate,high,labor,3.6%,3.6%,0.0,-1,-0.0,-0.25318484177091666
+2023-07-07,Average Hourly Earnings (YoY) (YoY)  (Jun),Average Hourly Earnings (YoY) (YoY),medium,labor,4.4%,4.2%,0.20000000000000018,1,0.20000000000000018,1.3516906706687482
+2023-07-07,U6 Unemployment Rate  (Jun),U6 Unemployment Rate,medium,labor,6.9%,6.6%,0.3000000000000007,-1,-0.3000000000000007,-2.999999999999991
+2023-07-07,Average Hourly Earnings (MoM)  (Jun),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.9203579866168446
+2023-07-07,Private Nonfarm Payrolls  (Jun),Private Nonfarm Payrolls,medium,labor,149K,200K,-51000.0,1,-51000.0,-1.4401939670997905
+2023-07-07,Nonfarm Payrolls  (Jun),Nonfarm Payrolls,high,labor,209K,225K,-16000.0,1,-16000.0,-1.0822529265289766
+2023-07-12,Core CPI (MoM)  (Jun),Core CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-2.8577380332470415
+2023-07-12,Core CPI (YoY)  (Jun),Core CPI (YoY),medium,inflation,4.8%,5.0%,-0.20000000000000018,1,-0.20000000000000018,-5.307227776030241
+2023-07-12,CPI (MoM)  (Jun),CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.9128709291752762
+2023-07-12,CPI (YoY)  (Jun),CPI (YoY),high,inflation,3.0%,3.1%,-0.10000000000000009,1,-0.10000000000000009,-0.48795003647426793
+2023-07-13,Initial Jobless Claims,Initial Jobless Claims,high,labor,237K,250K,-13000.0,-1,13000.0,0.6679401201882361
+2023-07-13,PPI (MoM)  (Jun),PPI (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,0.424476359978009
+2023-07-13,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,729K","1,723K",6000.0,-1,-6000.0,-0.30070854866403446
+2023-07-13,Core PPI (MoM)  (Jun),Core PPI (MoM),medium,inflation,0.1%,0.2%,-0.1,1,-0.1,5.665583147960492e-17
+2023-07-14,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,72.6,65.5,7.099999999999994,1,7.099999999999994,2.53229269705941
+2023-07-14,Export Price Index (MoM)  (Jun),Export Price Index (MoM),medium,inflation,-0.9%,-0.2%,-0.7,1,-0.7,-0.17404957060942522
+2023-07-14,Import Price Index (MoM)  (Jun),Import Price Index (MoM),medium,inflation,-0.2%,-0.1%,-0.1,1,-0.1,-0.445269783028019
+2023-07-17,NY Empire State Manufacturing Index  (Jul),NY Empire State Manufacturing Index,medium,growth,1.10,-4.30,5.4,1,5.4,0.25092542594326483
+2023-07-18,Industrial Production (YoY)  (Jun),Industrial Production (YoY),medium,growth,-0.43%,1.10%,-1.53,1,-1.53,-0.2419767637772258
+2023-07-18,Core Retail Sales (MoM)  (Jun),Core Retail Sales (MoM),high,growth,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.19446111706564928
+2023-07-18,Retail Sales (MoM)  (Jun),Retail Sales (MoM),high,growth,0.2%,0.5%,-0.3,1,-0.3,-0.5010030100351264
+2023-07-18,Industrial Production (MoM)  (Jun),Industrial Production (MoM),medium,growth,-0.5%,0.0%,-0.5,1,-0.5,-0.806559132617443
+2023-07-19,Building Permits  (Jun),Building Permits,medium,growth,1.440M,1.490M,-50000.0,1,-50000.0,-1.0465228622522513
+2023-07-19,Housing Starts  (Jun),Housing Starts,medium,growth,1.434M,1.480M,-46000.0,1,-46000.0,-1.0225322716626988
+2023-07-20,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,754K","1,729K",25000.0,-1,-25000.0,-0.796401481202122
+2023-07-20,Philadelphia Fed Manufacturing Index  (Jul),Philadelphia Fed Manufacturing Index,high,growth,-13.5,-10.0,-3.5,1,-3.5,0.07345824571912377
+2023-07-20,Initial Jobless Claims,Initial Jobless Claims,high,labor,228K,242K,-14000.0,-1,14000.0,0.7182518171987567
+2023-07-20,Philly Fed Employment  (Jul),Philly Fed Employment,medium,growth,-1.0,-4.5,3.5,1,3.5,0.6420818711718927
+2023-07-20,Existing Home Sales  (Jun),Existing Home Sales,high,growth,4.16M,4.20M,-40000.0,1,-40000.0,-0.5298698599388023
+2023-07-25,CB Consumer Confidence  (Jul),CB Consumer Confidence,high,growth,117.0,111.8,5.200000000000003,1,5.200000000000003,1.1152384095241497
+2023-07-26,Building Permits  (Jun),Building Permits,medium,growth,1.441M,1.440M,1000.0,1,1000.0,-0.17790626048684421
+2023-07-26,New Home Sales (MoM)  (Jun),New Home Sales (MoM),medium,growth,-2.5%,-0.7%,-1.8,1,-1.8,-1.7719747869526208
+2023-07-26,New Home Sales  (Jun),New Home Sales,high,growth,697K,725K,-28000.0,1,-28000.0,-1.6525553680120668
+2023-07-27,Core Durable Goods Orders (MoM)  (Jun),Core Durable Goods Orders (MoM),medium,growth,0.6%,0.0%,0.6,1,0.6,0.8669104580816224
+2023-07-27,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,2.2%,3.0%,-0.7999999999999998,1,-0.7999999999999998,-5.077963596336058
+2023-07-27,Initial Jobless Claims,Initial Jobless Claims,high,labor,221K,235K,-14000.0,-1,14000.0,0.6997847382099533
+2023-07-27,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,2.4%,1.8%,0.5999999999999999,1,0.5999999999999999,1.1875088098473976
+2023-07-27,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,690K","1,750K",-60000.0,-1,60000.0,1.4844906210358508
+2023-07-27,Durable Goods Orders (MoM)  (Jun),Durable Goods Orders (MoM),high,growth,4.7%,1.0%,3.7,1,3.7,1.1919326952913134
+2023-07-27,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,3.80%,4.00%,-0.20000000000000018,1,-0.20000000000000018,-1.5811388300841915
+2023-07-28,PCE Price index (YoY)  (Jun),PCE Price index (YoY),medium,inflation,3.0%,3.1%,-0.10000000000000009,1,-0.10000000000000009,-6.42892432782356e-16
+2023-07-28,Core PCE Price Index (MoM)  (Jun),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.32274861218395134
+2023-07-28,Core PCE Price Index (YoY)  (Jun),Core PCE Price Index (YoY),high,inflation,4.1%,4.2%,-0.10000000000000053,1,-0.10000000000000053,-0.8951435925492921
+2023-07-28,PCE price index (MoM)  (Jun),PCE price index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.761386987626881
+2023-07-28,Michigan Consumer Sentiment  (Jul),Michigan Consumer Sentiment,medium,growth,71.6,72.6,-1.0,1,-1.0,-0.5717553339404963
+2023-07-31,Chicago PMI  (Jul),Chicago PMI,high,growth,42.8,43.0,-0.20000000000000284,1,-0.20000000000000284,0.1962638079171951
+2023-08-01,ISM Manufacturing Employment  (Jul),ISM Manufacturing Employment,medium,growth,44.4,48.0,-3.6000000000000014,1,-3.6000000000000014,-1.5149868240598363
+2023-08-01,JOLTS Job Openings  (Jun),JOLTS Job Openings,high,labor,9.582M,9.610M,-28000.0,1,-28000.0,-0.4358447353953064
+2023-08-01,ISM Manufacturing Prices  (Jul),ISM Manufacturing Prices,high,growth,42.6,42.8,-0.19999999999999574,1,-0.19999999999999574,-0.04412577407334107
+2023-08-01,ISM Manufacturing PMI  (Jul),ISM Manufacturing PMI,high,growth,46.4,46.8,-0.3999999999999986,1,-0.3999999999999986,0.09954479382936465
+2023-08-02,ADP Nonfarm Employment Change  (Jul),ADP Nonfarm Employment Change,high,labor,324K,189K,135000.0,1,135000.0,0.5078427796600081
+2023-08-03,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,1.6%,2.6%,-1.0,1,-1.0,-0.6059330092637976
+2023-08-03,ISM Non-Manufacturing PMI  (Jul),ISM Non-Manufacturing PMI,high,growth,52.7,53.0,-0.29999999999999716,1,-0.29999999999999716,0.004046317584386819
+2023-08-03,ISM Non-Manufacturing Employment  (Jul),ISM Non-Manufacturing Employment,medium,growth,50.7,51.1,-0.3999999999999986,1,-0.3999999999999986,0.050326503856411096
+2023-08-03,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,700K","1,700K",0.0,-1,-0.0,-0.15642612419347562
+2023-08-03,ISM Non-Manufacturing Prices  (Jul),ISM Non-Manufacturing Prices,high,growth,56.8,52.1,4.699999999999996,1,4.699999999999996,2.3110016176587096
+2023-08-03,Initial Jobless Claims,Initial Jobless Claims,high,labor,227K,227K,0.0,-1,-0.0,-0.276270754527973
+2023-08-03,Factory Orders (MoM)  (Jun),Factory Orders (MoM),medium,growth,2.3%,2.2%,0.09999999999999964,1,0.09999999999999964,1.2796851116436432
+2023-08-04,Nonfarm Payrolls  (Jul),Nonfarm Payrolls,high,labor,187K,200K,-13000.0,1,-13000.0,-0.9025641344907034
+2023-08-04,Average Hourly Earnings (MoM)  (Jul),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,0.790569415042095
+2023-08-04,Private Nonfarm Payrolls  (Jul),Private Nonfarm Payrolls,medium,labor,172K,179K,-7000.0,1,-7000.0,-0.7257349614387059
+2023-08-04,Unemployment Rate  (Jul),Unemployment Rate,high,labor,3.5%,3.6%,-0.10000000000000009,-1,0.10000000000000009,0.3152441624956403
+2023-08-04,U6 Unemployment Rate  (Jul),U6 Unemployment Rate,medium,labor,6.7%,6.8%,-0.09999999999999964,-1,0.09999999999999964,1.0246950765959557
+2023-08-04,Average Hourly Earnings (YoY) (YoY)  (Jul),Average Hourly Earnings (YoY) (YoY),medium,labor,4.4%,4.2%,0.20000000000000018,1,0.20000000000000018,1.1351812029964037
+2023-08-10,Initial Jobless Claims,Initial Jobless Claims,high,labor,248K,230K,18000.0,-1,-18000.0,-1.524011110234573
+2023-08-10,CPI (YoY)  (Jul),CPI (YoY),high,inflation,3.2%,3.3%,-0.09999999999999964,1,-0.09999999999999964,-0.44908871313906956
+2023-08-10,CPI (MoM)  (Jul),CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,1.0690449676496978
+2023-08-10,Core CPI (MoM)  (Jul),Core CPI (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,0.0
+2023-08-10,Core CPI (YoY)  (Jul),Core CPI (YoY),medium,inflation,4.7%,4.8%,-0.09999999999999964,1,-0.09999999999999964,-0.9526610232449291
+2023-08-10,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,684K","1,710K",-26000.0,-1,26000.0,0.5352480134179894
+2023-08-11,PPI (MoM)  (Jul),PPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,1.0795040773287994
+2023-08-11,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,71.2,71.0,0.20000000000000284,1,0.20000000000000284,-0.15888491826785295
+2023-08-11,Core PPI (MoM)  (Jul),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.8944271909999156
+2023-08-15,Retail Sales (MoM)  (Jul),Retail Sales (MoM),high,growth,0.7%,0.4%,0.29999999999999993,1,0.29999999999999993,0.5066739868946861
+2023-08-15,NY Empire State Manufacturing Index  (Aug),NY Empire State Manufacturing Index,medium,growth,-19.00,-1.00,-18.0,1,-18.0,-0.783846394115336
+2023-08-15,Export Price Index (MoM)  (Jul),Export Price Index (MoM),medium,inflation,0.7%,0.2%,0.49999999999999994,1,0.49999999999999994,0.890239849021174
+2023-08-15,Import Price Index (MoM)  (Jul),Import Price Index (MoM),medium,inflation,0.4%,0.2%,0.2,1,0.2,0.12848702196719927
+2023-08-15,Core Retail Sales (MoM)  (Jul),Core Retail Sales (MoM),high,growth,1.0%,-0.3%,1.3,1,1.3,1.7997864286238716
+2023-08-16,Housing Starts (MoM)  (Jul),Housing Starts (MoM),medium,growth,3.9%,2.7%,1.1999999999999997,1,1.1999999999999997,-0.04372881988260284
+2023-08-16,Industrial Production (MoM)  (Jul),Industrial Production (MoM),medium,growth,1.0%,0.3%,0.7,1,0.7,2.0243717601898514
+2023-08-16,Building Permits  (Jul),Building Permits,medium,growth,1.442M,1.463M,-21000.0,1,-21000.0,-0.5203226769047156
+2023-08-16,Housing Starts  (Jul),Housing Starts,medium,growth,1.452M,1.448M,4000.0,1,4000.0,-0.4006245910807543
+2023-08-16,Industrial Production (YoY)  (Jul),Industrial Production (YoY),medium,growth,-0.23%,-0.10%,-0.13,1,-0.13,0.5044055671138665
+2023-08-17,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,716K","1,700K",16000.0,-1,-16000.0,-0.6017796001380663
+2023-08-17,Philadelphia Fed Manufacturing Index  (Aug),Philadelphia Fed Manufacturing Index,high,growth,12.0,-10.0,22.0,1,22.0,2.9308348230891776
+2023-08-17,Initial Jobless Claims,Initial Jobless Claims,high,labor,239K,240K,-1000.0,-1,1000.0,-0.15135759551957478
+2023-08-17,Philly Fed Employment  (Aug),Philly Fed Employment,medium,growth,-6.0,-0.7,-5.3,1,-5.3,-2.0272152115553235
+2023-08-22,Existing Home Sales  (Jul),Existing Home Sales,high,growth,4.07M,4.15M,-80000.0,1,-80000.0,-0.728948087076945
+2023-08-23,New Home Sales  (Jul),New Home Sales,high,growth,714K,705K,9000.0,1,9000.0,-0.37930772549715985
+2023-08-23,Building Permits  (Jul),Building Permits,medium,growth,1.443M,1.442M,1000.0,1,1000.0,-0.13505727302422796
+2023-08-23,New Home Sales (MoM)  (Jul),New Home Sales (MoM),medium,growth,4.4%,0.2%,4.2,1,4.2,0.11691154269758826
+2023-08-24,Core Durable Goods Orders (MoM)  (Jul),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.2%,0.3,1,0.3,0.0
+2023-08-24,Initial Jobless Claims,Initial Jobless Claims,high,labor,230K,240K,-10000.0,-1,10000.0,0.4744920462120485
+2023-08-24,Durable Goods Orders (MoM)  (Jul),Durable Goods Orders (MoM),high,growth,-5.2%,-4.0%,-1.2000000000000002,1,-1.2000000000000002,-1.4729209883282102
+2023-08-24,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,702K","1,708K",-6000.0,-1,6000.0,0.006568817428035003
+2023-08-25,Michigan Consumer Sentiment  (Aug),Michigan Consumer Sentiment,medium,growth,69.5,71.2,-1.7000000000000028,1,-1.7000000000000028,-0.7888106377466166
+2023-08-29,JOLTS Job Openings  (Jul),JOLTS Job Openings,high,labor,8.827M,9.465M,-638000.0,1,-638000.0,-1.9281213211545616
+2023-08-29,CB Consumer Confidence  (Aug),CB Consumer Confidence,high,growth,106.1,116.0,-9.900000000000006,1,-9.900000000000006,-2.4906985724532267
+2023-08-30,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,3.70%,3.80%,-0.09999999999999964,1,-0.09999999999999964,-0.7590721152765881
+2023-08-30,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,2.1%,2.4%,-0.2999999999999998,1,-0.2999999999999998,-0.7031308406225806
+2023-08-30,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,2.0%,2.2%,-0.20000000000000018,1,-0.20000000000000018,-0.5389318178609668
+2023-08-30,ADP Nonfarm Employment Change  (Aug),ADP Nonfarm Employment Change,high,labor,177K,195K,-18000.0,1,-18000.0,-0.9019868290670109
+2023-08-31,PCE Price index (YoY)  (Jul),PCE Price index (YoY),medium,inflation,3.3%,3.3%,0.0,1,0.0,0.1992047682223985
+2023-08-31,Core PCE Price Index (YoY)  (Jul),Core PCE Price Index (YoY),high,inflation,4.2%,4.2%,0.0,1,0.0,-0.2364331218717289
+2023-08-31,PCE price index (MoM)  (Jul),PCE price index (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.6818291876725634
+2023-08-31,Chicago PMI  (Aug),Chicago PMI,high,growth,48.7,44.1,4.600000000000001,1,4.600000000000001,1.5551322671988446
+2023-08-31,Initial Jobless Claims,Initial Jobless Claims,high,labor,228K,235K,-7000.0,-1,7000.0,0.25572982211477296
+2023-08-31,Core PCE Price Index (MoM)  (Jul),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.3003757045930552
+2023-08-31,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,725K","1,703K",22000.0,-1,-22000.0,-0.7639869110094198
+2023-09-01,Average Hourly Earnings (MoM)  (Aug),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.9406341620035443
+2023-09-01,Unemployment Rate  (Aug),Unemployment Rate,high,labor,3.8%,3.5%,0.2999999999999998,-1,-0.2999999999999998,-2.070627924084863
+2023-09-01,U6 Unemployment Rate  (Aug),U6 Unemployment Rate,medium,labor,7.1%,6.8%,0.2999999999999998,-1,-0.2999999999999998,-1.5537971921347062
+2023-09-01,Average Hourly Earnings (YoY) (YoY)  (Aug),Average Hourly Earnings (YoY) (YoY),medium,labor,4.3%,4.4%,-0.10000000000000053,1,-0.10000000000000053,-0.5000000000000027
+2023-09-01,Nonfarm Payrolls  (Aug),Nonfarm Payrolls,high,labor,187K,170K,17000.0,1,17000.0,-0.5534537629561557
+2023-09-01,ISM Manufacturing Employment  (Aug),ISM Manufacturing Employment,medium,growth,48.5,44.2,4.299999999999997,1,4.299999999999997,1.3879185395223228
+2023-09-01,Private Nonfarm Payrolls  (Aug),Private Nonfarm Payrolls,medium,labor,179K,150K,29000.0,1,29000.0,-0.2899047156855031
+2023-09-01,ISM Manufacturing Prices  (Aug),ISM Manufacturing Prices,high,growth,48.4,43.9,4.5,1,4.5,0.9381983241191758
+2023-09-01,ISM Manufacturing PMI  (Aug),ISM Manufacturing PMI,high,growth,47.6,47.0,0.6000000000000014,1,0.6000000000000014,1.9742662618621776
+2023-09-05,Factory Orders (MoM)  (Jul),Factory Orders (MoM),medium,growth,-2.1%,-2.5%,0.3999999999999999,1,0.3999999999999999,1.876904237495516
+2023-09-06,ISM Non-Manufacturing PMI  (Aug),ISM Non-Manufacturing PMI,high,growth,54.5,52.5,2.0,1,2.0,0.7074774863618957
+2023-09-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,679K","1,715K",-36000.0,-1,36000.0,0.8592861639695015
+2023-09-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,216K,234K,-18000.0,-1,18000.0,1.034077766508902
+2023-09-07,Unit Labor Costs (QoQ)  (Q2),Unit Labor Costs (QoQ),medium,inflation,2.2%,1.6%,0.6000000000000001,1,0.6000000000000001,0.5615911461059686
+2023-09-13,Core CPI (MoM)  (Aug),Core CPI (MoM),high,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,1.8708286933869707
+2023-09-13,CPI (YoY)  (Aug),CPI (YoY),high,inflation,3.7%,3.6%,0.10000000000000009,1,0.10000000000000009,1.2549900398011127
+2023-09-13,Core CPI (YoY)  (Aug),Core CPI (YoY),medium,inflation,4.3%,4.3%,0.0,1,0.0,0.28203803740888356
+2023-09-13,CPI (MoM)  (Aug),CPI (MoM),high,inflation,0.6%,0.6%,0.0,1,0.0,0.9354143466934853
+2023-09-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,688K","1,695K",-7000.0,-1,7000.0,0.032439963831234764
+2023-09-14,Core Retail Sales (MoM)  (Aug),Core Retail Sales (MoM),high,growth,0.6%,0.4%,0.19999999999999996,1,0.19999999999999996,0.015750752116370708
+2023-09-14,Retail Sales (MoM)  (Aug),Retail Sales (MoM),high,growth,0.6%,0.2%,0.39999999999999997,1,0.39999999999999997,0.6411025862496839
+2023-09-14,PPI (MoM)  (Aug),PPI (MoM),high,inflation,0.7%,0.4%,0.29999999999999993,1,0.29999999999999993,1.6292365588538338
+2023-09-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,220K,225K,-5000.0,-1,5000.0,0.08093552471364694
+2023-09-14,Core PPI (MoM)  (Aug),Core PPI (MoM),medium,inflation,0.2%,0.2%,0.0,1,0.0,0.34283715293537814
+2023-09-15,NY Empire State Manufacturing Index  (Sep),NY Empire State Manufacturing Index,medium,growth,1.90,-10.00,11.9,1,11.9,0.6365403562463163
+2023-09-15,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,67.7,69.1,-1.3999999999999915,1,-1.3999999999999915,-0.64830508474576
+2023-09-15,Export Price Index (MoM)  (Aug),Export Price Index (MoM),medium,inflation,1.3%,0.4%,0.9,1,0.9,1.1556268053278904
+2023-09-15,Industrial Production (MoM)  (Aug),Industrial Production (MoM),medium,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,0.7324234715582056
+2023-09-15,Import Price Index (MoM)  (Aug),Import Price Index (MoM),medium,inflation,0.5%,0.3%,0.2,1,0.2,0.12128819880267097
+2023-09-19,Housing Starts  (Aug),Housing Starts,medium,growth,1.283M,1.440M,-157000.0,1,-157000.0,-2.036591927399416
+2023-09-19,Building Permits  (Aug),Building Permits,medium,growth,1.543M,1.440M,103000.0,1,103000.0,1.6103753220166728
+2023-09-21,Philadelphia Fed Manufacturing Index  (Sep),Philadelphia Fed Manufacturing Index,high,growth,-13.5,-0.7,-12.8,1,-12.8,-0.9651724618945364
+2023-09-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,201K,225K,-24000.0,-1,24000.0,1.4491279446150307
+2023-09-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,662K","1,695K",-33000.0,-1,33000.0,0.7652025985765033
+2023-09-21,Existing Home Sales  (Aug),Existing Home Sales,high,growth,4.04M,4.10M,-59999.999999999534,1,-59999.999999999534,-0.5372802725991326
+2023-09-26,Building Permits  (Aug),Building Permits,medium,growth,1.541M,1.543M,-2000.0,1,-2000.0,-0.2753662299305772
+2023-09-26,New Home Sales  (Aug),New Home Sales,high,growth,675K,700K,-25000.0,1,-25000.0,-1.2401169397830158
+2023-09-26,CB Consumer Confidence  (Sep),CB Consumer Confidence,high,growth,103.0,105.5,-2.5,1,-2.5,-0.3857227813192187
+2023-09-27,Durable Goods Orders (MoM)  (Aug),Durable Goods Orders (MoM),high,growth,0.2%,-0.5%,0.7,1,0.7,-0.30927344645645394
+2023-09-27,Core Durable Goods Orders (MoM)  (Aug),Core Durable Goods Orders (MoM),medium,growth,0.4%,0.1%,0.30000000000000004,1,0.30000000000000004,1.5312120581683366e-16
+2023-09-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,204K,215K,-11000.0,-1,11000.0,0.4675689450153577
+2023-09-28,GDP Price Index (QoQ)  (Q2),GDP Price Index (QoQ),medium,growth,1.7%,2.0%,-0.30000000000000004,1,-0.30000000000000004,-0.7649686210234001
+2023-09-28,GDP (QoQ)  (Q2),GDP (QoQ),high,growth,2.1%,2.1%,0.0,1,0.0,-0.04936928098820646
+2023-09-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,670K","1,675K",-5000.0,-1,5000.0,-0.044786769098125255
+2023-09-28,Core PCE Prices  (Q2),Core PCE Prices,medium,inflation,3.70%,3.70%,0.0,1,0.0,-0.18791993333675822
+2023-09-29,Chicago PMI  (Sep),Chicago PMI,high,growth,44.1,47.6,-3.5,1,-3.5,-0.8855970173126071
+2023-09-29,PCE price index (MoM)  (Aug),PCE price index (MoM),medium,inflation,0.4%,0.5%,-0.09999999999999998,1,-0.09999999999999998,1.7308642421063434e-16
+2023-09-29,PCE Price index (YoY)  (Aug),PCE Price index (YoY),medium,inflation,3.5%,3.5%,0.0,1,0.0,0.18641092980035956
+2023-09-29,Core PCE Price Index (YoY)  (Aug),Core PCE Price Index (YoY),high,inflation,3.9%,3.9%,0.0,1,0.0,-0.2225495492846299
+2023-09-29,Michigan Consumer Sentiment  (Sep),Michigan Consumer Sentiment,medium,growth,68.1,67.7,0.3999999999999915,1,0.3999999999999915,-3.1844052172543042e-15
+2023-09-29,Core PCE Price Index (MoM)  (Aug),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.4101901870444156
+2023-10-02,ISM Manufacturing PMI  (Sep),ISM Manufacturing PMI,high,growth,49.0,47.7,1.2999999999999972,1,1.2999999999999972,2.685183459320823
+2023-10-02,ISM Manufacturing Employment  (Sep),ISM Manufacturing Employment,medium,growth,51.2,48.3,2.9000000000000057,1,2.9000000000000057,0.7204607129554348
+2023-10-02,ISM Manufacturing Prices  (Sep),ISM Manufacturing Prices,high,growth,43.8,48.6,-4.800000000000004,1,-4.800000000000004,-1.120329646368702
+2023-10-03,JOLTS Job Openings  (Aug),JOLTS Job Openings,high,labor,9.610M,8.800M,810000.0,1,810000.0,1.6727830252598002
+2023-10-04,ADP Nonfarm Employment Change  (Sep),ADP Nonfarm Employment Change,high,labor,89K,153K,-64000.0,1,-64000.0,-1.236191518777787
+2023-10-04,ISM Non-Manufacturing PMI  (Sep),ISM Non-Manufacturing PMI,high,growth,53.6,53.6,0.0,1,0.0,0.01761869057450717
+2023-10-04,Factory Orders (MoM)  (Aug),Factory Orders (MoM),medium,growth,1.2%,0.2%,1.0,1,1.0,2.8870149641712213
+2023-10-05,Initial Jobless Claims,Initial Jobless Claims,high,labor,207K,210K,-3000.0,-1,3000.0,-0.11417228629383155
+2023-10-05,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,664K","1,675K",-11000.0,-1,11000.0,0.12824669668579286
+2023-10-06,Average Hourly Earnings (MoM)  (Sep),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.8366600265340752
+2023-10-06,Private Nonfarm Payrolls  (Sep),Private Nonfarm Payrolls,medium,labor,263K,160K,103000.0,1,103000.0,0.5370931460627035
+2023-10-06,Unemployment Rate  (Sep),Unemployment Rate,high,labor,3.8%,3.7%,0.09999999999999964,-1,-0.09999999999999964,-0.5654592864533122
+2023-10-06,Nonfarm Payrolls  (Sep),Nonfarm Payrolls,high,labor,336K,170K,166000.0,1,166000.0,0.8019909718692102
+2023-10-06,Average Hourly Earnings (YoY) (YoY)  (Sep),Average Hourly Earnings (YoY) (YoY),medium,labor,4.2%,4.3%,-0.09999999999999964,1,-0.09999999999999964,-0.47072342953422236
+2023-10-11,PPI (MoM)  (Sep),PPI (MoM),high,inflation,0.5%,0.3%,0.2,1,0.2,1.0217984169912673
+2023-10-11,Core PPI (MoM)  (Sep),Core PPI (MoM),medium,inflation,0.3%,0.2%,0.09999999999999998,1,0.09999999999999998,0.8084520834544431
+2023-10-12,Initial Jobless Claims,Initial Jobless Claims,high,labor,209K,210K,-1000.0,-1,1000.0,-0.2582437734737178
+2023-10-12,Core CPI (YoY)  (Sep),Core CPI (YoY),medium,inflation,4.1%,4.1%,0.0,1,0.0,0.26666666666666705
+2023-10-12,Core CPI (MoM)  (Sep),Core CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.18490006540840973
+2023-10-12,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,702K","1,680K",22000.0,-1,-22000.0,-0.8341325346745986
+2023-10-12,CPI (MoM)  (Sep),CPI (MoM),high,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,2.740640638812596
+2023-10-12,CPI (YoY)  (Sep),CPI (YoY),high,inflation,3.7%,3.6%,0.10000000000000009,1,0.10000000000000009,1.0886621079036343
+2023-10-13,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,63.0,67.2,-4.200000000000003,1,-4.200000000000003,-1.6385598371895849
+2023-10-13,Export Price Index (MoM)  (Sep),Export Price Index (MoM),medium,inflation,0.7%,0.5%,0.19999999999999996,1,0.19999999999999996,0.39433754793082204
+2023-10-13,Import Price Index (MoM)  (Sep),Import Price Index (MoM),medium,inflation,0.1%,0.5%,-0.4,1,-0.4,-1.1284512752273292
+2023-10-16,NY Empire State Manufacturing Index  (Oct),NY Empire State Manufacturing Index,medium,growth,-4.60,-7.00,2.4000000000000004,1,2.4000000000000004,0.14395314856130387
+2023-10-17,Industrial Production (MoM)  (Sep),Industrial Production (MoM),medium,growth,0.3%,0.1%,0.19999999999999998,1,0.19999999999999998,0.4714045207910317
+2023-10-17,Retail Sales (MoM)  (Sep),Retail Sales (MoM),high,growth,0.7%,0.3%,0.39999999999999997,1,0.39999999999999997,0.5939138709164986
+2023-10-17,Core Retail Sales (MoM)  (Sep),Core Retail Sales (MoM),high,growth,0.6%,0.2%,0.39999999999999997,1,0.39999999999999997,0.28437506154239356
+2023-10-18,Housing Starts  (Sep),Housing Starts,medium,growth,1.358M,1.380M,-22000.0,1,-22000.0,-0.3603057978407885
+2023-10-18,Building Permits  (Sep),Building Permits,medium,growth,1.473M,1.455M,18000.0,1,18000.0,0.06925864222215117
+2023-10-19,Philadelphia Fed Manufacturing Index  (Oct),Philadelphia Fed Manufacturing Index,high,growth,-9.0,-6.4,-2.5999999999999996,1,-2.5999999999999996,-0.034474363925088874
+2023-10-19,Initial Jobless Claims,Initial Jobless Claims,high,labor,198K,212K,-14000.0,-1,14000.0,0.7019887242936471
+2023-10-19,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,734K","1,710K",24000.0,-1,-24000.0,-0.8755392856742957
+2023-10-19,Existing Home Sales  (Sep),Existing Home Sales,high,growth,3.96M,3.89M,70000.0,1,70000.0,0.36133836200640457
+2023-10-25,Building Permits  (Sep),Building Permits,medium,growth,1.471M,1.473M,-2000.0,1,-2000.0,-0.2794477890504748
+2023-10-25,New Home Sales  (Sep),New Home Sales,high,growth,759K,680K,79000.0,1,79000.0,1.5701382275661866
+2023-10-26,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,4.9%,4.3%,0.6000000000000005,1,0.6000000000000005,1.2195690775325072
+2023-10-26,Initial Jobless Claims,Initial Jobless Claims,high,labor,210K,208K,2000.0,-1,-2000.0,-0.49563307650969596
+2023-10-26,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.40%,2.50%,-0.10000000000000009,1,-0.10000000000000009,-0.7126966450997992
+2023-10-26,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,3.5%,2.5%,1.0,1,1.0,2.8663066168104496
+2023-10-26,Durable Goods Orders (MoM)  (Sep),Durable Goods Orders (MoM),high,growth,4.7%,1.7%,3.0,1,3.0,0.8707487295314706
+2023-10-26,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,790K","1,740K",50000.0,-1,-50000.0,-1.6197086829832767
+2023-10-26,Core Durable Goods Orders (MoM)  (Sep),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.2%,0.3,1,0.3,-1.6369345451893963e-16
+2023-10-27,Core PCE Price Index (YoY)  (Sep),Core PCE Price Index (YoY),high,inflation,3.7%,3.7%,0.0,1,0.0,-0.21081851067789084
+2023-10-27,PCE price index (MoM)  (Sep),PCE price index (MoM),medium,inflation,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,1.3333333333333335
+2023-10-27,Core PCE Price Index (MoM)  (Sep),Core PCE Price Index (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,-0.11973686801784988
+2023-10-27,Michigan Consumer Sentiment  (Oct),Michigan Consumer Sentiment,medium,growth,63.8,63.0,0.7999999999999972,1,0.7999999999999972,0.21950530388765177
+2023-10-27,PCE Price index (YoY)  (Sep),PCE Price index (YoY),medium,inflation,3.4%,3.4%,0.0,1,0.0,0.1757337558387014
+2023-10-31,Chicago PMI  (Oct),Chicago PMI,high,growth,44.0,45.0,-1.0,1,-1.0,-0.1262414467373304
+2023-10-31,CB Consumer Confidence  (Oct),CB Consumer Confidence,high,growth,102.6,100.0,2.5999999999999943,1,2.5999999999999943,0.600308357749946
+2023-11-01,ISM Manufacturing Prices  (Oct),ISM Manufacturing Prices,high,growth,45.1,45.0,0.10000000000000142,1,0.10000000000000142,0.027284003984920407
+2023-11-01,ISM Manufacturing PMI  (Oct),ISM Manufacturing PMI,high,growth,46.7,49.0,-2.299999999999997,1,-2.299999999999997,-2.7598021875050702
+2023-11-01,ISM Manufacturing Employment  (Oct),ISM Manufacturing Employment,medium,growth,46.8,50.3,-3.5,1,-3.5,-1.412736451768849
+2023-11-01,JOLTS Job Openings  (Sep),JOLTS Job Openings,high,labor,9.553M,9.250M,303000.0,1,303000.0,0.3617242908099024
+2023-11-01,ADP Nonfarm Employment Change  (Oct),ADP Nonfarm Employment Change,high,labor,113K,150K,-37000.0,1,-37000.0,-0.848431471075868
+2023-11-02,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,818K","1,800K",18000.0,-1,-18000.0,-0.6320774157950998
+2023-11-02,Factory Orders (MoM)  (Sep),Factory Orders (MoM),medium,growth,2.8%,2.4%,0.3999999999999999,1,0.3999999999999999,0.9096513263470352
+2023-11-02,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,210K,7000.0,-1,-7000.0,-0.8623471046975022
+2023-11-02,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,-0.8%,0.7%,-1.5,1,-1.5,-1.0507769896244985
+2023-11-03,Unemployment Rate  (Oct),Unemployment Rate,high,labor,3.9%,3.8%,0.10000000000000009,-1,-0.10000000000000009,-0.5303300858899114
+2023-11-03,Nonfarm Payrolls  (Oct),Nonfarm Payrolls,high,labor,150K,180K,-30000.0,1,-30000.0,-1.0364635927942636
+2023-11-03,Private Nonfarm Payrolls  (Oct),Private Nonfarm Payrolls,medium,labor,99K,158K,-59000.0,1,-59000.0,-1.348989285184127
+2023-11-03,ISM Non-Manufacturing Prices  (Oct),ISM Non-Manufacturing Prices,high,growth,58.6,56.6,2.0,1,2.0,0.6423757536465894
+2023-11-03,Average Hourly Earnings (YoY) (YoY)  (Oct),Average Hourly Earnings (YoY) (YoY),medium,labor,4.1%,4.0%,0.09999999999999964,1,0.09999999999999964,0.6443860762255897
+2023-11-03,ISM Non-Manufacturing PMI  (Oct),ISM Non-Manufacturing PMI,high,growth,51.8,53.0,-1.2000000000000028,1,-1.2000000000000028,-0.3868233235122336
+2023-11-03,ISM Non-Manufacturing Employment  (Oct),ISM Non-Manufacturing Employment,medium,growth,50.2,53.5,-3.299999999999997,1,-3.299999999999997,-1.3012703545524824
+2023-11-03,Average Hourly Earnings (MoM)  (Oct),Average Hourly Earnings (MoM),high,labor,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.7619047619047618
+2023-11-09,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,834K","1,820K",14000.0,-1,-14000.0,-0.5061456798143433
+2023-11-09,Initial Jobless Claims,Initial Jobless Claims,high,labor,217K,215K,2000.0,-1,-2000.0,-0.47044584278424834
+2023-11-10,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,60.4,63.7,-3.3000000000000043,1,-3.3000000000000043,-1.2242025106034726
+2023-11-14,CPI (YoY)  (Oct),CPI (YoY),high,inflation,3.2%,3.3%,-0.09999999999999964,1,-0.09999999999999964,-0.6507913734559665
+2023-11-14,CPI (MoM)  (Oct),CPI (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,-1.037116076482069
+2023-11-14,Core CPI (YoY)  (Oct),Core CPI (YoY),medium,inflation,4.0%,4.1%,-0.09999999999999964,1,-0.09999999999999964,-1.014185105674216
+2023-11-14,Core CPI (MoM)  (Oct),Core CPI (MoM),high,inflation,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-1.9378267243985214
+2023-11-15,NY Empire State Manufacturing Index  (Nov),NY Empire State Manufacturing Index,medium,growth,9.10,-2.80,11.899999999999999,1,11.899999999999999,0.6096992835659439
+2023-11-15,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.2%,2.1%,0.10000000000000009,1,0.10000000000000009,0.16638958140993051
+2023-11-15,PPI (MoM)  (Oct),PPI (MoM),high,inflation,-0.5%,0.1%,-0.6,1,-0.6,-1.6227086467018625
+2023-11-15,Core PPI (MoM)  (Oct),Core PPI (MoM),medium,inflation,0.0%,0.3%,-0.3,1,-0.3,-1.2414088329035515
+2023-11-15,Retail Sales (MoM)  (Oct),Retail Sales (MoM),high,growth,-0.1%,-0.3%,0.19999999999999998,1,0.19999999999999998,0.18534061896456466
+2023-11-15,Core Retail Sales (MoM)  (Oct),Core Retail Sales (MoM),high,growth,0.1%,-0.2%,0.30000000000000004,1,0.30000000000000004,0.1280066586265377
+2023-11-16,Philadelphia Fed Manufacturing Index  (Nov),Philadelphia Fed Manufacturing Index,high,growth,-5.9,-9.0,3.0999999999999996,1,3.0999999999999996,0.46069557057439015
+2023-11-16,Export Price Index (MoM)  (Oct),Export Price Index (MoM),medium,inflation,-1.1%,-0.5%,-0.6000000000000001,1,-0.6000000000000001,-0.3731822481426738
+2023-11-16,Industrial Production (MoM)  (Oct),Industrial Production (MoM),medium,growth,-0.6%,-0.3%,-0.3,1,-0.3,-0.6138033922036735
+2023-11-16,Initial Jobless Claims,Initial Jobless Claims,high,labor,231K,220K,11000.0,-1,-11000.0,-1.1452224874630716
+2023-11-16,Import Price Index (MoM)  (Oct),Import Price Index (MoM),medium,inflation,-0.8%,-0.3%,-0.5,1,-0.5,-1.2130688077609662
+2023-11-16,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,865K","1,847K",18000.0,-1,-18000.0,-0.616160188410669
+2023-11-17,Housing Starts  (Oct),Housing Starts,medium,growth,1.372M,1.345M,27000.0,1,27000.0,0.11946444371256622
+2023-11-17,Building Permits  (Oct),Building Permits,medium,growth,1.487M,1.450M,37000.0,1,37000.0,0.4239709695265947
+2023-11-17,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.0%,2.2%,-0.20000000000000018,1,-0.20000000000000018,-0.21287185495923502
+2023-11-21,Existing Home Sales  (Oct),Existing Home Sales,high,growth,3.79M,3.90M,-110000.0,1,-110000.0,-0.9154648320394198
+2023-11-22,Michigan Consumer Sentiment  (Nov),Michigan Consumer Sentiment,medium,growth,61.3,60.4,0.8999999999999986,1,0.8999999999999986,0.30411357928968896
+2023-11-22,Core Durable Goods Orders (MoM)  (Oct),Core Durable Goods Orders (MoM),medium,growth,0.0%,0.1%,-0.1,1,-0.1,-1.2510864843424487
+2023-11-22,Initial Jobless Claims,Initial Jobless Claims,high,labor,209K,225K,-16000.0,-1,16000.0,0.9200233504594562
+2023-11-22,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.1%,2.0%,0.10000000000000009,1,0.10000000000000009,0.22338875108890438
+2023-11-22,Durable Goods Orders (MoM)  (Oct),Durable Goods Orders (MoM),high,growth,-5.4%,-3.1%,-2.3000000000000003,1,-2.3000000000000003,-1.930352902675558
+2023-11-27,New Home Sales (MoM)  (Oct),New Home Sales (MoM),medium,growth,-5.6%,-4.5%,-1.0999999999999996,1,-1.0999999999999996,-1.13426423741613
+2023-11-27,Building Permits  (Oct),Building Permits,medium,growth,1.498M,1.487M,11000.0,1,11000.0,-0.06341655097361538
+2023-11-27,New Home Sales  (Oct),New Home Sales,high,growth,679K,721K,-42000.0,1,-42000.0,-1.5651285186643806
+2023-11-28,CB Consumer Confidence  (Nov),CB Consumer Confidence,high,growth,102.0,101.0,1.0,1,1.0,0.2474958610732127
+2023-11-29,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,3.5%,3.5%,0.0,1,0.0,-0.12590183483831968
+2023-11-29,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,5.2%,4.9%,0.2999999999999998,1,0.2999999999999998,0.455877645296318
+2023-11-29,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.30%,2.40%,-0.10000000000000009,1,-0.10000000000000009,-0.6616931598844278
+2023-11-30,Chicago PMI  (Nov),Chicago PMI,high,growth,55.8,45.4,10.399999999999999,1,10.399999999999999,3.1476382071193565
+2023-11-30,PCE price index (MoM)  (Oct),PCE price index (MoM),medium,inflation,0.0%,0.1%,-0.1,1,-0.1,-0.12909944487358058
+2023-11-30,PCE Price index (YoY)  (Oct),PCE Price index (YoY),medium,inflation,3.0%,3.0%,0.0,1,0.0,0.16666666666666627
+2023-11-30,Core PCE Price Index (YoY)  (Oct),Core PCE Price Index (YoY),high,inflation,3.5%,3.5%,0.0,1,0.0,-0.20074488153546072
+2023-11-30,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,1.8%,2.1%,-0.30000000000000004,1,-0.30000000000000004,-0.41411329101112976
+2023-11-30,Core PCE Price Index (MoM)  (Oct),Core PCE Price Index (MoM),high,inflation,0.2%,0.2%,0.0,1,0.0,-0.11420804814403211
+2023-11-30,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,927K","1,872K",55000.0,-1,-55000.0,-1.6968386333989611
+2023-11-30,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,220K,-2000.0,-1,2000.0,-0.15598365990768356
+2023-12-01,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,1.2%,1.8%,-0.6000000000000001,1,-0.6000000000000001,-0.8862434338158118
+2023-12-01,ISM Manufacturing Prices  (Nov),ISM Manufacturing Prices,high,growth,49.9,46.2,3.6999999999999957,1,3.6999999999999957,0.8225414504497871
+2023-12-01,ISM Manufacturing PMI  (Nov),ISM Manufacturing PMI,high,growth,46.7,47.6,-0.8999999999999986,1,-0.8999999999999986,-0.5507192445070429
+2023-12-04,Factory Orders (MoM)  (Oct),Factory Orders (MoM),medium,growth,-3.6%,-2.8%,-0.8000000000000003,1,-0.8000000000000003,-1.3299793359182657
+2023-12-05,ISM Non-Manufacturing Employment  (Nov),ISM Non-Manufacturing Employment,medium,growth,50.7,51.4,-0.6999999999999957,1,-0.6999999999999957,0.1191299545479865
+2023-12-05,ISM Non-Manufacturing PMI  (Nov),ISM Non-Manufacturing PMI,high,growth,52.7,52.0,0.7000000000000028,1,0.7000000000000028,0.30072617958050113
+2023-12-05,ISM Non-Manufacturing Prices  (Nov),ISM Non-Manufacturing Prices,high,growth,58.3,58.0,0.29999999999999716,1,0.29999999999999716,0.08204579694817916
+2023-12-05,JOLTS Job Openings  (Oct),JOLTS Job Openings,high,labor,8.733M,9.300M,-567000.0,1,-567000.0,-1.5080989562201452
+2023-12-06,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,1.3%,1.2%,0.10000000000000009,1,0.10000000000000009,0.40741614329857356
+2023-12-06,ADP Nonfarm Employment Change  (Nov),ADP Nonfarm Employment Change,high,labor,103K,130K,-27000.0,1,-27000.0,-0.6939005057169357
+2023-12-06,Unit Labor Costs (QoQ)  (Q3),Unit Labor Costs (QoQ),medium,inflation,-1.2%,-0.9%,-0.29999999999999993,1,-0.29999999999999993,-0.010643719889333221
+2023-12-07,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,1.2%,1.3%,-0.10000000000000009,1,-0.10000000000000009,0.020165020133963252
+2023-12-07,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,861K","1,910K",-49000.0,-1,49000.0,1.375618270862262
+2023-12-07,Initial Jobless Claims,Initial Jobless Claims,high,labor,220K,222K,-2000.0,-1,2000.0,-0.15434526314360528
+2023-12-08,Private Nonfarm Payrolls  (Nov),Private Nonfarm Payrolls,medium,labor,150K,153K,-3000.0,1,-3000.0,-0.5673449117042922
+2023-12-08,Nonfarm Payrolls  (Nov),Nonfarm Payrolls,high,labor,199K,180K,19000.0,1,19000.0,-0.49888391339035326
+2023-12-08,Average Hourly Earnings (MoM)  (Nov),Average Hourly Earnings (MoM),high,labor,0.4%,0.3%,0.10000000000000003,1,0.10000000000000003,1.0569963951264665
+2023-12-08,Average Hourly Earnings (YoY) (YoY)  (Nov),Average Hourly Earnings (YoY) (YoY),medium,labor,4.0%,4.0%,0.0,1,0.0,0.04677337498830207
+2023-12-08,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,69.4,62.0,7.400000000000006,1,7.400000000000006,2.6034928649051126
+2023-12-08,Unemployment Rate  (Nov),Unemployment Rate,high,labor,3.7%,3.9%,-0.19999999999999973,-1,0.19999999999999973,1.1525962656900144
+2023-12-12,CPI (MoM)  (Nov),CPI (MoM),high,inflation,0.1%,0.0%,0.1,1,0.1,2.0225995873897262
+2023-12-12,Core CPI (MoM)  (Nov),Core CPI (MoM),high,inflation,0.3%,0.3%,0.0,1,0.0,0.0
+2023-12-12,Core CPI (YoY)  (Nov),Core CPI (YoY),medium,inflation,4.0%,4.0%,0.0,1,0.0,0.3468729675471604
+2023-12-12,CPI (YoY)  (Nov),CPI (YoY),high,inflation,3.1%,3.1%,0.0,1,0.0,0.2290143062071711
+2023-12-13,Core PPI (MoM)  (Nov),Core PPI (MoM),medium,inflation,0.0%,0.2%,-0.2,1,-0.2,-0.619687452821947
+2023-12-13,PPI (MoM)  (Nov),PPI (MoM),high,inflation,0.0%,0.1%,-0.1,1,-0.1,0.1083935216212035
+2023-12-14,Retail Sales (MoM)  (Nov),Retail Sales (MoM),high,growth,0.3%,-0.1%,0.4,1,0.4,0.5673544837866826
+2023-12-14,Import Price Index (MoM)  (Nov),Import Price Index (MoM),medium,inflation,-0.4%,-0.8%,0.4,1,0.4,0.7353388452292882
+2023-12-14,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,876K","1,887K",-11000.0,-1,11000.0,0.24693895328310891
+2023-12-14,Export Price Index (MoM)  (Nov),Export Price Index (MoM),medium,inflation,-0.9%,-1.0%,0.09999999999999998,1,0.09999999999999998,0.32848489812198844
+2023-12-14,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.6%,1.2%,1.4000000000000001,1,1.4000000000000001,2.906594481171131
+2023-12-14,Initial Jobless Claims,Initial Jobless Claims,high,labor,202K,220K,-18000.0,-1,18000.0,1.0819006081059932
+2023-12-14,Core Retail Sales (MoM)  (Nov),Core Retail Sales (MoM),high,growth,0.2%,-0.1%,0.30000000000000004,1,0.30000000000000004,0.12256303687586285
+2023-12-15,Industrial Production (MoM)  (Nov),Industrial Production (MoM),medium,growth,0.2%,0.3%,-0.09999999999999998,1,-0.09999999999999998,-0.1393493639192401
+2023-12-15,NY Empire State Manufacturing Index  (Dec),NY Empire State Manufacturing Index,medium,growth,-14.50,2.00,-16.5,1,-16.5,-0.8879800617708167
+2023-12-19,Building Permits  (Nov),Building Permits,medium,growth,1.460M,1.470M,-10000.0,1,-10000.0,-0.45573566800602555
+2023-12-19,Housing Starts  (Nov),Housing Starts,medium,growth,1.560M,1.360M,200000.0,1,200000.0,1.828539010331804
+2023-12-19,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.7%,2.6%,0.10000000000000009,1,0.10000000000000009,0.10839352162120362
+2023-12-20,Existing Home Sales  (Nov),Existing Home Sales,high,growth,3.82M,3.78M,40000.0,1,40000.0,0.2186199095657073
+2023-12-20,CB Consumer Confidence  (Dec),CB Consumer Confidence,high,growth,110.7,103.8,6.900000000000006,1,6.900000000000006,1.4542723394785404
+2023-12-21,Philadelphia Fed Manufacturing Index  (Dec),Philadelphia Fed Manufacturing Index,high,growth,-10.5,-3.0,-7.5,1,-7.5,-0.5205609984264838
+2023-12-21,Initial Jobless Claims,Initial Jobless Claims,high,labor,205K,214K,-9000.0,-1,9000.0,0.36521965907693643
+2023-12-21,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,865K","1,888K",-23000.0,-1,23000.0,0.591286581852794
+2023-12-21,GDP (QoQ)  (Q3),GDP (QoQ),high,growth,4.9%,5.2%,-0.2999999999999998,1,-0.2999999999999998,-0.8646754023342336
+2023-12-21,Core PCE Prices  (Q3),Core PCE Prices,medium,inflation,2.00%,2.30%,-0.2999999999999998,1,-0.2999999999999998,-1.7580981459830645
+2023-12-21,GDP Price Index (QoQ)  (Q3),GDP Price Index (QoQ),medium,growth,3.3%,3.5%,-0.20000000000000018,1,-0.20000000000000018,-0.5625712004384266
+2023-12-22,New Home Sales  (Nov),New Home Sales,high,growth,590K,695K,-105000.0,1,-105000.0,-2.763600924545714
+2023-12-22,Core PCE Price Index (YoY)  (Nov),Core PCE Price Index (YoY),high,inflation,3.2%,3.3%,-0.09999999999999964,1,-0.09999999999999964,-0.8958910662691051
+2023-12-22,Building Permits  (Nov),Building Permits,medium,growth,1.467M,1.460M,7000.0,1,7000.0,-0.11758891261248286
+2023-12-22,Core Durable Goods Orders (MoM)  (Nov),Core Durable Goods Orders (MoM),medium,growth,0.5%,0.2%,0.3,1,0.3,0.11140375843629584
+2023-12-22,PCE Price index (YoY)  (Nov),PCE Price index (YoY),medium,inflation,2.6%,2.8%,-0.19999999999999973,1,-0.19999999999999973,-0.3706523675495586
+2023-12-22,Atlanta Fed GDPNow  (Q4),Atlanta Fed GDPNow,medium,growth,2.3%,2.7%,-0.40000000000000036,1,-0.40000000000000036,-0.6770032003863306
+2023-12-22,Michigan Consumer Sentiment  (Dec),Michigan Consumer Sentiment,medium,growth,69.7,69.4,0.29999999999999716,1,0.29999999999999716,-0.02622870512850103
+2023-12-22,Core PCE Price Index (MoM)  (Nov),Core PCE Price Index (MoM),high,inflation,0.1%,0.2%,-0.1,1,-0.1,-1.3124359177794214
+2023-12-22,PCE price index (MoM)  (Nov),PCE price index (MoM),medium,inflation,-0.1%,0.0%,-0.1,1,-0.1,-0.12360760012333619
+2023-12-22,Durable Goods Orders (MoM)  (Nov),Durable Goods Orders (MoM),high,growth,5.4%,1.7%,3.7,1,3.7,1.1983000843501788
+2023-12-28,Continuing Jobless Claims,Continuing Jobless Claims,medium,labor,"1,875K","1,875K",0.0,-1,-0.0,-0.08616899105337154
+2023-12-28,Initial Jobless Claims,Initial Jobless Claims,high,labor,218K,210K,8000.0,-1,-8000.0,-0.9601838461695311
+2023-12-29,Chicago PMI  (Dec),Chicago PMI,high,growth,46.9,51.0,-4.100000000000001,1,-4.100000000000001,-0.9652199675666444

@@ -1,0 +1,10 @@
+                                  n  agree
+series                                    
+US CPI m/m                      120    1.0
+US average hourly earnings m/m  119    1.0
+US core CPI m/m                 119    1.0
+US retail sales m/m             120    1.0
+US unemployment rate            120    1.0
+Empty DataFrame
+Columns: [series, release, period, alfred, calendar, agree]
+Index: []

@@ -1,0 +1,7 @@
+H1 gold: coef/IC -0.00140 (z -1.75) p 0.0400 Holm 0.0799 | by year {2015: -0.0013, 2016: -0.0023, 2017: -0.0019, 2018: -0.0004, 2019: -0.0009, 2020: -0.0006} neg 6/6 gate True -> FAIL
+H2 currencies: coef/IC -0.01464 (z -0.87) p 0.1929 Holm 0.1929 | by year {2015: -0.0501, 2016: -0.0042, 2017: -0.0253, 2018: -0.0749, 2019: +0.0328, 2020: +0.0128} neg 4/6 gate False -> FAIL
+gold dose: A>2 days n 46, mean next-5-day +77.3 bp vs other +17.3 bp
+gold short 5 days when A>2: n 46, mean net -80.7 bp, win 41%
+descriptive, excluding |A| > 6 spike days: gold coef -0.00140 (z -1.75)
+per-currency 5-day rank corr: {'USD': np.float64(-0.0614), 'EUR': np.float64(-0.0457), 'JPY': np.float64(0.0359), 'GBP': np.float64(-0.0529), 'CHF': np.float64(0.0299), 'CAD': np.float64(-0.0043), 'AUD': np.float64(-0.0075), 'NZD': np.float64(0.0584)}
+positive control: same-day corr(gold attention, |gold return| of the viewed day) +0.016

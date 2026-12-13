@@ -1,0 +1,122 @@
+area,check,status,detail
+ca_statcan_first_prints,schema,PASS,237 rows
+ca_statcan_first_prints,duplicate item_id,PASS,0 duplicates
+ca_statcan_first_prints,"duplicate (source, kind, period, time)",PASS,0
+ca_statcan_first_prints,"first_known tz-aware, no NaT",PASS,0 missing
+ca_statcan_first_prints,non-finite values,PASS,0
+ca_statcan_first_prints,LOOKAHEAD: monthly print after month end,PASS,0 of 237 too early
+ca_statcan_first_prints,release on a weekend (local),PASS,0 of 237
+ca_statcan_first_prints,release at night (local 21:00-06:00),PASS,0 of 237
+cb_decisions,schema,PASS,399 rows
+cb_decisions,duplicate item_id,PASS,0 duplicates
+cb_decisions,"duplicate (source, kind, period, time)",PASS,0
+cb_decisions,"first_known tz-aware, no NaT",PASS,0 missing
+cb_decisions,non-finite values,PASS,0
+cb_decisions,release on a weekend (local),PASS,0 of 248
+cb_decisions,release at night (local 21:00-06:00),PASS,0 of 248
+cb_decisions_manual_import,schema,PASS,217 rows
+cb_decisions_manual_import,duplicate item_id,PASS,0 duplicates
+cb_decisions_manual_import,"duplicate (source, kind, period, time)",PASS,0
+cb_decisions_manual_import,"first_known tz-aware, no NaT",PASS,0 missing
+cb_decisions_manual_import,non-finite values,PASS,0
+cb_decisions_manual_import,release on a weekend (local),PASS,0 of 132
+cb_decisions_manual_import,release at night (local 21:00-06:00),PASS,0 of 132
+cb_decisions_other,schema,PASS,209 rows
+cb_decisions_other,duplicate item_id,PASS,0 duplicates
+cb_decisions_other,"duplicate (source, kind, period, time)",PASS,0
+cb_decisions_other,"first_known tz-aware, no NaT",PASS,0 missing
+cb_decisions_other,non-finite values,PASS,0
+cb_decisions_other,release on a weekend (local),PASS,0 of 205
+cb_decisions_other,release at night (local 21:00-06:00),PASS,0 of 205
+cb_rate_changes_bis,schema,PASS,57 rows
+cb_rate_changes_bis,duplicate item_id,PASS,0 duplicates
+cb_rate_changes_bis,"duplicate (source, kind, period, time)",PASS,0
+cb_rate_changes_bis,"first_known tz-aware, no NaT",PASS,0 missing
+cb_rate_changes_bis,non-finite values,PASS,0
+jp_mof_interventions,schema,PASS,389 rows
+jp_mof_interventions,duplicate item_id,PASS,0 duplicates
+jp_mof_interventions,"duplicate (source, kind, period, time)",WARN,17
+jp_mof_interventions,"first_known tz-aware, no NaT",PASS,0 missing
+jp_mof_interventions,non-finite values,PASS,0
+uk_ons_first_prints,schema,PASS,361 rows
+uk_ons_first_prints,duplicate item_id,PASS,0 duplicates
+uk_ons_first_prints,"duplicate (source, kind, period, time)",PASS,0
+uk_ons_first_prints,"first_known tz-aware, no NaT",PASS,0 missing
+uk_ons_first_prints,non-finite values,PASS,0
+uk_ons_first_prints,LOOKAHEAD: monthly print after month end,PASS,0 of 361 too early
+uk_ons_first_prints,release on a weekend (local),PASS,0 of 345
+uk_ons_first_prints,release at night (local 21:00-06:00),PASS,0 of 345
+us_alfred_more,schema,PASS,598 rows
+us_alfred_more,duplicate item_id,PASS,0 duplicates
+us_alfred_more,"duplicate (source, kind, period, time)",PASS,0
+us_alfred_more,"first_known tz-aware, no NaT",PASS,0 missing
+us_alfred_more,non-finite values,PASS,0
+us_alfred_more,LOOKAHEAD: monthly print after month end,PASS,0 of 598 too early
+us_alfred_more,release on a weekend (local),PASS,0 of 598
+us_alfred_more,release at night (local 21:00-06:00),PASS,0 of 598
+us_calendar_actual,schema,PASS,15808 rows
+us_calendar_actual,duplicate item_id,PASS,0 duplicates
+us_calendar_actual,"duplicate (source, kind, period, time)",PASS,0
+us_calendar_actual,"first_known tz-aware, no NaT",PASS,0 missing
+us_calendar_actual,non-finite values,PASS,0
+us_calendar_actual,release on a weekend (local),WARN,1 of 15808
+us_calendar_actual,release at night (local 21:00-06:00),PASS,0 of 15808
+us_calendar_consensus,schema,PASS,9318 rows
+us_calendar_consensus,duplicate item_id,PASS,0 duplicates
+us_calendar_consensus,"duplicate (source, kind, period, time)",PASS,0
+us_calendar_consensus,"first_known tz-aware, no NaT",PASS,0 missing
+us_calendar_consensus,non-finite values,PASS,0
+us_claims,schema,PASS,619 rows
+us_claims,duplicate item_id,PASS,0 duplicates
+us_claims,"duplicate (source, kind, period, time)",PASS,0
+us_claims,"first_known tz-aware, no NaT",PASS,0 missing
+us_claims,non-finite values,PASS,0
+us_claims,LOOKAHEAD: claims after week end,PASS,0 too early
+us_claims,release on a weekend (local),PASS,0 of 619
+us_claims,release at night (local 21:00-06:00),PASS,0 of 619
+us_cleveland_nowcast,schema,PASS,9346 rows
+us_cleveland_nowcast,duplicate item_id,PASS,0 duplicates
+us_cleveland_nowcast,"duplicate (source, kind, period, time)",PASS,0
+us_cleveland_nowcast,"first_known tz-aware, no NaT",PASS,0 missing
+us_cleveland_nowcast,non-finite values,PASS,0
+us_gdpnow,schema,PASS,1920 rows
+us_gdpnow,duplicate item_id,PASS,0 duplicates
+us_gdpnow,"duplicate (source, kind, period, time)",PASS,0
+us_gdpnow,"first_known tz-aware, no NaT",PASS,0 missing
+us_gdpnow,non-finite values,PASS,0
+us_gdpnow,release on a weekend (local),PASS,0 of 49
+us_gdpnow,release at night (local 21:00-06:00),PASS,0 of 49
+us_payrolls,schema,PASS,143 rows
+us_payrolls,duplicate item_id,PASS,0 duplicates
+us_payrolls,"duplicate (source, kind, period, time)",PASS,0
+us_payrolls,"first_known tz-aware, no NaT",PASS,0 missing
+us_payrolls,non-finite values,PASS,0
+us_payrolls,LOOKAHEAD: monthly print after month end,PASS,0 of 143 too early
+us_payrolls,release on a weekend (local),PASS,0 of 143
+us_payrolls,release at night (local 21:00-06:00),PASS,0 of 143
+us_philly,schema,PASS,104 rows
+us_philly,duplicate item_id,PASS,0 duplicates
+us_philly,"duplicate (source, kind, period, time)",PASS,0
+us_philly,"first_known tz-aware, no NaT",PASS,0 missing
+us_philly,non-finite values,PASS,0
+us_philly,survey released within its own month,PASS,104 prints
+us_philly,release on a weekend (local),PASS,0 of 104
+us_philly,release at night (local 21:00-06:00),PASS,0 of 104
+cross-check,US claims: calendar vs ALFRED,PASS,520/520 equal (v6.5)
+cross-check,US payrolls: calendar vs ALFRED,PASS,equal; 2 errors in old BLS file corrected (ART-FX-1)
+cross-check,US CPI/core/unemployment/retail/AHE vs calendar,PASS,598/598 equal (v6.10)
+cross-check,RBA/RBNZ changes vs BIS,PASS,26/26 and 31/31 (v6.31)
+cross-check,BoE/BoC/SNB decisions vs BIS rate changes,PASS,all changes covered; gaps added as date-only (v6.7)
+cross-check,UK CPI spot values vs official,PASS,"Oct-2022 11.1, Jan-2023 10.1, Sep-2024 1.7 (v6.7)"
+cross-check,Canada values vs official,PASS,"Dec-2014 6.6%, Apr-2020 13.0%, Jun-2022 CPI 8.1%, Oct-2023 3.1% (v6.13)"
+cross-check,MoF interventions vs public record,PASS,"2022-09-22 2.84tn, 2022-10-21 5.62tn, 2024-04-29 5.92tn (v6.6)"
+text store,texts present and non-trivial (>= 500 chars),PASS,"182 texts, 0 short"
+text store,every text has a first_known,PASS,0 missing
+text store,"duplicate (bank, date, kind)",PASS,0
+catalogue,no movement after 2020 (V1/V2/V3 untouched),PASS,2020-12-23 15:02:00+00:00
+catalogue,start < confirm-end and end > start,PASS,0 bad
+catalogue,unique ids,PASS,1595 movements
+GDELT,"duplicate (file_ts, region)",PASS,0
+GDELT,first_known = file_ts + 15 min,PASS,
+GDELT,non-negative counts,PASS,
+GDELT,conflict <= events,PASS,

@@ -1,0 +1,15 @@
+EURUSD ready
+USDJPY ready
+2015-2020 done
+2021-2023 done
+2024-2025 done
+  pair   k  speeches  trades  trigger  net_pip  net_ctrl   p_E1   p_E2  win  avg_win  avg_loss  worst  stopped  net_after_comm  periods_pos  risk_hit_speech  risk_hit_ctrl  holm_E1  holm_E2  useful
+EURUSD 0.5       231     204     0.88    -1.49     -0.68 0.9978    NaN 0.31      7.0      -5.3  -17.1     0.54           -2.09            1            0.823          0.776      1.0      NaN   False
+EURUSD 1.0       231     106     0.46    -2.23     -0.80 0.9866 0.9075 0.38      8.0      -8.4  -22.3     0.29           -2.83            1            0.398          0.313      1.0      1.0   False
+USDJPY 0.5       229     204     0.89    -1.41     -1.17 0.9859    NaN 0.30      9.2      -6.0  -16.8     0.54           -2.01            0            0.856          0.785      1.0      NaN   False
+USDJPY 1.0       229     110     0.48    -1.62     -1.54 0.9306    NaN 0.39      8.7      -8.3  -30.4     0.25           -2.22            1            0.437          0.343      1.0      NaN   False
+  EURUSD k=0.5: net by period {'2015-2020': -1.79, '2021-2023': 0.65, '2024-2025': -2.83}
+  EURUSD k=1.0: net by period {'2015-2020': -3.79, '2021-2023': 2.2, '2024-2025': -4.23}
+  USDJPY k=0.5: net by period {'2015-2020': -2.43, '2021-2023': -0.79, '2024-2025': -0.59}
+  USDJPY k=1.0: net by period {'2015-2020': -2.07, '2021-2023': 0.59, '2024-2025': -2.65}
+USEFUL: none

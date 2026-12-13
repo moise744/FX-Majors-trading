@@ -1,0 +1,7 @@
+source dukascopy, years 2015-2020; calm share 0.61; active share C 0.44, T 0.34
+  C: +34.6 bp/yr, Sharpe +0.14, max DD -330 bp, by year {2016: -179.0, 2017: 344.0, 2018: -93.0, 2019: 140.0, 2020: -34.0}
+  T: +106.4 bp/yr, Sharpe +0.43, max DD -481 bp, by year {2016: 95.0, 2017: 98.0, 2018: 189.0, 2019: 265.0, 2020: -100.0}
+  A: +146.8 bp/yr, Sharpe +0.39, max DD -552 bp, by year {2016: -81.0, 2017: 448.0, 2018: 103.0, 2019: 407.0, 2020: -124.0}
+  per active day: C +79.6 vs T +314.2 bp/yr-equivalent
+T1 C > 0: p 0.3652 Holm 0.7304 | T2 C > T (per active day): p 0.7895 Holm 0.7895 | C years + 2/5, C-T years + 2/5 | gate False -> FAIL
+per pair C (bp/yr): {'EURUSD': np.float64(-125.0), 'USDJPY': np.float64(163.0), 'GBPUSD': np.float64(-64.0), 'USDCHF': np.float64(67.0), 'USDCAD': np.float64(155.0), 'AUDUSD': np.float64(150.0), 'NZDUSD': np.float64(15.0)} | T: {'EURUSD': np.float64(114.0), 'USDJPY': np.float64(94.0), 'GBPUSD': np.float64(290.0), 'USDCHF': np.float64(243.0), 'USDCAD': np.float64(-17.0), 'AUDUSD': np.float64(-159.0), 'NZDUSD': np.float64(174.0)}

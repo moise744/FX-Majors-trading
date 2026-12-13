@@ -1,0 +1,8 @@
+years 2015-2020: non-overlapping weeks 309, all days 1543
+T1 VRP vs next 5-day gold return: rho -0.041 p 0.7622 Holm 0.9046 | years + 2/6 {2015: -0.04, 2016: -0.04, 2017: -0.11, 2018: 0.01, 2019: -0.1, 2020: 0.07} | last two -0.03 | all-days HAC slope t -0.24 -> FAIL
+T2 GVZ 5-day jump vs next 5-day return: rho -0.043 p 0.4523 Holm 0.9046 | same-sign years 4/6 {2015: -0.01, 2016: -0.0, 2017: -0.2, 2018: 0.13, 2019: 0.03, 2020: -0.17} | last two -0.14 -> FAIL
+   low VRP  : mean R5 +24.3 bp (n 479)
+   mid      : mean R5 +25.6 bp (n 423)
+   high VRP : mean R5 +2.8 bp (n 515)
+reported trade long gold 5 days when VRP in top tercile (non-overlapping, real spread): +14.3 bp/trade, win 54%, n 103, by year {2015: -73.8, 2016: -17.8, 2017: 27.9, 2018: 15.7, 2019: 51.1, 2020: 58.6}
+   all days long 5 days (baseline drift): +13.7 bp/trade

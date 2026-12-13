@@ -1,0 +1,8 @@
+events 950; C0 positive control (immediate 5-min reaction): rho -0.468, p 8.67e-53 -> HOLDS
+T1 surprise vs gold t+5 -> t+65: rho +0.012 (n 950) | p 0.6478 Holm 1.0000 | years negative 3/6 {2015: -0.041, 2016: 0.003, 2017: -0.048, 2018: -0.057, 2019: 0.061, 2020: 0.029}
+T2 trade (|S| >= 0.5, against the surprise, t+5 -> t+65, real spread): n 466, mean $-0.359/oz (= $-35.9 per 100 oz; -2.45 bp), win 45% | p 0.9769 Holm 1.0000 | years + 2/6 {2015: 0.14, 2016: -0.3, 2017: -0.18, 2018: 0.0, 2019: -0.44, 2020: -0.97}
+T1: FAIL | T2: FAIL
+reported: first move vs the rest rho(g0, g1) -0.064 (negative = reversal)
+   activity  n  456: immediate rho -0.471, tradable rho -0.031
+   inflation n  143: immediate rho -0.423, tradable rho +0.143
+   jobs      n  351: immediate rho -0.473, tradable rho +0.037

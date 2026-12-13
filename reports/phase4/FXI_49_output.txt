@@ -1,0 +1,5 @@
+days 1460
+T1 next 24h: coef +3.344 bp per z (t +1.07) p 0.1424 Holm 0.1424 | by year {2015: +11.29, 2016: -5.38, 2017: +3.09, 2018: +4.81, 2019: +7.19, 2020: +3.60} pos 5/6 gate True -> FAIL
+T2 next 5 days: coef +11.494 bp per z (t +2.13) p 0.0166 Holm 0.0332 | by year {2015: -0.11, 2016: +20.48, 2017: +4.62, 2018: -0.15, 2019: +23.92, 2020: +18.71} pos 4/6 gate True -> PASS
+descriptive: same-day corr(premium z, gold return day d) +0.159
+dose |z|>1.5 (n 187): signed next-24h +8.19 bp; trade net +5.31 bp (win 50%)

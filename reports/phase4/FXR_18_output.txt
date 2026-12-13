@@ -1,0 +1,104 @@
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+XAUUSD 5m 4 patterns 1843
+XAUUSD 5m 8 patterns 1006
+XAUUSD 5m 16 patterns 561
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+XAUUSD 15m 4 patterns 658
+XAUUSD 15m 8 patterns 387
+XAUUSD 15m 16 patterns 198
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+XAUUSD 1h 4 patterns 189
+XAUUSD 1h 8 patterns 118
+XAUUSD 1h 16 patterns 70
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+EURUSD 5m 4 patterns 2090
+EURUSD 5m 8 patterns 1052
+EURUSD 5m 16 patterns 511
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+EURUSD 15m 4 patterns 625
+EURUSD 15m 8 patterns 330
+EURUSD 15m 16 patterns 198
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+EURUSD 1h 4 patterns 187
+EURUSD 1h 8 patterns 139
+EURUSD 1h 16 patterns 78
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+USDJPY 5m 4 patterns 2092
+USDJPY 5m 8 patterns 1050
+USDJPY 5m 16 patterns 578
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+USDJPY 15m 4 patterns 648
+USDJPY 15m 8 patterns 439
+USDJPY 15m 16 patterns 252
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_18_elliott_5wave.py:106: RuntimeWarning: Mean of empty slice
+  rec |= dict(continuation=np.nanmean(cont), rand95=np.percentile(ctl, 95) if ctl else np.nan)
+USDJPY 1h 4 patterns 213
+USDJPY 1h 8 patterns 125
+USDJPY 1h 16 patterns 74
+  inst  tf  len exit    n  per_day      R   win     p   long  short     usd15  continuation  rand95  bh
+XAUUSD  5m    4   E1 1822    1.239 -0.652 0.305 1.000 -0.463 -0.818 -2969.837           NaN     NaN 1.0
+XAUUSD  5m    4   E2 1843    1.253 -0.355 0.346 1.000 -0.326 -0.380 -1634.822        -0.402  -0.339 1.0
+XAUUSD  5m    8   E1  996    0.677 -0.655 0.254 1.000 -0.640 -0.666 -1630.563           NaN     NaN 1.0
+XAUUSD  5m    8   E2 1006    0.684 -0.333 0.348 1.000 -0.348 -0.320  -836.505        -0.368  -0.297 1.0
+XAUUSD  5m   16   E1  558    0.379 -0.676 0.222 1.000 -0.566 -0.771  -942.877           NaN     NaN 1.0
+XAUUSD  5m   16   E2  561    0.381 -0.384 0.328 1.000 -0.228 -0.520  -538.294        -0.410  -0.307 1.0
+XAUUSD 15m    4   E1  648    0.439 -0.457 0.287 1.000 -0.487 -0.431  -740.725           NaN     NaN 1.0
+XAUUSD 15m    4   E2  658    0.446 -0.206 0.343 1.000 -0.208 -0.204  -338.067        -0.248  -0.161 1.0
+XAUUSD 15m    8   E1  386    0.262 -0.109 0.306 0.797 -0.233 -0.015  -104.765           NaN     NaN 1.0
+XAUUSD 15m    8   E2  387    0.262 -0.071 0.375 0.837 -0.137 -0.021   -68.395        -0.283  -0.079 1.0
+XAUUSD 15m   16   E1  197    0.133  0.005 0.228 0.493 -0.264  0.210     2.580           NaN     NaN 1.0
+XAUUSD 15m   16   E2  198    0.134 -0.081 0.374 0.788 -0.008 -0.136   -40.163        -0.390  -0.108 1.0
+XAUUSD  1h    4   E1  187    0.127 -0.002 0.305 0.504 -0.146  0.115    -0.986           NaN     NaN 1.0
+XAUUSD  1h    4   E2  189    0.128 -0.429 0.222 1.000 -0.316 -0.520  -202.928         0.013  -0.091 1.0
+XAUUSD  1h    8   E1  117    0.079  0.026 0.299 0.452  0.027  0.025     7.617           NaN     NaN 1.0
+XAUUSD  1h    8   E2  118    0.080 -0.182 0.314 0.927 -0.209 -0.158   -53.729        -0.150   0.049 1.0
+XAUUSD  1h   16   E1   69    0.047  0.558 0.304 0.086  1.042  0.061    96.336           NaN     NaN 1.0
+XAUUSD  1h   16   E2   70    0.047 -0.054 0.371 0.628 -0.119  0.010    -9.508        -0.447  -0.025 1.0
+EURUSD  5m    4   E1 2071    1.350 -0.325 0.290 1.000 -0.363 -0.284 -1685.199           NaN     NaN 1.0
+EURUSD  5m    4   E2 2090    1.362 -0.217 0.342 1.000 -0.231 -0.202 -1136.121        -0.241  -0.197 1.0
+EURUSD  5m    8   E1 1045    0.681 -0.359 0.272 1.000 -0.405 -0.314  -937.496           NaN     NaN 1.0
+EURUSD  5m    8   E2 1052    0.686 -0.173 0.355 1.000 -0.169 -0.176  -453.885        -0.249  -0.154 1.0
+EURUSD  5m   16   E1  510    0.332 -0.357 0.227 0.998 -0.413 -0.304  -455.505           NaN     NaN 1.0
+EURUSD  5m   16   E2  511    0.333 -0.189 0.348 0.999 -0.218 -0.160  -241.100        -0.289  -0.147 1.0
+EURUSD 15m    4   E1  620    0.400 -0.252 0.290 0.999 -0.250 -0.254  -390.598           NaN     NaN 1.0
+EURUSD 15m    4   E2  625    0.403 -0.161 0.334 0.999 -0.178 -0.146  -252.341        -0.135  -0.075 1.0
+EURUSD 15m    8   E1  329    0.212 -0.325 0.264 0.999 -0.399 -0.255  -267.263           NaN     NaN 1.0
+EURUSD 15m    8   E2  330    0.213 -0.085 0.352 0.866 -0.208  0.031   -70.265        -0.286  -0.072 1.0
+EURUSD 15m   16   E1  198    0.128 -0.277 0.187 0.957 -0.354 -0.204  -137.012           NaN     NaN 1.0
+EURUSD 15m   16   E2  198    0.128 -0.265 0.283 0.997 -0.396 -0.141  -131.177        -0.137  -0.046 1.0
+EURUSD  1h    4   E1  184    0.119 -0.215 0.239 0.890 -0.131 -0.307   -99.011           NaN     NaN 1.0
+EURUSD  1h    4   E2  187    0.121 -0.202 0.283 0.979 -0.159 -0.249   -94.427         0.101   0.110 1.0
+EURUSD  1h    8   E1  137    0.088 -0.215 0.219 0.888 -0.291 -0.134   -73.667           NaN     NaN 1.0
+EURUSD  1h    8   E2  139    0.090  0.032 0.367 0.396  0.096 -0.036    11.165        -0.269   0.054 1.0
+EURUSD  1h   16   E1   77    0.050  0.364 0.312 0.123  0.116  0.661    69.975           NaN     NaN 1.0
+EURUSD  1h   16   E2   78    0.050  0.060 0.385 0.356 -0.070  0.212    11.708        -0.306   0.104 1.0
+USDJPY  5m    4   E1 2076    1.364 -0.285 0.314 1.000 -0.314 -0.258 -1477.439           NaN     NaN 1.0
+USDJPY  5m    4   E2 2092    1.375 -0.139 0.376 1.000 -0.148 -0.130  -725.152        -0.334  -0.195 1.0
+USDJPY  5m    8   E1 1038    0.682 -0.343 0.256 1.000 -0.277 -0.403  -888.919           NaN     NaN 1.0
+USDJPY  5m    8   E2 1050    0.690 -0.150 0.365 1.000 -0.119 -0.179  -395.031        -0.301  -0.162 1.0
+USDJPY  5m   16   E1  574    0.377 -0.396 0.220 1.000 -0.427 -0.373  -568.910           NaN     NaN 1.0
+USDJPY  5m   16   E2  578    0.380 -0.154 0.360 0.996 -0.165 -0.146  -222.928        -0.262  -0.139 1.0
+USDJPY 15m    4   E1  642    0.418 -0.236 0.285 0.996 -0.342 -0.151  -379.383           NaN     NaN 1.0
+USDJPY 15m    4   E2  648    0.421 -0.129 0.340 0.991 -0.136 -0.124  -209.234        -0.153  -0.081 1.0
+USDJPY 15m    8   E1  437    0.284 -0.009 0.265 0.524 -0.128  0.092    -9.390           NaN     NaN 1.0
+USDJPY 15m    8   E2  439    0.286 -0.149 0.330 0.987 -0.219 -0.090  -163.057        -0.074  -0.015 1.0
+USDJPY 15m   16   E1  252    0.164 -0.452 0.198 1.000 -0.139 -0.691  -284.726           NaN     NaN 1.0
+USDJPY 15m   16   E2  252    0.164 -0.202 0.313 0.990 -0.110 -0.272  -127.180        -0.134  -0.037 1.0
+USDJPY  1h    4   E1  210    0.137 -0.154 0.267 0.841  0.182 -0.431   -80.750           NaN     NaN 1.0
+USDJPY  1h    4   E2  213    0.139 -0.103 0.324 0.862  0.028 -0.212   -54.630        -0.151   0.055 1.0
+USDJPY  1h    8   E1  125    0.081  0.209 0.256 0.266  0.246  0.181    65.423           NaN     NaN 1.0
+USDJPY  1h    8   E2  125    0.081 -0.066 0.344 0.700 -0.094 -0.043   -20.477        -0.272   0.021 1.0
+USDJPY  1h   16   E1   74    0.048  0.245 0.203 0.265 -0.396  0.659    45.401           NaN     NaN 1.0
+USDJPY  1h   16   E2   74    0.048  0.135 0.392 0.216  0.092  0.162    24.905        -0.471   0.056 1.0
+
+cells 54, positive 9, p<.05 0, best q 1.000, survivors 0
+mean R by exit: {'E1': -0.198, 'E2': -0.157} | by tf: {'15m': -0.192, '1h': 0.0, '5m': -0.341} | by len: {4: -0.251, 8: -0.164, 16: -0.118}
+continuation (E2 mirror) mean R: -0.246

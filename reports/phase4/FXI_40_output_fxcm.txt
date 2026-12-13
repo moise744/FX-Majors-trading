@@ -1,0 +1,2 @@
+FOMC USD : event -13.26 bp (n 47, sd 27.8) vs placebo +1.10 (n 1042) | diff by year {2015: -20.5, 2016: -14.6, 2017: -11.7, 2018: -8.0, 2019: -6.1, 2020: -27.0} | p 0.0007 Holm 0.0014 years right 6/6 -> PASS
+      trade (short USD basket) over the 24h: net +11.26 bp/event, win 64%, by year {2015: 127.0, 2016: 67.0, 2017: 101.0, 2018: 39.0, 2019: 23.0, 2020: 172.0}

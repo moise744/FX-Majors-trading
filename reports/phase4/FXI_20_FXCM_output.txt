@@ -1,0 +1,5 @@
+source fxcm, years 2015-2020: gotobi days 426, other Tokyo business days 1036
+T1 pre-fix 07:00->09:55 JST: gotobi +2.17 bp vs other -0.93 bp | p 0.0074 Holm 0.0148 | yearly diff {2015: 0.38, 2016: 2.74, 2017: 4.83, 2018: 2.38, 2019: 2.83, 2020: 5.54} | last two +8.37 -> PASS
+T2 post-fix 09:55->11:00 JST: gotobi -1.72 bp vs other -1.31 bp | p 0.2833 Holm 0.2833 | yearly diff {2015: 0.92, 2016: -1.38, 2017: -0.79, 2018: -0.41, 2019: -0.68, 2020: -0.12} | last two -0.80 -> FAIL
+dose: month-end/25th gotobi pre-fix -0.27 bp (n 118) vs other gotobi +3.11 bp
+trade buy USDJPY 07:00 ask -> 09:55 bid: gotobi +1.66 pips (win 58%), other days -1.78 pips | gotobi by year {2015: 1.02, 2016: -2.22, 2017: 5.66, 2018: 0.33, 2019: 1.93, 2020: 3.28}

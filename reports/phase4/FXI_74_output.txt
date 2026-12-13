@@ -1,0 +1,4 @@
+years 1999-2014: months 191, HIGH-dispersion share 34%
+TS in HIGH +2.06%/yr vs LOW +1.00 (T1 p 0.3813 Holm 0.7625) | MR in HIGH -4.56 vs LOW -1.67
+SWITCH -0.41%/yr (T2 p 0.6074 Holm 0.7625) vs TS alone +1.36, MR alone -2.65 | SWITCH years + 9/16 -> FAIL
+SWITCH by year %: {1999: 2.0, 2000: -2.5, 2001: 5.0, 2002: -9.1, 2003: -6.5, 2004: 4.2, 2005: -5.1, 2006: -7.1, 2007: 10.4, 2008: 6.3, 2009: -1.3, 2010: 4.0, 2011: 1.0, 2012: 4.0, 2013: 1.4, 2014: -13.1}

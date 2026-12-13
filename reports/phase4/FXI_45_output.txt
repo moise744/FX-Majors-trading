@@ -1,0 +1,6 @@
+years 2015-2020; expiry days 72, placebo days 1427
+T1 dD expiry +0.0251 vs placebo -0.0121: p 0.9721 Holm 0.9721 | by year {2015: -0.034, 2016: 0.012, 2017: 0.079, 2018: 0.01, 2019: 0.079, 2020: 0.078} neg 1/6 gate False
+T2 D(13:30) expiry 0.2345 vs placebo 0.2455: p 0.2638 Holm 0.5277
+RESULT: FAIL
+$50 grid (descriptive): dD expiry -0.0206 vs +0.0028, p 0.036
+trade toward nearest $25 strike 09:30->13:30: expiry net -1.92 bp (win 49%) vs placebo days -0.79 bp

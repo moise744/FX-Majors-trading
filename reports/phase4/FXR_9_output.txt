@@ -1,0 +1,20 @@
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_9_news_tone_surprise_side.py:52: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  print(f"{lab} {'tone' if z == 'zt' else 'Goldstein'}: calls {len(d)}, same side {h.mean():.1%}, p {p:.4f}; per release {per}; by |z| tercile {h.groupby(q).mean().round(2).to_dict()}")
+C:\Users\USER\Desktop\FX-Majors-trading\scripts\fxr_9_news_tone_surprise_side.py:52: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  print(f"{lab} {'tone' if z == 'zt' else 'Goldstein'}: calls {len(d)}, same side {h.mean():.1%}, p {p:.4f}; per release {per}; by |z| tercile {h.groupby(q).mean().round(2).to_dict()}")
+boundary CPI 2018-03-13: tone z +0.08, Goldstein z -0.74, outcome +0
+DISCOVERY 2015-20: releases scored 201 ({'NFP': 67, 'CPI': 67, 'RS': 67}), ties 16%
+DISCOVERY 2015-20 tone: calls 168, same side 45.8%, p 0.8765; per release {'CPI': 0.561, 'NFP': 0.409, 'RS': 0.443}; by |z| tercile {'small': 0.46, 'mid': 0.38, 'large': 0.54}
+   by year: {2015: 0.44, 2016: 0.61, 2017: 0.33, 2018: 0.53, 2019: 0.5, 2020: 0.32}
+DISCOVERY 2015-20 Goldstein: calls 168, same side 45.8%, p 0.8765; per release {'CPI': 0.512, 'NFP': 0.485, 'RS': 0.393}; by |z| tercile {'small': 0.48, 'mid': 0.5, 'large': 0.39}
+   by year: {2015: 0.62, 2016: 0.55, 2017: 0.3, 2018: 0.57, 2019: 0.5, 2020: 0.29}
+T1 tone: Holm 1.0000, every release > 50% False -> FAIL; Goldstein Holm 1.0000
+scale USDJPY NFP: n 64, Spearman(surprise, stronger-US move 08:29->08:45) +0.43 (p 0.0004), mean move in surprise direction +12.3 bp, mean |move| 21.9 bp, cost 3.9 bp
+scale USDJPY CPI: n 40, Spearman(surprise, stronger-US move 08:29->08:45) +0.14 (p 0.4041), mean move in surprise direction +5.2 bp, mean |move| 14.4 bp, cost 2.5 bp
+scale USDJPY RS: n 61, Spearman(surprise, stronger-US move 08:29->08:45) +0.48 (p 0.0001), mean move in surprise direction +9.5 bp, mean |move| 16.2 bp, cost 2.4 bp
+scale EURUSD NFP: n 66, Spearman(surprise, stronger-US move 08:29->08:45) +0.26 (p 0.0382), mean move in surprise direction +11.3 bp, mean |move| 24.3 bp, cost 2.9 bp
+scale EURUSD CPI: n 41, Spearman(surprise, stronger-US move 08:29->08:45) +0.35 (p 0.0250), mean move in surprise direction +10.1 bp, mean |move| 16.6 bp, cost 1.8 bp
+scale EURUSD RS: n 61, Spearman(surprise, stronger-US move 08:29->08:45) +0.34 (p 0.0065), mean move in surprise direction +7.0 bp, mean |move| 14.9 bp, cost 1.8 bp
+scale XAUUSD NFP: n 66, Spearman(surprise, stronger-US move 08:29->08:45) +0.40 (p 0.0009), mean move in surprise direction +25.1 bp, mean |move| 41.3 bp, cost 6.1 bp
+scale XAUUSD CPI: n 41, Spearman(surprise, stronger-US move 08:29->08:45) +0.19 (p 0.2257), mean move in surprise direction +8.1 bp, mean |move| 23.2 bp, cost 4.7 bp
+scale XAUUSD RS: n 61, Spearman(surprise, stronger-US move 08:29->08:45) +0.40 (p 0.0014), mean move in surprise direction +13.2 bp, mean |move| 25.4 bp, cost 4.4 bp

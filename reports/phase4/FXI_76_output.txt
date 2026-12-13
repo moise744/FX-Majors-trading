@@ -1,0 +1,4 @@
+2006-2014: GOTO +3.05 bp (n 645) | HOL -0.61 (n 119) | ORD +1.03 (n 1580)
+T1 GOTO > ORD: p 0.0245 Holm 0.0490 | right sign 6/9 years -> PASS | by year {2006: 6.21, 2007: -3.06, 2008: -0.18, 2009: -1.39, 2010: 4.03, 2011: 4.61, 2012: 1.72, 2013: 5.49, 2014: 0.73}
+T2 HOL < ORD: p 0.1577 Holm 0.1577 | right sign 6/9 years -> FAIL | by year {2006: -0.36, 2007: 0.6, 2008: -5.79, 2009: 6.07, 2010: 4.67, 2011: -8.86, 2012: -0.72, 2013: -3.59, 2014: -8.91}
+trade at real bid/ask + commission: gotobi long +0.98 bp (win 54%), holiday short -1.63 bp (win 45%); combined calendar +0.58 bp/trade, $10k position per year {2006: 156.0, 2007: -300.0, 2008: -6.0, 2009: -405.0, 2010: 34.0, 2011: 470.0, 2012: -2.0, 2013: 380.0, 2014: 112.0}

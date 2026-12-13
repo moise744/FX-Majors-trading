@@ -1,0 +1,4 @@
+source dukascopy, years 2015-2020: PRE +2.54 bp (n 19) vs ORD -0.88 (n 1008) | PRE+GOTO +2.38 (n 52) | GOTO +2.18
+T1 PRE > ORD: p 0.1111 | diff by year {2015: 1.91, 2016: -2.45, 2017: 5.97, 2018: 4.89, 2019: 5.43, 2020: 7.16} -> FAIL | long trade at real ask/bid + commission on PRE: +1.13 bp (win 58%)
+source fxcm, years 2015-2020: PRE +2.40 bp (n 19) vs ORD -0.99 (n 1017) | PRE+GOTO +2.34 (n 52) | GOTO +2.15
+T1 PRE > ORD: p 0.1107 | diff by year {2015: 1.75, 2016: -2.48, 2017: 5.56, 2018: 4.96, 2019: 5.73, 2020: 7.28} -> FAIL | long trade at real ask/bid + commission on PRE: +1.16 bp (win 58%)

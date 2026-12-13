@@ -1,0 +1,6 @@
+boundary 2009-09-01: gold 955.6, real yield 1.74, slope -0.133, gap z +0.82
+DISCOVERY 2004-14: trades 106, mean R -0.137 (p 0.8104), win 37%, avg win +1.69 / loss -1.20, $/yr at $15 -20
+   short when rich -0.288 (n 82), long when cheap +0.379 (n 24); neighbours {'thr1.0': np.float64(-0.175), 'thr2.0': np.float64(0.079), 'H10': np.float64(0.05), 'H40': np.float64(-0.184)}; random-direction 95th +0.210
+   by year: {2004: -0.61, 2005: -0.4, 2006: 0.73, 2007: -0.4, 2008: 0.25, 2009: -0.14, 2010: 0.31, 2011: -0.54, 2012: 0.16, 2013: -0.44, 2014: -0.01}
+   rolling slope (log gold per 1 pt real yield) by year: {2004: -0.11, 2005: -0.077, 2006: 0.398, 2007: -0.034, 2008: -0.218, 2009: -0.139, 2010: -0.293, 2011: -0.178, 2012: -0.048, 2013: -0.167, 2014: -0.083}
+RESULT: FAIL

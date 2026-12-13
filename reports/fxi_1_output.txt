@@ -1,0 +1,17 @@
+boundary OK: surprise z causal (12-release warm-up), sign map applied (claims up = USD-negative)
+
+S2 movements in sample: 168; with >= 1 control: 108
+T1 notable surprise IN window: movements 16.7% vs matched controls 12.3% | one-sided p 0.3774
+   by year (movement - control): {2015: 0.06, 2016: 0.18, 2017: 0.12, 2018: -0.14, 2019: 0.06, 2020: 0.0}
+T2 notable surprise in the 24 h BEFORE: movements 21.3% vs matched controls 27.2% | one-sided p 0.8901
+   by year (movement - control): {2015: 0.0, 2016: 0.09, 2017: -0.12, 2018: -0.22, 2019: -0.08, 2020: -0.01}
+T3 central-bank decision IN window: movements 5.6% vs matched controls 0.0% | one-sided p 0.1379
+   by year (movement - control): {2015: 0.0, 2016: 0.2, 2017: 0.11, 2018: 0.06, 2019: 0.0, 2020: 0.0}
+T4 direction agrees with the net US surprise: 62.1% of 29 movements with |S|>=1 | one-sided p 0.1325
+Holm (T1-T4): [0.7548 0.8901 0.5299 0.5299]
+
+'Nothing scheduled found' (no notable US surprise before/in, no decision): movements 60.2% vs controls 63.0%
+all S2 movements (incl. those without controls): A 19.6% B 21.4% C 8.9%
+S3 trends (descriptive, 80): any notable surprise in window 92.5%, decision in window 57.5%
+
+by pair, movements with controls: A movement-control {'AUDUSD': 0.02, 'EURUSD': 0.16, 'GBPUSD': -0.09, 'NZDUSD': -0.03, 'USDCAD': 0.1, 'USDCHF': 0.04, 'USDJPY': 0.06}

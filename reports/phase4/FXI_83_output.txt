@@ -1,0 +1,2 @@
+source dukascopy, years 2006-2014: PRE +6.96 bp (n 32) vs ORD +0.91 (n 1548) | PRE+GOTO +9.07 (n 74) | GOTO +2.27
+T1 PRE > ORD: p 0.0999 | diff by year {2006: -0.21, 2007: 10.32, 2008: 34.94, 2009: 9.75, 2010: -3.32, 2011: -2.64, 2012: 5.23, 2013: 3.43, 2014: -6.68} -> FAIL | long trade at real ask/bid + commission on PRE: +4.74 bp (win 47%)

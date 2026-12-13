@@ -1,0 +1,15 @@
+EURUSD prices ready
+USDJPY prices ready
+GBPUSD prices ready
+USDCHF prices ready
+USDCAD prices ready
+AUDUSD prices ready
+NZDUSD prices ready
+
+speeches with measures and controls: 120 (policy-relevant 49, Chair 23)
+T1 volatility after policy-relevant speeches: extra log range +0.124 (about +13.2%), slope on dV 0.38, n 49 | p 0.0051 Holm 0.0205 | years + 3/3 {2015: 0.221, 2016: 0.234, 2019: 0.084}
+T2 Chair minus others: Chair +0.493 (n 8) vs others +0.052 (n 41) | p 0.0206 Holm 0.0618 | years + 2/2 {2018: 0.417, 2019: 0.085}
+T3 tone change vs USD direction (Spearman): rho +0.093, n 46 | p 0.2691 Holm 0.4049 | years + 2/2 {2016: 0.178, 2019: 0.13}
+T4 clear tone changes: sign agreement: 60.9% of 23 | p 0.2024 Holm 0.4049 | years + 4/6 {2015: 1.0, 2016: 0.714, 2017: 0.5, 2018: 1.0, 2019: 0.556, 2020: 0.333}
+F1 low-content speeches (n 71): volatility constant +0.017 (triggered False); tone-vs-USD rho -0.110 (triggered False)
+PASS: none | T1 policy-specific: True

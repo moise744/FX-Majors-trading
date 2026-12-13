@@ -1,0 +1,20 @@
+EURUSD 6855
+USDJPY 6326
+GBPUSD 8068
+USDCHF 8221
+USDCAD 7362
+AUDUSD 7163
+NZDUSD 8387
+  pair   rate  fallback  rate_after  within_after
+EURUSD 146.86      5.21       99.35         False
+USDJPY 135.74      5.21       91.68         False
+GBPUSD 172.55      5.21      116.93         False
+USDCHF 174.78      5.21      119.14         False
+USDCAD 160.51      5.21      106.70         False
+AUDUSD 155.86      5.21      103.81         False
+NZDUSD 182.17      5.21      121.55         False
+S1 v2 failed adequacy for ['EURUSD', 'USDJPY', 'GBPUSD', 'USDCHF', 'USDCAD', 'AUDUSD', 'NZDUSD'] -> S1 dropped from the catalogue (prereg v2 rule)
+year   2015  2016  2017  2018  2019  2020
+scale                                    
+S2     2186  2705  2239  2309  2292  3079
+S3       48    63    40    31    67    48

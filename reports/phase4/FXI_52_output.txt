@@ -1,0 +1,8 @@
+days 1436, drop days 60 by year {2015: 9, 2016: 10, 2017: 8, 2018: 11, 2019: 6, 2020: 16}
+  JPY: after drops +6.79 bp vs other +0.74 | p 0.2939 Holm 0.8816
+  CHF: after drops -4.30 bp vs other +1.35 | p 0.8013 Holm 1.0000
+  GOLD: after drops -31.55 bp vs other +4.28 | p 0.9925 Holm 1.0000
+basket diff by year {2015: 4.4, 2016: -0.7, 2017: -17.9, 2018: -0.4, 2019: -10.2, 2020: -34.5} -> positive 1/6, gate False
+FAMILY: 0/3 Holm pass -> NOT SUPPORTED
+dose (all days): basket next-day per unit of equity fall z -2.22 bp (t -1.55)
+trade long safe-haven basket next day after drops: net -11.69 bp (win 40%, n 60)

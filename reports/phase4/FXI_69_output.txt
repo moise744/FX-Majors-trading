@@ -1,0 +1,2 @@
+2005-2025 days 5263: tonnes change d+1->d+6 per z +5.00 bp of holdings (t +2.98) p 0.00143 | positive 14/21 years -> MECHANISM SUPPORTED
+descriptive: after z>1.5 holdings change +0.339% (n 253), after z<-1.5 +0.044% (n 325), other days +0.205%

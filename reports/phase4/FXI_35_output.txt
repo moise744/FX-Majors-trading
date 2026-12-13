@@ -1,0 +1,14 @@
+source dukascopy, years 2015-2020
+E0   n  616 | net -0.262 R (gross -0.135) | coin -0.195 (95th -0.055) | p 0.989/0.781 | no-adds -0.113 | win 14% run 84 | years+ 2/6 gate False | inst+ 1/8 -> BOUNDARY
+E1   n  408 | net -0.271 R (gross -0.150) | coin -0.145 (95th +0.026) | p 0.984/0.892 q 0.998/0.998 | no-adds -0.157 | win 17% run 42 | years+ 2/6 gate False | inst+ 2/8 -> fail
+E2   n  233 | net -0.183 R (gross -0.042) | coin -0.049 (95th +0.220) | p 0.864/0.790 q 0.998/0.998 | no-adds -0.114 | win 21% run 20 | years+ 2/6 gate False | inst+ 2/8 -> fail
+E3   n   64 | net -0.655 R (gross -0.547) | coin -0.624 (95th -0.356) | p 0.998/0.569 q 0.998/0.998 | no-adds -0.145 | win 9% run 24 | years+ 0/6 gate False | inst+ 1/8 -> fail
+E4   n  357 | net -0.239 R (gross -0.122) | coin -0.193 (95th +0.006) | p 0.952/0.644 q 0.998/0.998 | no-adds -0.104 | win 15% run 40 | years+ 1/6 gate True | inst+ 3/8 -> fail
+E5   n  406 | net +0.117 R (gross +0.252) | coin -0.180 (95th -0.002) | p 0.263/0.005 q 0.998/0.108 | no-adds +0.080 | win 18% run 20 | years+ 3/6 gate True | inst+ 5/8 -> fail
+E6   n  404 | net -0.303 R (gross -0.183) | coin -0.258 (95th -0.084) | p 0.982/0.677 q 0.998/0.998 | no-adds -0.225 | win 13% run 38 | years+ 2/6 gate False | inst+ 1/8 -> fail
+E7   n  381 | net -0.093 R (gross +0.039) | coin -0.206 (95th -0.017) | p 0.716/0.144 q 0.998/0.863 | no-adds -0.164 | win 14% run 35 | years+ 2/6 gate True | inst+ 3/8 -> fail
+E8   n  546 | net -0.270 R (gross -0.146) | coin -0.205 (95th -0.063) | p 0.991/0.782 q 0.998/0.998 | no-adds -0.162 | win 15% run 57 | years+ 2/6 gate True | inst+ 2/8 -> fail
+E9   n  496 | net -0.001 R (gross +0.130) | coin -0.213 (95th -0.070) | p 0.504/0.009 q 0.998/0.108 | no-adds -0.112 | win 18% run 35 | years+ 2/6 gate True | inst+ 4/8 -> fail
+E10  n   97 | net -0.277 R (gross -0.125) | coin -0.246 (95th +0.100) | p 0.875/0.558 q 0.998/0.998 | no-adds -0.045 | win 16% run 15 | years+ 2/6 gate True | inst+ 3/8 -> fail
+E11  n   99 | net -0.197 R (gross -0.066) | coin -0.250 (95th +0.111) | p 0.723/0.396 q 0.998/0.998 | no-adds +0.000 | win 12% run 25 | years+ 1/6 gate True | inst+ 2/8 -> fail
+E12  n   15 | net +1.215 R (gross +1.389) | coin +0.902 (95th +2.007) | p 0.139/0.332 q 0.863/0.998 | no-adds +0.519 | win 47% run 5 | years+ 2/3 gate True | inst+ 4/8 -> fail

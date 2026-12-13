@@ -1,0 +1,5 @@
+universe 47 series; events 6627; ties (actual = consensus) 10%
+CHECK 2021-24 Business Inventories (MoM) S1: calls 20, same side 80%, p 0.0059, Holm 0.0118 -> PASS
+CHECK 2021-24 Housing Starts S1: calls 48, same side 56%, p 0.2354, Holm 0.2354 -> FAIL
+POOLED (descriptive) 2021-24 S1: calls 2151, same side 53.6%, p 0.0004; series above 50%: 30
+POOLED (descriptive) 2021-24 S2: calls 2401, same side 51.4%, p 0.0890; series above 50%: 29

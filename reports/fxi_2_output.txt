@@ -1,0 +1,18 @@
+
+== PRIMARY (not in the FXI-1 sample): 819 movements with controls
+T1 surprise IN: movements 15.5% vs controls 13.7% | p 0.3557 | years positive 4/6 {2015: -0.029, 2016: -0.028, 2017: 0.023, 2018: 0.102, 2019: 0.053, 2020: 0.014}
+T2 surprise 24h BEFORE: movements 25.5% vs controls 27.6% | p 0.9581 | years positive 2/6 {2015: -0.069, 2016: 0.062, 2017: -0.049, 2018: -0.109, 2019: 0.095, 2020: -0.064}
+T3 decision IN: movements 5.7% vs controls 0.9% | p 0.0050 | years positive 5/6 {2015: 0.08, 2016: 0.067, 2017: 0.131, 2018: -0.007, 2019: 0.053, 2020: 0.006}
+T4 direction agrees with net US surprise: 56.7% of 127 | p 0.0777 | years >50%: 5/6 {2015: 0.67, 2016: 0.75, 2017: 0.79, 2018: 0.55, 2019: 0.52, 2020: 0.39}
+Holm: [0.7113 0.9581 0.0201 0.2331] | PASS: ['T3']
+nothing scheduled: movements 59.1%
+
+== SECONDARY (all): 927 movements with controls
+T1 surprise IN: movements 15.6% vs controls 13.6% | p 0.3249 | years positive 4/6 {2015: -0.018, 2016: -0.008, 2017: 0.039, 2018: 0.065, 2019: 0.054, 2020: 0.013}
+T2 surprise 24h BEFORE: movements 25.0% vs controls 27.6% | p 0.9793 | years positive 2/6 {2015: -0.06, 2016: 0.065, 2017: -0.061, 2018: -0.125, 2019: 0.075, 2020: -0.059}
+T3 decision IN: movements 5.7% vs controls 0.8% | p 0.0026 | years positive 6/6 {2015: 0.07, 2016: 0.08, 2017: 0.127, 2018: 0.003, 2019: 0.047, 2020: 0.005}
+T4 direction agrees with net US surprise: 59.2% of 142 | p 0.0178 | years >50%: 5/6 {2015: 0.67, 2016: 0.78, 2017: 0.76, 2018: 0.57, 2019: 0.56, 2020: 0.4}
+Holm: [0.6497 0.9793 0.0105 0.0533] | PASS: ['T3']
+nothing scheduled: movements 59.2%
+
+controls: nothing scheduled 62.4% | all S2 movements A 18.1% C 6.9%

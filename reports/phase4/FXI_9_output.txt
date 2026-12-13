@@ -1,0 +1,12 @@
+EURUSD ready
+USDJPY ready
+GBPUSD ready
+USDCHF ready
+USDCAD ready
+AUDUSD ready
+NZDUSD ready
+
+event days with controls: 99
+T1 next-day activity: constant -0.015 log (about -1.4%), slope same-day 0.16, slope next-day load 0.049 | p 0.5447 Holm 1.0000 | same sign 4/6 {2015: -0.02, 2016: -0.056, 2017: 0.104, 2018: 0.067, 2019: -0.084, 2020: -0.057}
+T2 speech-hour move vs next-day move: rho -0.054 (n 99) | p 0.5943 Holm 1.0000 | same sign 4/6 {2015: -0.221, 2016: 0.261, 2017: 0.02, 2018: -0.027, 2019: -0.13, 2020: -0.192}
+T1: FAIL | T2: FAIL
